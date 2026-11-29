@@ -223,3 +223,42 @@ Aggiornati: P01 1.519, D03 462, SP02 158, S02 156, P05 152, P04 150, P02 148, D0
 - Cibo e prezzi alle 21:15 con un confronto "noi contro la Germania" che ha funzionato per D16 (D25 prezzo del cibo).
 - Template `asse`: l'etichetta del valore va a sinistra del punto quando altrimenti taglierebbe la linea della media (prima si sovrapponeva, es. 94,6 e 97,0 in D25).
 - Barre e countdown restano sotto la mediana (tenuta 30-32%): per ora non entrano nei nuovi slot.
+
+## 29 novembre 2026 (analisi automatica, ultimi 14 giorni)
+43 Reel nel periodo (15/11-28/11), mediana **139** visualizzazioni. Post del 28/11 letti dopo circa 12-21 ore.
+
+| Reel (28/11) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| P07 pressa mix | pressa | pressa | **145** | 126 | **65,4%** | 8,7 s | 1 salvataggio |
+| D20 Spider-Man record | hype | cinema | 128 | 122 | 33,6% | 3,8 s | 0 |
+| D21 inflazione Europa | asse | soldi e prezzi | 117 | 111 | 20,4% | 2,6 s | 0 |
+| D19 skipass | classifica3d | viaggi e montagna | 109 | 104 | 39,8% | 5,1 s | 0 |
+
+Aggiornati: P01 1.522, D03 462, D16 173, SP02 158, S02 156, P05 152, P04 150, P02 148, D18 147, D04 143, D02 142, P06 141, P03 139, S01 137, D10 129, D05 128, S04 128, S03 125, D06 122, D09 122, D07 121, D01 117, D17 116, D12 63, SP01 25.
+
+**Per template** (Reel Che Numeri, 21-28/11):
+| Template | Uscite | Media | Mediana | >3 s medio |
+|---|---|---|---|---|
+| pressa (con 21/11) | 8 | 475 | 149 | 65,3% |
+| punti | 1 | 462 | 462 | 46,5% |
+| sfida | 4 | 137 | 133 | 42,7% |
+| hype | 2 | 135 | 135 | 42,8% |
+| classifica3d | 3 | 133 | 117 | 35,2% |
+| barre | 3 | 130 | 122 | 30,1% |
+| asse | 5 | 125 | 122 | 33,6% |
+| countdown | 2 | 96 | 96 | 31,9% |
+| spiegone | 2 | 92 | 92 | 19,3% |
+
+**Per tema**: gaming 4 Reel, media 223; tecnologia 173; cinema 2, media 138; casa e giovani 3, media 132; soldi e lavoro (sfide e stipendi) 5, media 133; calcio 122; bollette 2, media 119; prezzi (D21) 117; viaggi e montagna (D19) 109; TV 63; consumi (SP01) 25.
+
+- Migliori: P01 pressa (1.522), D03 GTA 6 copie (462), D16 iPhone (173).
+- Peggiori: SP01 Black Friday (25), D12 X Factor (63), **D21 inflazione (117 ma solo 20,4% oltre 3 s e 2,6 s di tempo medio: gancio astratto "Prezzi: l'Italia corre più dell'Europa", nessun numero nel gancio)**.
+- Pressa: P07 145 con 65,4% oltre 3 s e il primo salvataggio da P01. Sesta uscita di fila tra 139 e 152: stabile, fissa alle 15:00.
+- Condivisioni, salvataggi e commenti: 1 salvataggio (P07). Nessun oggetto proposto nei commenti.
+
+### Decisioni (29/11)
+- Nessun template al doppio della mediana (278) nelle uscite recenti, nessun Reel nuovo sopra 3 volte la mediana (417): nessun seguito obbligato. Nessun template sotto la metà della mediana (70) per 4 uscite di fila.
+- **Gancio sempre con un numero concreto**: D21 (gancio senza numeri) ha la tenuta più bassa dei Reel di dati della settimana. Per il 5/12 tutti i ganci dei Reel di dati hanno un numero o un contrasto netto ("Solo 3 giovani su 10…", "In Spagna più freddo in casa che in Finlandia").
+- classifica3d resta a 1 uscita al giorno al massimo (D16 173, D19 109): il 5/12 D26 laureati con l'Italia penultima. Il template ora mostra i decimali (campo `dec`).
+- Sfida: dopo il 4-2 sulla Bulgaria (4/12), il 5/12 Italia-Polonia finisce **2-4** (alternanza vittorie/sconfitte), con la luce decisa per 1,4 centesimi.
+- 21:15 del 5/12 su un tema stagionale di tutti (freddo in casa, asse): la settimana 30/11-6/12 ha già 3 spiegoni (SP03-SP05). Lo spiegone resta sotto osservazione fino ai dati di SP03 (1/12).

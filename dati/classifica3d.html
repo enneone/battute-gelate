@@ -99,7 +99,7 @@ function setTime(t) {
     const fz = key ? lerp(1, 1 / S * 0.95, z) : 1;
     cx.fillStyle = col === 'lime' ? '#C8FF2E' : col === 'corallo' ? '#FF5B4A' : '#F4F4F6';
     cx.font = `700 ${(R.font_valore || 40) * fz}px Geist`; const lift = c.focus && FOCUS === n - 2 ? 82 * fz * z : 0; // se il focus è accanto al primo, la sua etichetta sale per non sovrapporsi
-    cx.fillText((R.prefisso || '') + fmt(val) + (R.suffisso || ''), c.x + DX / 2, FLOOR - h - DY - 26 * fz - lift);
+    cx.fillText((R.prefisso || '') + fmt(val, R.dec) + (R.suffisso || ''), c.x + DX / 2, FLOOR - h - DY - 26 * fz - lift);
     cx.globalAlpha = a; cx.font = `${76 * lerp(1, 1.6, z)}px "Noto Color Emoji"`; cx.fillText(c.f, c.x, FLOOR + 96 * lerp(1, 1.6, z)); cx.globalAlpha = a * za;
     cx.fillStyle = c.focus ? '#FF5B4A' : '#F4F4F6'; cx.font = `700 ${38 * (key ? lerp(1, 0.72 / S, z) : 1)}px Shoulders`; cx.textAlign = c.top && z > 0 ? "right" : "center"; cx.fillText(c.n.toUpperCase(), c.x + (c.top ? lerp(0, W / 2 + DX, z) : 0), FLOOR + 150 * lerp(1, 2.0, z));
     cx.globalAlpha = 1;

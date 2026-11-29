@@ -3837,6 +3837,337 @@
    "argomento": "Spesa",
    "icona": "🛒",
    "copertina_titolo": "Il cibo costa più che in *Germania*"
+  },
+  {
+   "id": "D26-laureati-europa",
+   "template": "classifica3d",
+   "fps": 60,
+   "hook": [
+    "Solo 3 giovani su 10",
+    "in Italia sono *laureati*"
+   ],
+   "sottotitolo": "LAUREATI TRA I 25 E I 34 ANNI · <b>2025</b>",
+   "suffisso": "%",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 23.0
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 31.1,
+     "focus": true
+    },
+    {
+     "n": "Ungheria",
+     "f": "🇭🇺",
+     "v": 32.6
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 40.9
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 42.8
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 45.2
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 52.5
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 55.8
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 56.1
+    },
+    {
+     "n": "Lussemburgo",
+     "f": "🇱🇺",
+     "v": 65.2
+    },
+    {
+     "n": "Irlanda",
+     "f": "🇮🇪",
+     "v": 66.8
+    }
+   ],
+   "nota": "Media UE: *44,8%*. L'Italia è *penultima*.",
+   "domanda": [
+    "Tu sei",
+    "*laureato?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, POPOLAZIONE 25-34 ANNI CON ISTRUZIONE TERZIARIA (ISCED 5-8: LAUREA, ITS E SUPERIORI), 2025 · PAESI UE",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "In Italia solo il 31,1% dei giovani tra 25 e 34 anni ha una laurea: siamo penultimi nell'Unione Europea, davanti solo alla Romania 🎓 La media UE è 44,8%, in Spagna 52,5%, in Irlanda 66,8%. Tu sei laureato?",
+   "hashtag": "#laurea #giovani",
+   "copertina": [
+    "Penultimi",
+    "per",
+    "*laureati*"
+   ],
+   "copertina_numero": "31,1%",
+   "frasi": [
+    "Romania: *23%*, ultima in UE",
+    "Italia: *31,1%*, penultima",
+    "Spagna: *più di 1 su 2*",
+    "Irlanda: *2 giovani su 3*"
+   ],
+   "frasi_at": [
+    "Romania",
+    "Italia",
+    "Spagna",
+    "Irlanda"
+   ],
+   "numero": 48,
+   "tema": "carta",
+   "argomento": "Laurea",
+   "icona": "🎓",
+   "copertina_titolo": "Italia penultima per *laureati*"
+  },
+  {
+   "id": "P17-pressa-crack",
+   "template": "pressa",
+   "numero": 49,
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Indovina prima",
+    "del *crack*"
+   ],
+   "oggetti": [
+    "pomodoro",
+    "pallina",
+    "panettone",
+    "telefono",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Pomodoro, pallina antistress, panettone, smartphone… e il vecchio cellulare 💥 Quanti ne avevi indovinati prima del crack? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Prima",
+    "del *crack*"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "🍅",
+   "copertina_titolo": "Indovina prima del *crack*"
+  },
+  {
+   "id": "S08-italia-polonia",
+   "template": "sfida",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 50,
+   "a": {
+    "n": "Italia",
+    "f": "🇮🇹",
+    "art": "l'Italia"
+   },
+   "b": {
+    "n": "Polonia",
+    "f": "🇵🇱",
+    "art": "la Polonia"
+   },
+   "hook": [
+    "Italia contro Polonia:",
+    "*6 round*"
+   ],
+   "round": [
+    {
+     "frase": "Chi guadagna *di più?*",
+     "a": 28496,
+     "b": 26015,
+     "vince": "alto",
+     "unita": "€",
+     "dec": 0
+    },
+    {
+     "frase": "Chi esce prima *di casa?*",
+     "a": 30.2,
+     "b": 26.8,
+     "vince": "basso",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi vive *più a lungo?*",
+     "a": 83.7,
+     "b": 78.5,
+     "vince": "alto",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Meno giovani *senza studio né lavoro?*",
+     "a": 13.3,
+     "b": 9.2,
+     "vince": "basso",
+     "unita": "%",
+     "dec": 1
+    },
+    {
+     "frase": "Chi paga meno *la luce?*",
+     "a": 31.4,
+     "b": 30.0,
+     "vince": "basso",
+     "unita": "cent",
+     "dec": 1
+    },
+    {
+     "frase": "Prezzi saliti *di meno?*",
+     "a": 5.6,
+     "b": 3.7,
+     "vince": "basso",
+     "unita": "%",
+     "dec": 1
+    }
+   ],
+   "domanda": [
+    "Dove vivresti",
+    "*meglio?*"
+   ],
+   "domanda2": "Scrivi ITALIA o POLONIA 👇",
+   "fonte": "EUROSTAT: STIPENDIO NETTO ANNUO 2025 (SINGLE SENZA FIGLI, SALARIO MEDIO, IN PPS: PARITÀ DI POTERE D'ACQUISTO), ETÀ DI USCITA DI CASA 2025, SPERANZA DI VITA ALLA NASCITA 2024 (POLONIA STIMA PROVVISORIA), NEET 15-29 ANNI 2025, LUCE PER FAMIGLIE 1° SEM. 2026 (CENT/KWH, TASSE INCLUSE, POLONIA PROVVISORIO), INFLAZIONE OTTOBRE 2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Italia contro Polonia in 6 round: stipendi, casa, salute, giovani, luce e prezzi 🇮🇹🇵🇱 Lì si esce di casa a 26,8 anni, da noi a 30,2. Ma a parità di potere d'acquisto lo stipendio netto è più alto da noi. Come finisce secondo te? Dove vivresti meglio?",
+   "hashtag": "#italia #polonia",
+   "argomento": "Sfida",
+   "icona": "🇮🇹🇵🇱",
+   "copertina_numero": "",
+   "copertina_titolo": "Italia contro *Polonia*"
+  },
+  {
+   "id": "D27-freddo-in-casa",
+   "template": "asse",
+   "fps": 60,
+   "kicker": "CHI NON RIESCE A SCALDARE BENE LA CASA · 2025",
+   "hook": [
+    "In Spagna si ha più freddo",
+    "in casa che in *Finlandia*"
+   ],
+   "min": 0,
+   "max": 20,
+   "passo": 5,
+   "unita": "punti",
+   "voci": [
+    {
+     "n": "Finlandia",
+     "f": "🇫🇮",
+     "v": 2.6
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 3.2
+    },
+    {
+     "n": "Austria",
+     "f": "🇦🇹",
+     "v": 4.0
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 5.7
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 6.6
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 8.6,
+     "focus": true
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 11.5
+    },
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 11.9
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 15.6
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 15.9
+    },
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 16.1
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 18.1
+    }
+   ],
+   "media": {
+    "label": "MEDIA UE",
+    "v": 8.8
+   },
+   "messaggio": "In Finlandia è il *2,6%*, in Grecia il *18,1%*.",
+   "domanda": [
+    "A casa tua",
+    "fa *freddo?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT (EU-SILC), PERSONE CHE NON RIESCONO A RISCALDARE ADEGUATAMENTE LA CASA, 2025 · % DELLA POPOLAZIONE",
+   "fine": "Seguici per i numeri che parlano di noi.",
+   "didascalia": "In Spagna il 15,9% delle persone non riesce a scaldare bene la casa, in Finlandia solo il 2,6% 🥶 In Italia siamo all'8,6%, appena sotto la media UE (8,8%). In Grecia quasi 1 su 5. A casa tua fa freddo?",
+   "hashtag": "#inverno #casa",
+   "copertina": [
+    "Più freddo",
+    "in casa che in",
+    "*Finlandia*"
+   ],
+   "copertina_numero": "15,9%",
+   "frasi": [
+    "Chi non riesce a scaldare casa",
+    "Media UE: *8,8%*",
+    "Italia: *8,6%*, quasi in media",
+    "Grecia: *quasi 1 su 5*"
+   ],
+   "numero": 51,
+   "tema": "arancio",
+   "argomento": "Casa",
+   "icona": "🥶",
+   "copertina_titolo": "Freddo in casa: Spagna peggio della *Finlandia*"
   }
  ]
 }
