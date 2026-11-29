@@ -106,3 +106,14 @@
   - 18:30 **S07 Italia-Bulgaria** (sfida, carta, 4-2 per l'Italia): solo Eurostat (stipendio netto 2025 in PPS, uscita di casa 2025, speranza di vita 2024, NEET 2025, luce famiglie 1° sem. 2026, inflazione ottobre 2026).
   - 21:15 **D25 prezzo del cibo** (asse, arancio, pubblico cibo e prezzi): Eurostat prc_ppp_ind 2024, Italia 104 (UE = 100), Germania 102,9, Spagna 94,6, Danimarca 119,3.
 - Calendario pieno fino al 4/12 (4 Reel al giorno). Prossimo rifornimento: dal 5/12.
+
+## 29/11/2026 (controllo automatico del mattino)
+- Post del 28/11 (D19, P07, D21, D20) tutti pubblicati, nessuno in errore; quelli di oggi (D13, P08, P09, D11) in attesa. Nessuna riprogrammazione.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 139. P07 pressa 145 (65,4% oltre 3 s, primo salvataggio da P01), D20 Spider-Man 128 (33,6%), D21 inflazione 117 (solo 20,4%: gancio senza numeri), D19 skipass 109 (39,8%). D16 iPhone sale a 173.
+- Cambiato in base ai dati: ganci dei Reel di dati sempre con un numero o un contrasto netto (dopo D21); tredicesima scartata perché i dati 2026 non sono ancora usciti; sfida persa dall'Italia dopo il 4-2 sulla Bulgaria; 21:15 su un tema stagionale invece di un quarto spiegone; template `classifica3d` con i decimali (campo `dec`).
+- Programmati (video dal commit f82c69c), tutti il 5/12:
+  - 12:30 **D26 laureati** (classifica3d, carta, pubblico giovani e studio): Eurostat edat_lfse_03 2025, 25-34 anni con istruzione terziaria: Italia 31,1%, penultima in UE (Romania 23,0%, media UE 44,8%, Irlanda 66,8%).
+  - 15:00 **P17 pressa** "Indovina prima del crack" (nero): pomodoro, pallina antistress, panettone, smartphone, cellulare.
+  - 18:30 **S08 Italia-Polonia** (sfida, carta, 2-4): solo Eurostat (stipendio netto 2025 in PPS, uscita di casa 2025, speranza di vita 2024, NEET 2025, luce famiglie 1° sem. 2026, inflazione ottobre 2026).
+  - 21:15 **D27 freddo in casa** (asse, arancio, pubblico casa e bollette): Eurostat ilc_mdes01 2025, non riesce a scaldare la casa: Italia 8,6% (UE 8,8%), Spagna 15,9%, Grecia 18,1%, Finlandia 2,6%.
+- Calendario pieno fino al 5/12 (4 Reel al giorno). Prossimo rifornimento: dal 6/12.
