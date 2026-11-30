@@ -117,3 +117,14 @@
   - 18:30 **S08 Italia-Polonia** (sfida, carta, 2-4): solo Eurostat (stipendio netto 2025 in PPS, uscita di casa 2025, speranza di vita 2024, NEET 2025, luce famiglie 1° sem. 2026, inflazione ottobre 2026).
   - 21:15 **D27 freddo in casa** (asse, arancio, pubblico casa e bollette): Eurostat ilc_mdes01 2025, non riesce a scaldare la casa: Italia 8,6% (UE 8,8%), Spagna 15,9%, Grecia 18,1%, Finlandia 2,6%.
 - Calendario pieno fino al 5/12 (4 Reel al giorno). Prossimo rifornimento: dal 6/12.
+
+## 30/11/2026 (controllo automatico del mattino)
+- Post del 29/11 (D13, P08, P09, D11) tutti pubblicati, nessuno in errore; quelli di oggi (D15, P10, P11, D14 ore lavorate) in attesa. Nessuna riprogrammazione.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 139. D11 Lazio 137 (29,5% oltre 3 s), P09 pressa carta 133 (60,5%), P08 pressa 130 (55,1%), D13 rincari solo 86 (19,2%). Migliori sempre P01 pressa (1.522), D03 GTA 6 copie (462), D16 iPhone (173).
+- Cambiato in base ai dati: inflazione e rincari in pausa (D21 e D13 sotto la mediana e sotto il 21% oltre 3 s); il 6/12 un tema dove l'Italia perde e uno dove vince; sfida vinta dall'Italia dopo il 2-4 con la Polonia, su 5 round (tolto il NEET, già in 7 sfide); template `classifica3d` con l'etichetta del focus che sale sopra quella del primo quando le colonne sono quasi alte uguali.
+- Programmati (video dal commit af501a4), tutti il 6/12:
+  - 12:30 **D28 acquisti online** (asse, carta, pubblico shopping e tecnologia): Eurostat isoc_ec_ib20 2025, persone 16-74 anni con almeno un acquisto online in 12 mesi: Italia 56,2%, penultima in UE (Bulgaria 51,2%, media UE 73,6%, Irlanda 95,1%).
+  - 15:00 **P18 pressa** "Chi crolla per primo?" (nero): lattina, pallina antistress, uovo, budino, cellulare.
+  - 18:30 **S09 Italia-Croazia** (sfida, carta, 3-2 per l'Italia): solo Eurostat (stipendio netto 2025 in PPS, uscita di casa 2025, speranza di vita 2024, luce famiglie 1° sem. 2026, inflazione ottobre 2026).
+  - 21:15 **D29 turisti stranieri** (classifica3d, arancio, pubblico viaggi): Eurostat tour_occ_ninat 2025, notti di non residenti in strutture ricettive: Italia 301,6 milioni, seconda in UE dietro la Spagna (328,9), Francia 150,8.
+- Calendario pieno fino al 6/12 (4 Reel al giorno). Prossimo rifornimento: dal 7/12.
