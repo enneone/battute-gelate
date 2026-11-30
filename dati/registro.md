@@ -119,7 +119,7 @@
 - Calendario pieno fino al 5/12 (4 Reel al giorno). Prossimo rifornimento: dal 6/12.
 
 ## 30/11/2026 (controllo automatico del mattino)
-- Post del 29/11 (D13, P08, P09, D11) tutti pubblicati, nessuno in errore; quelli di oggi (D15, P10, P11, D14 ore lavorate) in attesa. Nessuna riprogrammazione.
+- Post del 29/11 (D13, P08, P09, D11) tutti pubblicati, nessuno in errore; quelli di oggi (Marvel incassi, due presse, ore lavorate) in attesa. Nessuna riprogrammazione.
 - Analisi 14 giorni (dettagli in `analisi.md`): mediana 139. D11 Lazio 137 (29,5% oltre 3 s), P09 pressa carta 133 (60,5%), P08 pressa 130 (55,1%), D13 rincari solo 86 (19,2%). Migliori sempre P01 pressa (1.522), D03 GTA 6 copie (462), D16 iPhone (173).
 - Cambiato in base ai dati: inflazione e rincari in pausa (D21 e D13 sotto la mediana e sotto il 21% oltre 3 s); il 6/12 un tema dove l'Italia perde e uno dove vince; sfida vinta dall'Italia dopo il 2-4 con la Polonia, su 5 round (tolto il NEET, già in 7 sfide); template `classifica3d` con l'etichetta del focus che sale sopra quella del primo quando le colonne sono quasi alte uguali.
 - Programmati (video dal commit af501a4), tutti il 6/12:
