@@ -262,3 +262,43 @@ Aggiornati: P01 1.522, D03 462, D16 173, SP02 158, S02 156, P05 152, P04 150, P0
 - classifica3d resta a 1 uscita al giorno al massimo (D16 173, D19 109): il 5/12 D26 laureati con l'Italia penultima. Il template ora mostra i decimali (campo `dec`).
 - Sfida: dopo il 4-2 sulla Bulgaria (4/12), il 5/12 Italia-Polonia finisce **2-4** (alternanza vittorie/sconfitte), con la luce decisa per 1,4 centesimi.
 - 21:15 del 5/12 su un tema stagionale di tutti (freddo in casa, asse): la settimana 30/11-6/12 ha già 3 spiegoni (SP03-SP05). Lo spiegone resta sotto osservazione fino ai dati di SP03 (1/12).
+
+## 30 novembre 2026 (analisi automatica, ultimi 14 giorni)
+45 Reel nel periodo (16/11-29/11), mediana **139** visualizzazioni. Post del 29/11 letti dopo circa 12-21 ore.
+
+| Reel (29/11) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D11 Lazio spettatori | barre | calcio | 137 | 125 | 29,5% | 3,7 s | 0 |
+| P09 pressa (18:30, carta) | pressa | pressa | 133 | 125 | 60,5% | 7,4 s | 0 |
+| P08 pressa (15:00) | pressa | pressa | 130 | 120 | 55,1% | 7,0 s | 0 |
+| D13 rincari spesa | barre | soldi e prezzi | **86** | 80 | **19,2%** | 2,6 s | 0 |
+
+Aggiornati: P01 1.522, D03 462, D16 173, SP02 158, S02 156, P05 152, P04 150, P02 148, D18 147, P07 145, D04 143, D02 142, P06 141, P03 139, S01 137, D10 129, D20 129, D05 128, S04 128, S03 125, D06 122, D09 122, D07 121, D21 117, D01 117, D17 116, D19 109, D12 63, SP01 25.
+
+**Per template** (Reel Che Numeri, 21-29/11):
+| Template | Uscite | Media | Mediana | >3 s medio |
+|---|---|---|---|---|
+| pressa (con 21/11) | 10 | 406 | 147 | 63,7% |
+| punti | 1 | 462 | 462 | 46,5% |
+| sfida | 4 | 136 | 133 | 42,7% |
+| hype | 2 | 136 | 136 | 42,8% |
+| classifica3d | 3 | 133 | 117 | 35,2% |
+| barre | 5 | 123 | 122 | 29,9% |
+| asse | 5 | 125 | 122 | 33,6% |
+| countdown | 2 | 96 | 96 | 31,9% |
+| spiegone | 2 | 92 | 92 | 19,3% |
+
+**Per tema**: gaming 4 Reel, media 223; tecnologia 173; cinema 138; casa e giovani 132; soldi e lavoro 133; calcio 2, media 130; bollette 119; viaggi e montagna 109; prezzi 2 (D21, D13), media **102**; TV 63; consumi 25.
+
+- Migliori: P01 pressa (1.522), D03 GTA 6 copie (462), D16 iPhone (173).
+- Peggiori: SP01 Black Friday (25), D12 X Factor (63), **D13 rincari (86, 19,2% oltre 3 s)**: secondo Reel di fila sull'inflazione (dopo D21 il 28/11) e sotto la mediana; il tema prezzi/inflazione stanca.
+- Pressa: P08 130 e P09 133 (60,5% oltre 3 s, la carta delle 18:30 tiene come il nero). Ottava uscita di fila tra 130 e 152.
+- Condivisioni, salvataggi e commenti: zero il 29/11. Nessun oggetto proposto nei commenti.
+
+### Decisioni (30/11)
+- Nessun template al doppio della mediana (278) nelle uscite recenti, nessun Reel nuovo sopra 3 volte la mediana (417): nessun seguito obbligato. Nessun template sotto la metà della mediana (70) per 4 uscite di fila.
+- **Inflazione e rincari in pausa** fino a nuovi dati (D21 117, D13 86, entrambi sotto il 21% oltre 3 s). Il 6/12 nessun Reel sui prezzi.
+- 6/12 (domenica): temi di consumo e viaggi con l'Italia come confronto, uno negativo (acquisti online, penultimi) e uno positivo (turisti stranieri, secondi in UE), per non chiudere la settimana solo con classifiche dove perdiamo.
+- Sfida: dopo il 2-4 con la Polonia (5/12), Italia-Croazia **3-2** su 5 round (stesse fonti Eurostat; tolto il round NEET, già usato in 7 sfide).
+- Template `classifica3d`: se il focus è accanto al primo e le due colonne sono quasi alte uguali, l'etichetta del focus sale abbastanza da non toccare quella del primo (prima 301,6 e 328,9 si sovrapponevano).
+- Spiegone ancora sotto osservazione: nessuno nuovo il 6/12 (la settimana ne ha già 3). Decisione dopo i dati di SP03 (1/12).

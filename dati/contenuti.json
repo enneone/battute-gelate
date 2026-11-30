@@ -4168,6 +4168,329 @@
    "argomento": "Casa",
    "icona": "🥶",
    "copertina_titolo": "Freddo in casa: Spagna peggio della *Finlandia*"
+  },
+  {
+   "id": "D28-acquisti-online",
+   "template": "asse",
+   "fps": 60,
+   "kicker": "HA COMPRATO ONLINE NEGLI ULTIMI 12 MESI · 2025",
+   "hook": [
+    "4 italiani su 10 in un anno:",
+    "*zero acquisti* online"
+   ],
+   "min": 50,
+   "max": 100,
+   "passo": 10,
+   "unita": "punti",
+   "voci": [
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 51.2
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 56.2,
+     "focus": true
+    },
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 60.3
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 60.5
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 69.7
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 70.8
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 80.2
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 81.4
+    },
+    {
+     "n": "Svezia",
+     "f": "🇸🇪",
+     "v": 88.8
+    },
+    {
+     "n": "Danimarca",
+     "f": "🇩🇰",
+     "v": 91.2
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 94.2
+    },
+    {
+     "n": "Irlanda",
+     "f": "🇮🇪",
+     "v": 95.1
+    }
+   ],
+   "media": {
+    "label": "MEDIA UE",
+    "v": 73.6
+   },
+   "messaggio": "Peggio di noi solo la *Bulgaria*: 51,2%.",
+   "domanda": [
+    "Online o",
+    "*in negozio?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "EUROSTAT, PERSONE 16-74 ANNI CHE HANNO FATTO ALMENO UN ACQUISTO ONLINE NEGLI ULTIMI 12 MESI, 2025 · % DELLA POPOLAZIONE",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2025 solo il 56,2% degli italiani ha comprato qualcosa online: penultimi in UE, davanti solo alla Bulgaria 📦 La media UE è 73,6%, in Irlanda 95,1%. Tu compri più online o in negozio?",
+   "hashtag": "#shopping #europa",
+   "copertina": [
+    "Acquisti online:",
+    "Italia",
+    "*penultima*"
+   ],
+   "copertina_numero": "56,2%",
+   "frasi": [
+    "Chi ha comprato online in un anno",
+    "Media UE: *73,6%*",
+    "Italia: *56,2%*, penultima",
+    "Irlanda: *95 su 100*"
+   ],
+   "numero": 52,
+   "tema": "carta",
+   "argomento": "Online",
+   "icona": "📦",
+   "copertina_titolo": "Acquisti online: Italia *penultima*"
+  },
+  {
+   "id": "P18-pressa-crolla",
+   "template": "pressa",
+   "numero": 53,
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Chi crolla",
+    "per *primo?*"
+   ],
+   "oggetti": [
+    "lattina",
+    "pallina",
+    "uovo",
+    "budino",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Lattina, pallina antistress, uovo, budino… e il vecchio cellulare 💥 Chi pensavi che crollasse per primo? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Chi crolla",
+    "per *primo?*"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "🥫",
+   "copertina_titolo": "Chi crolla per *primo?*"
+  },
+  {
+   "id": "S09-italia-croazia",
+   "template": "sfida",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 54,
+   "a": {
+    "n": "Italia",
+    "f": "🇮🇹",
+    "art": "l'Italia"
+   },
+   "b": {
+    "n": "Croazia",
+    "f": "🇭🇷",
+    "art": "la Croazia"
+   },
+   "hook": [
+    "Italia contro Croazia:",
+    "*5 round*"
+   ],
+   "round": [
+    {
+     "frase": "Chi guadagna *di più?*",
+     "a": 28496,
+     "b": 22151,
+     "vince": "alto",
+     "unita": "€",
+     "dec": 0
+    },
+    {
+     "frase": "Chi esce prima *di casa?*",
+     "a": 30.2,
+     "b": 31.5,
+     "vince": "basso",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi vive *più a lungo?*",
+     "a": 83.7,
+     "b": 78.9,
+     "vince": "alto",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi paga meno *la luce?*",
+     "a": 31.4,
+     "b": 18.2,
+     "vince": "basso",
+     "unita": "cent",
+     "dec": 1
+    },
+    {
+     "frase": "Prezzi saliti *di meno?*",
+     "a": 5.6,
+     "b": 4.4,
+     "vince": "basso",
+     "unita": "%",
+     "dec": 1
+    }
+   ],
+   "domanda": [
+    "Dove vivresti",
+    "*meglio?*"
+   ],
+   "domanda2": "Scrivi ITALIA o CROAZIA 👇",
+   "fonte": "EUROSTAT: STIPENDIO NETTO ANNUO 2025 (SINGLE SENZA FIGLI, SALARIO MEDIO, IN PPS: PARITÀ DI POTERE D'ACQUISTO), ETÀ DI USCITA DI CASA 2025, SPERANZA DI VITA ALLA NASCITA 2024, LUCE PER FAMIGLIE 1° SEM. 2026 (CENT/KWH, TASSE INCLUSE), INFLAZIONE OTTOBRE 2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Italia contro Croazia in 5 round: stipendi, casa, salute, luce e prezzi 🇮🇹🇭🇷 Lì si esce di casa a 31,5 anni, più tardi che da noi (30,2). Ma la luce costa 18,2 centesimi al kWh, da noi 31,4. Come finisce secondo te? Dove vivresti meglio?",
+   "hashtag": "#italia #croazia",
+   "argomento": "Sfida",
+   "icona": "🇮🇹🇭🇷",
+   "copertina_numero": "",
+   "copertina_titolo": "Italia contro *Croazia*"
+  },
+  {
+   "id": "D29-turisti-stranieri",
+   "template": "classifica3d",
+   "fps": 60,
+   "hook": [
+    "Turisti stranieri da noi:",
+    "*301 milioni* di notti"
+   ],
+   "sottotitolo": "NOTTI DI TURISTI STRANIERI, IN MILIONI · <b>2025</b>",
+   "suffisso": "",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Irlanda",
+     "f": "🇮🇪",
+     "v": 24.7
+    },
+    {
+     "n": "Rep. Ceca",
+     "f": "🇨🇿",
+     "v": 26.7
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 60.0
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 63.8
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 83.1
+    },
+    {
+     "n": "Croazia",
+     "f": "🇭🇷",
+     "v": 85.6
+    },
+    {
+     "n": "Austria",
+     "f": "🇦🇹",
+     "v": 97.0
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 131.1
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 150.8
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 301.6,
+     "focus": true
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 328.9
+    }
+   ],
+   "nota": "Italia e Spagna: *4 notti su 10* di tutta l'UE.",
+   "domanda": [
+    "Dove porteresti",
+    "un *turista straniero?*"
+   ],
+   "domanda2": "Scrivi la tua città 👇",
+   "fonte": "EUROSTAT, NOTTI TRASCORSE DA NON RESIDENTI IN STRUTTURE RICETTIVE (HOTEL, ALLOGGI PER VACANZE, CAMPEGGI), 2025 · PAESI UE",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2025 i turisti stranieri hanno passato in Italia 301,6 milioni di notti: secondi in UE, dietro solo alla Spagna (328,9) 🧳 La Francia si ferma a 150,8, la metà di noi. Dove porteresti un turista straniero?",
+   "hashtag": "#turismo #italia",
+   "copertina": [
+    "Turisti",
+    "stranieri:",
+    "Italia *seconda*"
+   ],
+   "copertina_numero": "301 MLN",
+   "frasi": [
+    "Germania: *83 milioni*",
+    "Francia: *la metà* di noi",
+    "Italia: *301,6 milioni*",
+    "Solo la *Spagna* fa meglio"
+   ],
+   "frasi_at": [
+    "Germania",
+    "Francia",
+    "Italia",
+    "Spagna"
+   ],
+   "numero": 55,
+   "tema": "arancio",
+   "argomento": "Turismo",
+   "icona": "🧳",
+   "copertina_titolo": "Notti di turisti stranieri: Italia *seconda*"
   }
  ]
 }
