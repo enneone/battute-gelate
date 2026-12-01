@@ -128,3 +128,15 @@
   - 18:30 **S09 Italia-Croazia** (sfida, carta, 3-2 per l'Italia): solo Eurostat (stipendio netto 2025 in PPS, uscita di casa 2025, speranza di vita 2024, luce famiglie 1° sem. 2026, inflazione ottobre 2026).
   - 21:15 **D29 turisti stranieri** (classifica3d, arancio, pubblico viaggi): Eurostat tour_occ_ninat 2025, notti di non residenti in strutture ricettive: Italia 301,6 milioni, seconda in UE dietro la Spagna (328,9), Francia 150,8.
 - Calendario pieno fino al 6/12 (4 Reel al giorno). Prossimo rifornimento: dal 7/12.
+
+## 01/12/2026 (controllo automatico del mattino)
+- Post del 30/11 (Marvel incassi, due presse, ore lavorate) tutti pubblicati, nessuno in errore; quelli di oggi (console, P10, P11, SP03 regali di Natale) in attesa. Nessuna riprogrammazione.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 138. Marvel incassi 200 (42,7% oltre 3 s, una condivisione): miglior Reel di dati dal 22/11. Pressa 15:00 150 (60,3%), pressa 18:30 126, ore lavorate 113.
+- Cambiato in base ai dati: cinema da riproporre in settimana (Avengers: Doomsday il 18/12, serve un dato verificato); il 7/12 un tema dove l'Italia perde e uno dove vince; sfida persa dall'Italia dopo il 3-2 sulla Croazia; spiegone deciso dopo i dati di SP03; tredicesima 2026 ancora senza dati CGIA.
+- Programmati (video dal commit ba22a97), tutti il 7/12:
+  - 12:30 **D30 lavoro da casa** (asse, carta, pubblico lavoro): Eurostat lfsa_ehomp 2025, occupati 20-64 anni che lavorano abitualmente da casa: Italia 2,7%, quartultima in UE (media UE 8,9%, Germania 13,3%, Finlandia 20,9%).
+  - 15:00 **P19 pressa** "Chi tiene botta?" (nero): pomodoro, budino, lattina, smartphone, cellulare.
+  - 18:30 **S10 Italia-Austria** (sfida, carta, 2-4): solo Eurostat (stipendio netto 2025 in PPS, uscita di casa 2025, speranza di vita 2024, luce famiglie 1° sem. 2026, inflazione ottobre 2026, laureati 25-34 anni 2025).
+  - 21:15 **D31 speranza di vita** (classifica3d, arancio, pubblico salute): Eurostat demo_mlexpec 2024, Italia 83,7 anni, terza in UE dietro Spagna (84,0) e Svezia (83,8); media UE 81,5, Bulgaria 75,8.
+- Fonti lette in sessione: API Eurostat (yth_demo_030, earn_nt_net, demo_mlexpec, nrg_pc_204, prc_hicp_minr, edat_lfse_03, lfsa_ehomp).
+- Calendario pieno fino al 7/12 (4 Reel al giorno). Prossimo rifornimento: dall'8/12.
