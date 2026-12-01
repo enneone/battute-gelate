@@ -130,7 +130,7 @@
 - Calendario pieno fino al 6/12 (4 Reel al giorno). Prossimo rifornimento: dal 7/12.
 
 ## 01/12/2026 (controllo automatico del mattino)
-- Post del 30/11 (Marvel incassi, due presse, ore lavorate) tutti pubblicati, nessuno in errore; quelli di oggi (console, P10, P11, SP03 regali di Natale) in attesa. Nessuna riprogrammazione.
+- Post del 30/11 (Marvel incassi, due presse, ore lavorate) tutti pubblicati, nessuno in errore; quelli di oggi (console, due presse, spiegone regali di Natale) in attesa. Nessuna riprogrammazione.
 - Analisi 14 giorni (dettagli in `analisi.md`): mediana 138. Marvel incassi 200 (42,7% oltre 3 s, una condivisione): miglior Reel di dati dal 22/11. Pressa 15:00 150 (60,3%), pressa 18:30 126, ore lavorate 113.
 - Cambiato in base ai dati: cinema da riproporre in settimana (Avengers: Doomsday il 18/12, serve un dato verificato); il 7/12 un tema dove l'Italia perde e uno dove vince; sfida persa dall'Italia dopo il 3-2 sulla Croazia; spiegone deciso dopo i dati di SP03; tredicesima 2026 ancora senza dati CGIA.
 - Programmati (video dal commit ba22a97), tutti il 7/12:
