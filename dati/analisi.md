@@ -302,3 +302,29 @@ Aggiornati: P01 1.522, D03 462, D16 173, SP02 158, S02 156, P05 152, P04 150, P0
 - Sfida: dopo il 2-4 con la Polonia (5/12), Italia-Croazia **3-2** su 5 round (stesse fonti Eurostat; tolto il round NEET, già usato in 7 sfide).
 - Template `classifica3d`: se il focus è accanto al primo e le due colonne sono quasi alte uguali, l'etichetta del focus sale abbastanza da non toccare quella del primo (prima 301,6 e 328,9 si sovrapponevano).
 - Spiegone ancora sotto osservazione: nessuno nuovo il 6/12 (la settimana ne ha già 3). Decisione dopo i dati di SP03 (1/12).
+
+## 1 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+47 Reel nel periodo (17/11-30/11), mediana **138** visualizzazioni. Post del 30/11 letti dopo circa 12-21 ore.
+
+| Reel (30/11) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| Marvel incassi (12:30) | classifica/cinema | cinema | **200** | 170 | 42,7% | 6,6 s | 1 condivisione |
+| Pressa (15:00, nero) | pressa | pressa | 150 | 126 | 60,3% | 10,3 s | 0 |
+| Pressa (18:30, carta) | pressa | pressa | 126 | 118 | 51,3% | 7,0 s | 0 |
+| Ore lavorate (21:15) | asse | soldi e lavoro | 113 | 103 | 34,0% | 5,0 s | 0 |
+
+Aggiornati: P01 1.522, D03 462, D16 173, D20 130, D11 138, P08 131, P09 134, D13 89.
+
+- Migliori: P01 pressa (1.522), D03 GTA 6 copie (462), **Marvel incassi (200, il miglior Reel di dati dal 22/11, 1,45 volte la mediana, prima condivisione da giorni)**.
+- Peggiori: SP01 Black Friday (25), D12 X Factor (63), D13 rincari (89).
+- Cinema in crescita: D18 148, D20 130, Marvel 200 (media 159, sopra la mediana). Gaming 4 Reel, media 223.
+- Pressa: la seconda pressa delle 18:30 (126, 51,3%) tiene meno di quella delle 15:00 (150, 60,3%).
+- Condivisioni, salvataggi e commenti ancora quasi a zero. Nessun oggetto proposto nei commenti.
+
+### Decisioni (1/12)
+- Nessun template al doppio della mediana (276) nelle uscite recenti, nessun Reel nuovo sopra 3 volte la mediana (414): nessun seguito obbligato. Nessun template sotto la metà della mediana (69) per 4 uscite di fila.
+- Cinema da riproporre nella settimana 7-13/12 (Avengers: Doomsday esce il 18/12): serve un dato verificato su prevendite o incassi, da cercare nei prossimi rifornimenti.
+- 7/12 (lunedì): un tema dove l'Italia perde (lavoro da casa, quartultima) e uno dove vince (speranza di vita, terza in UE).
+- Sfida: dopo il 3-2 con la Croazia (6/12), Italia-Austria **2-4** su 6 round (stesse fonti Eurostat + laureati 25-34 anni 2025).
+- Spiegone: nessuno il 7/12, decisione dopo i dati di SP03 (oggi 21:15). La settimana 7-13/12 deve averne almeno 3: dall'8/12 in poi, se SP03 sta sopra 100 visualizzazioni.
+- Tredicesima 2026: i dati CGIA non sono ancora usciti; da ricontrollare per un Reel nei prossimi giorni.

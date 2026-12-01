@@ -4491,6 +4491,336 @@
    "argomento": "Turismo",
    "icona": "🧳",
    "copertina_titolo": "Notti di turisti stranieri: Italia *seconda*"
+  },
+  {
+   "id": "D30-lavoro-da-casa",
+   "template": "asse",
+   "fps": 60,
+   "kicker": "OCCUPATI CHE LAVORANO ABITUALMENTE DA CASA · 2025",
+   "hook": [
+    "Da casa lavora solo",
+    "il *2,7%* degli italiani"
+   ],
+   "min": 0,
+   "max": 25,
+   "passo": 5,
+   "unita": "punti",
+   "voci": [
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 1.3
+    },
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 1.4
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 2.3
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 2.7,
+     "focus": true
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 6.1
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 8.0
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 11.3
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 12.0
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 13.3
+    },
+    {
+     "n": "Belgio",
+     "f": "🇧🇪",
+     "v": 13.5
+    },
+    {
+     "n": "Irlanda",
+     "f": "🇮🇪",
+     "v": 19.8
+    },
+    {
+     "n": "Finlandia",
+     "f": "🇫🇮",
+     "v": 20.9
+    }
+   ],
+   "media": {
+    "label": "MEDIA UE",
+    "v": 8.9
+   },
+   "messaggio": "In Romania è l'*1,3%*, in Finlandia il *20,9%*.",
+   "domanda": [
+    "Tu lavori",
+    "*da casa?*"
+   ],
+   "domanda2": "Scrivi SÌ, NO o A VOLTE 👇",
+   "fonte": "EUROSTAT (LFS), OCCUPATI 20-64 ANNI CHE LAVORANO ABITUALMENTE DA CASA, 2025 · % DEGLI OCCUPATI",
+   "fine": "Seguici per i numeri che parlano di noi.",
+   "didascalia": "Nel 2025 solo il 2,7% degli occupati italiani ha lavorato abitualmente da casa: quartultimi in UE 💻 La media UE è 8,9%, in Germania 13,3%, in Finlandia 20,9%. Tu lavori da casa?",
+   "hashtag": "#smartworking #lavoro",
+   "copertina": [
+    "Da casa lavora",
+    "solo il *2,7%*"
+   ],
+   "copertina_numero": "2,7%",
+   "frasi": [
+    "Chi lavora sempre da casa",
+    "Media UE: *8,9%*",
+    "Italia: *2,7%*, quartultima",
+    "Finlandia: *1 su 5*"
+   ],
+   "numero": 56,
+   "tema": "carta",
+   "argomento": "Lavoro",
+   "icona": "💻",
+   "copertina_titolo": "Lavoro da casa: Italia *quartultima*"
+  },
+  {
+   "id": "P19-pressa-botta",
+   "template": "pressa",
+   "numero": 57,
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Chi tiene",
+    "*botta?*"
+   ],
+   "oggetti": [
+    "pomodoro",
+    "budino",
+    "lattina",
+    "telefono",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Pomodoro, budino, lattina, smartphone… e il vecchio cellulare 💥 Chi pensavi che tenesse botta? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Chi tiene",
+    "*botta?*"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "🍮",
+   "copertina_titolo": "Chi tiene *botta?*"
+  },
+  {
+   "id": "S10-italia-austria",
+   "template": "sfida",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 58,
+   "a": {
+    "n": "Italia",
+    "f": "🇮🇹",
+    "art": "l'Italia"
+   },
+   "b": {
+    "n": "Austria",
+    "f": "🇦🇹",
+    "art": "l'Austria"
+   },
+   "hook": [
+    "Italia contro Austria:",
+    "*6 round*"
+   ],
+   "round": [
+    {
+     "frase": "Chi guadagna *di più?*",
+     "a": 28496,
+     "b": 37525,
+     "vince": "alto",
+     "unita": "€",
+     "dec": 0
+    },
+    {
+     "frase": "Chi esce prima *di casa?*",
+     "a": 30.2,
+     "b": 25.2,
+     "vince": "basso",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi vive *più a lungo?*",
+     "a": 83.7,
+     "b": 82.1,
+     "vince": "alto",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi paga meno *la luce?*",
+     "a": 31.4,
+     "b": 32.6,
+     "vince": "basso",
+     "unita": "cent",
+     "dec": 1
+    },
+    {
+     "frase": "Prezzi saliti *di meno?*",
+     "a": 5.6,
+     "b": 3.5,
+     "vince": "basso",
+     "unita": "%",
+     "dec": 1
+    },
+    {
+     "frase": "Chi ha più *laureati?*",
+     "a": 31.1,
+     "b": 43.7,
+     "vince": "alto",
+     "unita": "%",
+     "dec": 1
+    }
+   ],
+   "domanda": [
+    "Dove vivresti",
+    "*meglio?*"
+   ],
+   "domanda2": "Scrivi ITALIA o AUSTRIA 👇",
+   "fonte": "EUROSTAT: STIPENDIO NETTO ANNUO 2025 (SINGLE SENZA FIGLI, SALARIO MEDIO, IN PPS: PARITÀ DI POTERE D'ACQUISTO), ETÀ DI USCITA DI CASA 2025, SPERANZA DI VITA ALLA NASCITA 2024, LUCE PER FAMIGLIE 1° SEM. 2026 (CENT/KWH, TASSE INCLUSE), INFLAZIONE OTTOBRE 2026, LAUREATI 25-34 ANNI 2025",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Italia contro Austria in 6 round: stipendi, casa, salute, luce, prezzi e laurea 🇮🇹🇦🇹 Lì lo stipendio netto, a parità di potere d'acquisto, è 37.525 contro i nostri 28.496. Ma da noi la luce costa un po' meno: 31,4 centesimi al kWh contro 32,6. Come finisce secondo te? Dove vivresti meglio?",
+   "hashtag": "#italia #austria",
+   "argomento": "Sfida",
+   "icona": "🇮🇹🇦🇹",
+   "copertina_numero": "",
+   "copertina_titolo": "Italia contro *Austria*"
+  },
+  {
+   "id": "D31-speranza-di-vita",
+   "template": "classifica3d",
+   "fps": 60,
+   "hook": [
+    "Si vive *83,7 anni*:",
+    "Italia terza in UE"
+   ],
+   "sottotitolo": "SPERANZA DI VITA ALLA NASCITA, IN ANNI · <b>2024</b>",
+   "suffisso": "",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 75.8
+    },
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 76.5
+    },
+    {
+     "n": "Ungheria",
+     "f": "🇭🇺",
+     "v": 76.8
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 78.5
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 81.2
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 81.9
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 82.8
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 83.0
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 83.7,
+     "focus": true
+    },
+    {
+     "n": "Svezia",
+     "f": "🇸🇪",
+     "v": 83.8
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 84.0
+    }
+   ],
+   "nota": "Tra Bulgaria e Spagna: *più di 8 anni*.",
+   "domanda": [
+    "Fino a che età",
+    "vorresti *vivere?*"
+   ],
+   "domanda2": "Scrivi un numero 👇",
+   "fonte": "EUROSTAT, SPERANZA DI VITA ALLA NASCITA (UOMINI E DONNE), 2024 · PAESI UE (FRANCIA DATO PROVVISORIO)",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "In Italia la speranza di vita alla nascita è 83,7 anni: terzi in UE, dietro solo a Spagna (84) e Svezia (83,8) 🧓 La media UE è 81,5, in Germania 81,2, in Bulgaria 75,8. Fino a che età vorresti vivere?",
+   "hashtag": "#salute #italia",
+   "copertina": [
+    "Si vive",
+    "più a lungo:",
+    "Italia *terza*"
+   ],
+   "copertina_numero": "83,7 ANNI",
+   "frasi": [
+    "Germania: *81,2 anni*",
+    "Francia: *83 anni*",
+    "Italia: *83,7*, terza in UE",
+    "Prima la *Spagna*: 84"
+   ],
+   "frasi_at": [
+    "Germania",
+    "Francia",
+    "Italia",
+    "Spagna"
+   ],
+   "numero": 59,
+   "tema": "arancio",
+   "argomento": "Salute",
+   "icona": "🧓",
+   "copertina_titolo": "Quanto si vive: Italia *terza* in UE"
   }
  ]
 }
