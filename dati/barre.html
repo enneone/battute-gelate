@@ -39,7 +39,7 @@ function setup(reel, handle) {
   document.documentElement.style.setProperty('--bh', Math.round(30 * Math.min(k, 1.6)) + 'px');
   $('tab').innerHTML = IT.map((it, i) => `<div class="rw${i < (reel.evidenzia_top || 1) ? ' top' : ''}${i === n - 1 ? ' low' : ''}" style="top:${i * ROWH}px">
     <div class="p">${i + 1}</div><div class="n">${it.n}</div><div class="bw"><div class="b" style="width:${it.v / max * 72}%"></div>
-    <div class="v" style="left:${it.v / max * 72}%">${fmt(it.v, 1)}${reel.suffisso || ''}</div></div></div>`).join('');
+    <div class="v" style="left:${it.v / max * 72}%">${fmt(it.v, reel.dec ?? 1)}${reel.suffisso || ''}</div></div></div>`).join('');
   // colonna dei nomi larga quanto il nome più lungo
   const ns = [...$('tab').querySelectorAll('.n')], wmax = Math.max(...ns.map(e => e.scrollWidth));
   const WN = 360, sc = Math.min(1, WN / wmax);

@@ -328,3 +328,30 @@ Aggiornati: P01 1.522, D03 462, D16 173, D20 130, D11 138, P08 131, P09 134, D13
 - Sfida: dopo il 3-2 con la Croazia (6/12), Italia-Austria **2-4** su 6 round (stesse fonti Eurostat + laureati 25-34 anni 2025).
 - Spiegone: nessuno il 7/12, decisione dopo i dati di SP03 (oggi 21:15). La settimana 7-13/12 deve averne almeno 3: dall'8/12 in poi, se SP03 sta sopra 100 visualizzazioni.
 - Tredicesima 2026: i dati CGIA non sono ancora usciti; da ricontrollare per un Reel nei prossimi giorni.
+
+## 2 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+49 Reel nel periodo (18/11-1/12), mediana **137** visualizzazioni. Post del 1/12 letti dopo circa 12-21 ore.
+
+| Reel (1/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| Console record (12:30) | countdown/classifica | gaming | 127 | 121 | 37,3% | 5,6 s | 0 |
+| Pressa (15:00, nero) | pressa | pressa | 143 | 123 | 62,1% | 9,7 s | 0 |
+| Pressa (18:30, carta) | pressa | pressa | 137 | 122 | 49,2% | 8,3 s | 0 |
+| SP03 regali di Natale (21:15) | spiegone | consumi/Natale | **7** | 5 | 20,0% | 1,6 s | 0 |
+
+Aggiornati: Marvel incassi 230 (era 200), ore lavorate 114, pressa 30/11 150 e 130.
+
+- Migliori: P01 pressa (1.522), D03 GTA 6 copie (462), Marvel incassi (230).
+- Peggiori: **SP03 regali di Natale (7, 20% oltre 3 s, 1,6 s di visione media)**, SP01 Black Friday (25), D12 X Factor (63).
+- Spiegone: SP01 25, SP03 7 (SP02 GTA 158 regge solo grazie al tema gaming). Il formato non trattiene: 1,6 s di visione media vuol dire che si scorre via dal primo fotogramma.
+- Pressa: 15:00 nero 143 (62,1%), seconda pressa delle 18:30 137 (49,2%): la pressa serale trattiene sempre meno di quella delle 15:00.
+- Gaming e cinema restano sopra la mediana (gaming 5 Reel, media 203; cinema 3 Reel, media 169). Eurostat/soldi e lavoro tra 110 e 140.
+- Condivisioni, salvataggi e commenti: zero il 1/12. Nessun oggetto proposto nei commenti.
+
+### Decisioni (2/12)
+- Nessun template al doppio della mediana (274) nelle uscite recenti, nessun Reel nuovo sopra 3 volte la mediana (411): nessun seguito obbligato.
+- **Spiegone in pausa fino al 15/12**: SP03 è sotto la metà della mediana (68) come SP01, e la condizione fissata ieri (SP03 sopra 100) non è stata raggiunta. Il 21:15 torna a Reel di dati. Se domani SP03 risale sopra 100 (dato letto troppo presto), la pausa si ritira.
+- 8/12 (Immacolata): un Reel gaming alle 12:30 (gaming è il tema migliore: candidati al gioco dell'anno dei Game Awards del 10/12 con i voti Metacritic) e un tema casa alle 21:15 dove l'Italia sta sopra la media UE (casa di proprietà 77,1%).
+- Sfida: dopo il 2-4 con l'Austria (7/12), Italia-Slovacchia **3-2** su 5 round (stesse fonti Eurostat; tolto il round laureati, già usato il 7/12, che avrebbe dato 3-3).
+- Template `barre`: nuovo campo `dec` per i decimali (prima i voti uscivano come "99,0").
+- Da tenere d'occhio per i prossimi rifornimenti: Spotify Wrapped 2026 (di solito esce nei primi giorni di dicembre) per il pubblico TV e musica; Avengers: Doomsday (18/12) per il cinema; vincitore dei Game Awards (10/12) come seguito gaming.

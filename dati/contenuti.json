@@ -4821,6 +4821,292 @@
    "argomento": "Salute",
    "icona": "🧓",
    "copertina_titolo": "Quanto si vive: Italia *terza* in UE"
+  },
+  {
+   "id": "D32-goty-voti",
+   "template": "barre",
+   "numero": 60,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "THE GAME AWARDS 2026 · CANDIDATI GOTY · METASCORE",
+   "hook": [
+    "GTA 6 ha *99*:",
+    "basta per vincere?"
+   ],
+   "voci": [
+    {
+     "n": "Grand Theft Auto VI",
+     "v": 99
+    },
+    {
+     "n": "Zelda: Ocarina of Time",
+     "v": 95
+    },
+    {
+     "n": "Resident Evil Requiem",
+     "v": 89
+    },
+    {
+     "n": "Phantom Blade Zero",
+     "v": 88
+    },
+    {
+     "n": "007 First Light",
+     "v": 87
+    },
+    {
+     "n": "Control Resonant",
+     "v": 83
+    }
+   ],
+   "suffisso": "",
+   "evidenzia_top": 1,
+   "messaggio": "Il vincitore si scopre ai *Game Awards*, il 10 dicembre.",
+   "domanda": [
+    "Chi deve",
+    "*vincere?*"
+   ],
+   "domanda2": "Scrivi il tuo gioco dell'anno 👇",
+   "fonte": "METACRITIC, METASCORE AL 02/12/2026 (PIATTAFORMA PRINCIPALE) · CANDIDATI GAME OF THE YEAR AI THE GAME AWARDS 2026 (SKY TG24, 18/11/2026)",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "I 6 candidati al gioco dell'anno dei Game Awards 2026 e il loro voto su Metacritic 🎮 GTA 6 è a 99, il remake di Zelda: Ocarina of Time a 95, Control Resonant a 83. Il 10 dicembre si scopre chi vince: chi deve vincere secondo te?",
+   "hashtag": "#gta6 #videogiochi",
+   "copertina": [
+    "Gioco",
+    "dell'anno:",
+    "i *voti*"
+   ],
+   "copertina_numero": "99/100",
+   "copertina_tema": "vice",
+   "frasi": [
+    "I 6 candidati al gioco dell'anno",
+    "Primo *GTA 6*: 99",
+    "Poi il remake di *Zelda*: 95",
+    "Ultimo *Control Resonant*: 83"
+   ],
+   "argomento": "Game Awards",
+   "icona": "🏆",
+   "copertina_titolo": "Gioco dell'anno: *i voti*",
+   "dec": 0
+  },
+  {
+   "id": "P20-pressa-intero",
+   "template": "pressa",
+   "numero": 61,
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Chi esce",
+    "*intero?*"
+   ],
+   "oggetti": [
+    "panettone",
+    "anguria",
+    "pallina_natale",
+    "telefono",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Panettone, anguria, pallina dell'albero, smartphone… e il vecchio cellulare 💥 Chi pensavi che ne uscisse intero? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Chi esce",
+    "*intero?*"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "🎄",
+   "copertina_titolo": "Chi esce *intero?*"
+  },
+  {
+   "id": "S11-italia-slovacchia",
+   "template": "sfida",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 62,
+   "a": {
+    "n": "Italia",
+    "f": "🇮🇹",
+    "art": "l'Italia"
+   },
+   "b": {
+    "n": "Slovacchia",
+    "f": "🇸🇰",
+    "art": "la Slovacchia"
+   },
+   "hook": [
+    "Italia contro Slovacchia:",
+    "*5 round*"
+   ],
+   "round": [
+    {
+     "frase": "Chi guadagna *di più?*",
+     "a": 28496,
+     "b": 21361,
+     "vince": "alto",
+     "unita": "€",
+     "dec": 0
+    },
+    {
+     "frase": "Chi esce prima *di casa?*",
+     "a": 30.2,
+     "b": 30.9,
+     "vince": "basso",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi vive *più a lungo?*",
+     "a": 83.7,
+     "b": 78.4,
+     "vince": "alto",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi paga meno *la luce?*",
+     "a": 31.4,
+     "b": 19.9,
+     "vince": "basso",
+     "unita": "cent",
+     "dec": 1
+    },
+    {
+     "frase": "Prezzi saliti *di meno?*",
+     "a": 5.6,
+     "b": 2.9,
+     "vince": "basso",
+     "unita": "%",
+     "dec": 1
+    }
+   ],
+   "domanda": [
+    "Dove vivresti",
+    "*meglio?*"
+   ],
+   "domanda2": "Scrivi ITALIA o SLOVACCHIA 👇",
+   "fonte": "EUROSTAT: STIPENDIO NETTO ANNUO 2025 (SINGLE SENZA FIGLI, SALARIO MEDIO, IN PPS: PARITÀ DI POTERE D'ACQUISTO), ETÀ DI USCITA DI CASA 2025, SPERANZA DI VITA ALLA NASCITA 2024, LUCE PER FAMIGLIE 1° SEM. 2026 (CENT/KWH, 2.500-5.000 KWH, TASSE INCLUSE), INFLAZIONE OTTOBRE 2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Italia contro Slovacchia in 5 round: stipendi, casa, salute, luce e prezzi 🇮🇹🇸🇰 Lì si esce di casa a 30,9 anni, più tardi che da noi (30,2), e si vive 5 anni di meno. Ma la luce costa 19,9 centesimi al kWh, da noi 31,4. Come finisce secondo te? Dove vivresti meglio?",
+   "hashtag": "#italia #slovacchia",
+   "argomento": "Sfida",
+   "icona": "🇮🇹🇸🇰",
+   "copertina_numero": "",
+   "copertina_titolo": "Italia contro *Slovacchia*"
+  },
+  {
+   "id": "D33-casa-di-proprieta",
+   "template": "asse",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 63,
+   "kicker": "PERSONE CHE VIVONO IN UNA CASA DI PROPRIETÀ · 2025",
+   "hook": [
+    "Casa di proprietà: Italia *77%*,",
+    "Germania 47%"
+   ],
+   "min": 0,
+   "max": 100,
+   "passo": 20,
+   "unita": "punti",
+   "voci": [
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 47.2
+    },
+    {
+     "n": "Austria",
+     "f": "🇦🇹",
+     "v": 54.2
+    },
+    {
+     "n": "Danimarca",
+     "f": "🇩🇰",
+     "v": 58.4
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 61.4
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 68.8
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 70.9
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 73.6
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 77.1,
+     "focus": true
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 87.2
+    },
+    {
+     "n": "Croazia",
+     "f": "🇭🇷",
+     "v": 91.4
+    },
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 93.2
+    },
+    {
+     "n": "Slovacchia",
+     "f": "🇸🇰",
+     "v": 93.8
+    }
+   ],
+   "media": {
+    "label": "MEDIA UE",
+    "v": 68.5
+   },
+   "messaggio": "In Germania *più di metà* della gente non vive in una casa sua.",
+   "domanda": [
+    "Tu sei in affitto",
+    "o *in casa tua?*"
+   ],
+   "domanda2": "Scrivi AFFITTO o PROPRIETÀ 👇",
+   "fonte": "EUROSTAT (EU-SILC), POPOLAZIONE PER TITOLO DI GODIMENTO DELL'ABITAZIONE, 2025 · % CHE VIVE IN UNA CASA DI PROPRIETÀ (LITUANIA DATO PROVVISORIO, NON MOSTRATA)",
+   "fine": "Seguici per i numeri che parlano di noi.",
+   "didascalia": "In Italia il 77,1% delle persone vive in una casa di proprietà, più della media UE (68,5%) 🏠 In Germania solo il 47,2%, in Slovacchia il 93,8%. Tu sei in affitto o in casa tua?",
+   "hashtag": "#casa #europa",
+   "copertina": [
+    "Casa tua",
+    "o in *affitto?*"
+   ],
+   "copertina_numero": "77,1%",
+   "frasi": [
+    "Chi vive in una casa sua",
+    "Media UE: *68,5%*",
+    "Italia: *77,1%*",
+    "Germania: *meno di 1 su 2*"
+   ],
+   "argomento": "Casa",
+   "icona": "🏠",
+   "copertina_titolo": "Casa di proprietà: Italia *77%*"
   }
  ]
 }
