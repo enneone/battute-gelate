@@ -140,3 +140,15 @@
   - 21:15 **D31 speranza di vita** (classifica3d, arancio, pubblico salute): Eurostat demo_mlexpec 2024, Italia 83,7 anni, terza in UE dietro Spagna (84,0) e Svezia (83,8); media UE 81,5, Bulgaria 75,8.
 - Fonti lette in sessione: API Eurostat (yth_demo_030, earn_nt_net, demo_mlexpec, nrg_pc_204, prc_hicp_minr, edat_lfse_03, lfsa_ehomp).
 - Calendario pieno fino al 7/12 (4 Reel al giorno). Prossimo rifornimento: dall'8/12.
+
+## 02/12/2026 (controllo automatico del mattino)
+- Post del 1/12 (console, due presse, spiegone regali di Natale) tutti pubblicati, nessuno in errore; quelli di oggi (italiani all'estero, pressa, Italia-Portogallo, ristoranti) in attesa. Nessuna riprogrammazione.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 137. SP03 regali di Natale solo 7 visualizzazioni (20% oltre 3 s, 1,6 s di visione media); pressa 15:00 143 (62,1%), pressa 18:30 137, console 127. Marvel incassi sale a 230.
+- Cambiato in base ai dati: **spiegone in pausa fino al 15/12** (SP01 25, SP03 7; la condizione di ieri, SP03 sopra 100, non è stata raggiunta; se domani risale, la pausa si ritira); 12:30 su gaming, il tema che rende di più (media 203); sfida vinta dall'Italia dopo il 2-4 con l'Austria; template `barre` con il campo `dec`.
+- Programmati (video dal commit 1b41f94), tutti l'8/12:
+  - 12:30 **D32 gioco dell'anno** (barre, carta, pubblico gaming): Metacritic al 2/12, i 6 candidati GOTY ai Game Awards 2026 (Sky TG24, 18/11): GTA VI 99, Zelda: Ocarina of Time (remake) 95, Resident Evil Requiem 89, Phantom Blade Zero 88, 007 First Light 87, Control Resonant 83.
+  - 15:00 **P20 pressa** "Chi esce intero?" (nero): panettone, anguria, pallina di Natale, smartphone, cellulare.
+  - 18:30 **S11 Italia-Slovacchia** (sfida, carta, 3-2 per l'Italia): solo Eurostat (stipendio netto 2025 in PPS 28.496 contro 21.361, uscita di casa 2025 30,2 contro 30,9, speranza di vita 2024 83,7 contro 78,4, luce famiglie 1° sem. 2026 31,4 contro 19,9, inflazione ottobre 2026 5,6 contro 2,9).
+  - 21:15 **D33 casa di proprietà** (asse, arancio, pubblico casa): Eurostat ilc_lvho02 2025, Italia 77,1% (media UE 68,5%), Germania 47,2% ultima, Slovacchia 93,8% prima.
+- Fonti lette in sessione: API Eurostat (yth_demo_030, earn_nt_net, demo_mlexpec, nrg_pc_204, prc_hicp_minr, edat_lfse_03, ilc_lvho02), pagine Metacritic dei 6 giochi, Sky TG24 sulle nomination.
+- Calendario pieno fino all'8/12 (4 Reel al giorno). Prossimo rifornimento: dal 9/12.
