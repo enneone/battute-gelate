@@ -152,3 +152,16 @@
   - 21:15 **D33 casa di proprietà** (asse, arancio, pubblico casa): Eurostat ilc_lvho02 2025, Italia 77,1% (media UE 68,5%), Germania 47,2% ultima, Slovacchia 93,8% prima.
 - Fonti lette in sessione: API Eurostat (yth_demo_030, earn_nt_net, demo_mlexpec, nrg_pc_204, prc_hicp_minr, edat_lfse_03, ilc_lvho02), pagine Metacritic dei 6 giochi, Sky TG24 sulle nomination.
 - Calendario pieno fino all'8/12 (4 Reel al giorno). Prossimo rifornimento: dal 9/12.
+
+## 03/12/2026 (controllo automatico del mattino)
+- Post del 2/12 (italiani all'estero, pressa, Italia-Portogallo, ristoranti) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 137. D22 italiani all'estero 136 con 2 condivisioni e 1 salvataggio (primo Reel con interazioni); pressa 135 (52,8%); Italia-Portogallo 121; **SP04 ristoranti (spiegone) 3**. SP03 risale solo a 30.
+- Cambiato in base ai dati: **spiegone fuori dal piano fino al 15/12** e **SP05 negozi di stasera (3/12 21:15) sostituito** con D34 Steam record (stesso post Metricool aggiornato, nuovo video e copertina); template `hype` con campo `persone` (numeri senza "$"); template `asse` con distacco misurato dall'ultimo quando il focus è il primo; sfida persa dall'Italia (2-4) dopo il 3-2 con la Slovacchia.
+- Programmati (video dal commit 29d7f54):
+  - 3/12 21:15 **D34 Steam record** (hype, nero, pubblico gaming): SteamDB, picco di utenti connessi insieme 43.505.724 l'11/10/2026 (GamesRadar 12/10/2026), 40.270.997 il 2/3/2025 (GamesRadar), 24.776.635 il 12/12/2020 (PC Gamer).
+  - 9/12 12:30 **D35 figli per donna** (classifica3d, carta, pubblico famiglia): Eurostat tps00199 2024, Italia 1,18 (come l'Estonia); meno solo Malta 1,01, Spagna 1,10, Lituania 1,11, Polonia 1,14; Francia 1,61, Bulgaria 1,72.
+  - 9/12 15:00 **P21 pressa** "Resiste o esplode?" (nero): pomodoro, pallina antistress, pallina di Natale, anguria, cellulare.
+  - 9/12 18:30 **S12 Italia-Irlanda** (sfida, carta, 2-4): solo Eurostat (stipendio netto 2025 in PPS 28.496 contro 34.060, uscita di casa 2025 30,2 contro 26,9, speranza di vita 2024 83,7 contro 83,1, luce famiglie 1° sem. 2026 31,4 contro 38,7, inflazione ottobre 2026 5,6 contro 4,2, laureati 25-34 anni 2025 31,1 contro 66,8).
+  - 9/12 21:15 **D36 social network** (asse, arancio, pubblico tecnologia): Eurostat isoc_ci_ac_i 2025, persone 16-74 anni che usano i social: Italia 56,4%, ultima in UE (Germania 59,2%, media UE 67,3%, Danimarca 89,7%).
+- Fonti lette in sessione: API Eurostat (tps00199, isoc_ci_ac_i, yth_demo_030, demo_mlexpec, earn_nt_net, nrg_pc_204, prc_hicp_minr, edat_lfse_03), GamesRadar (12/10/2026 e marzo 2025), Kotaku, PC Gamer (12/12/2020).
+- Calendario pieno fino al 9/12 (4 Reel al giorno). Prossimo rifornimento: dal 10/12.
