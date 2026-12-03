@@ -355,3 +355,29 @@ Aggiornati: Marvel incassi 230 (era 200), ore lavorate 114, pressa 30/11 150 e 1
 - Sfida: dopo il 2-4 con l'Austria (7/12), Italia-Slovacchia **3-2** su 5 round (stesse fonti Eurostat; tolto il round laureati, già usato il 7/12, che avrebbe dato 3-3).
 - Template `barre`: nuovo campo `dec` per i decimali (prima i voti uscivano come "99,0").
 - Da tenere d'occhio per i prossimi rifornimenti: Spotify Wrapped 2026 (di solito esce nei primi giorni di dicembre) per il pubblico TV e musica; Avengers: Doomsday (18/12) per il cinema; vincitore dei Game Awards (10/12) come seguito gaming.
+
+## 3 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+51 Reel nel periodo (19/11-2/12), mediana **137** visualizzazioni. Post del 2/12 letti dopo circa 13-22 ore.
+
+| Reel (2/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D22 italiani all'estero (12:30) | punti | lavoro/estero | 136 | 123 | 33,1% | 5,0 s | **3** (2 cond., 1 salv.) |
+| P14 pressa (15:00, nero) | pressa | pressa | 135 | 124 | 52,8% | 7,2 s | 0 |
+| S05 Italia-Portogallo (18:30) | sfida | soldi e lavoro | 121 | 109 | 37,8% | 6,2 s | 0 |
+| SP04 ristoranti (21:15) | spiegone | cibo/consumi | **3** | 3 | 0,0% | 1,8 s | 0 |
+
+Aggiornati: SP03 regali di Natale 30 (era 7), pressa 1/12 152 e 144, console 127, Marvel incassi 230.
+
+**Per template** (Reel Che Numeri dal 22/11): pressa 15:00 media ~142 (52-71% oltre 3 s, sempre la tenuta migliore); sfide 5 uscite 121-156 (media 133); punti 2 uscite 462 e 136; hype 142 e 130; countdown 128-148; spiegone 4 uscite **158, 25, 30, 3**.
+**Per tema**: gaming media ~190 (trainata da D03), cinema ~170, soldi/lavoro ed Eurostat 105-145, consumi/Natale (spiegoni) sotto 35.
+
+- Migliori: P01 pressa (1.522), D03 GTA 6 copie (462), Marvel incassi (230).
+- Peggiori: SP04 ristoranti (3), SP01 Black Friday (25), SP03 regali (30): tutti spiegoni arancio con tema consumi. Il pubblico scorre via nel primo secondo (1,2-1,8 s di visione media): il problema è l'apertura dello spiegone, non l'orario (alle 21:15 i Reel di dati arancio fanno 114-148).
+- D22 italiani all'estero: primo Reel con condivisioni e un salvataggio. Tema "andare via dall'Italia" da riprendere.
+
+### Decisioni (3/12)
+- **Spiegone fuori dal piano fino al 15/12** (3 delle ultime 4 uscite sotto metà mediana, SP04 a 3). Anche **SP05 negozi di stasera (3/12 21:15) è stato sostituito** con D34 Steam record (hype, nero, gaming): il post Metricool è stato aggiornato con il nuovo video. Prima di riprenderlo, lo spiegone va ripensato (apertura con un numero e movimento subito, come l'hype).
+- Gaming resta il tema migliore: D34 Steam stasera, poi D32 GOTY l'8/12. Nessun seguito obbligato (nessun Reel nuovo sopra 411).
+- Sfida: dopo il 3-2 con la Slovacchia (8/12), Italia-Irlanda **2-4** il 9/12 (6 round Eurostat, con i laureati).
+- Template `hype`: nuovo campo `persone` per numeri che non sono soldi (niente "$"). Template `asse`: se il focus è il primo della lista, il distacco si misura dall'ultimo (prima mostrava "+0,0").
+- Idea per i prossimi giorni: seguito su "italiani che vanno all'estero" (unico Reel con condivisioni), Game Awards il 10/12 (vincitore), Avengers: Doomsday il 18/12.

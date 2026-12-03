@@ -27,7 +27,7 @@
 <script>
 let R, ENDS = 0, T = {}, MAXV = 1;
 const FLOOR = 1500, HOR = 1500, BW = 230;
-const money = (v) => v >= 1e9 ? fmt(v / 1e9, v % 1e9 ? 2 : 0).replace(/,00$/, '') + ' mld $' : fmt(v / 1e6) + ' mln $';
+const money = (v) => R && R.persone ? fmt(v / 1e6, 1) + ' mln' : v >= 1e9 ? fmt(v / 1e9, v % 1e9 ? 2 : 0).replace(/,00$/, '') + ' mld $' : fmt(v / 1e6) + ' mln $';
 
 function setup(reel, handle) {
   R = reel; base(reel, handle); hookBlock(reel);
@@ -83,7 +83,7 @@ function setTime(t) {
   // fase 1: numero che gira
   const out = easeIO((t - T.out) / 0.5);
   const cnt = R.valore * easeIO((t - T.count) / (T.countEnd - T.count));
-  $('big').innerHTML = fmt(Math.round(cnt)) + '<small>$</small>';
+  $('big').innerHTML = fmt(Math.round(cnt)) + (R.persone ? '' : '<small>$</small>');
   const pulse = t >= T.countEnd ? 1 + 0.06 * Math.sin(cl((t - T.countEnd) / 0.3) * Math.PI) : 1;
   for (const id of ['title', 'big', 'lbl']) { const el = $(id); el.style.opacity = 1 - out; el.style.transform = `translateY(${-out * 160}px) scale(${id === 'big' ? pulse : 1})`; el.style.transformOrigin = '0 50%'; }
   $('kick').style.opacity = 1;

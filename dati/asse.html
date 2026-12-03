@@ -81,13 +81,13 @@ function setTime(t) {
   // distacco tra il primo e il focus
   const gp = (t - T.gap) / 0.6;
   if (gp > 0) {
-    const a = IT[0], b = IT.find(x => x.focus), ya = y0 + H + 100;
+    const b = IT.find(x => x.focus), a = b === IT[0] ? IT[IT.length - 1] : IT[0], rev = b === IT[0], ya = y0 + H + 100;
     const xa = sx(a.v), xb = lerp(xa, sx(b.v), easeIO(gp));
     cx.strokeStyle = '#FF5B4A'; cx.lineWidth = 6; cx.lineCap = 'round';
     cx.beginPath(); cx.moveTo(xa, ya); cx.lineTo(xb, ya); cx.stroke();
     cx.beginPath(); cx.moveTo(xa, ya - 16); cx.lineTo(xa, ya + 16); cx.moveTo(xb, ya - 16); cx.lineTo(xb, ya + 16); cx.stroke();
     cx.globalAlpha = cl(gp * 2); cx.font = '700 44px Geist'; cx.fillStyle = '#FF5B4A'; cx.textAlign = 'center';
-    cx.textAlign = 'right'; cx.fillText(`+${fmt(b.v - a.v, 1)} ${R.unita || ''}`, xa - 24, ya + 16); cx.globalAlpha = 1;
+    if (rev) { cx.fillText(`−${fmt(a.v - b.v, 1)} ${R.unita || ''}`, (xa + sx(b.v)) / 2, ya + 70); } else { cx.textAlign = 'right'; cx.fillText(`+${fmt(b.v - a.v, 1)} ${R.unita || ''}`, xa - 24, ya + 16); } cx.globalAlpha = 1;
   }
   
   domanda(t, T.q, R);

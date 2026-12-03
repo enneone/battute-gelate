@@ -5107,6 +5107,388 @@
    "argomento": "Casa",
    "icona": "🏠",
    "copertina_titolo": "Casa di proprietà: Italia *77%*"
+  },
+  {
+   "id": "D34-steam-record",
+   "template": "hype",
+   "numero": 64,
+   "fps": 60,
+   "tema": "nero",
+   "persone": true,
+   "kicker": "IL RECORD DI UTENTI ONLINE",
+   "titolo": "STEAM",
+   "valore": 43505724,
+   "etichetta": "utenti connessi *insieme*",
+   "confronti": [
+    {
+     "n": "2020",
+     "sub": "Record · dicembre",
+     "v": 24776635
+    },
+    {
+     "n": "2025",
+     "sub": "Record · marzo",
+     "v": 40270997
+    },
+    {
+     "n": "2026",
+     "sub": "Record · ottobre",
+     "v": 43505724
+    }
+   ],
+   "volte": [
+    [
+     "1,8",
+     "2020"
+    ]
+   ],
+   "frasi": [
+    "Prima, i record del *2020* e del *2025*",
+    "Poi, a ottobre: *43,5 milioni*",
+    "Il *75%* in più del 2020"
+   ],
+   "domanda": [
+    "Tu giochi",
+    "*su PC?*"
+   ],
+   "domanda2": "Scrivi PC o CONSOLE 👇",
+   "fonte": "STEAMDB, PICCO DI UTENTI CONNESSI CONTEMPORANEAMENTE: 11/10/2026 (VIA GAMESRADAR, 12/10/2026) · 02/03/2025 (VIA GAMESRADAR) · 12/12/2020 (VIA PC GAMER)",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "A ottobre su Steam erano connessi nello stesso momento 43,5 milioni di utenti: il record di sempre 🎮 Nel 2025 il picco era 40,3 milioni, nel 2020 24,8. Tu giochi su PC o su console?",
+   "hashtag": "#steam #videogiochi",
+   "copertina": [
+    "Steam:",
+    "il *record*",
+    "di sempre"
+   ],
+   "copertina_numero": "43,5 MLN",
+   "copertina_tema": "vice",
+   "argomento": "Steam",
+   "icona": "🖥️",
+   "copertina_titolo": "Steam: il *record* di sempre"
+  },
+  {
+   "id": "D35-figli-per-donna",
+   "template": "classifica3d",
+   "numero": 65,
+   "fps": 60,
+   "tema": "carta",
+   "hook": [
+    "In Italia *1,18 figli*",
+    "per donna"
+   ],
+   "sottotitolo": "FIGLI PER DONNA (FECONDITÀ TOTALE) · <b>2024</b>",
+   "suffisso": "",
+   "dec": 2,
+   "voci": [
+    {
+     "n": "Malta",
+     "f": "🇲🇹",
+     "v": 1.01
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 1.1
+    },
+    {
+     "n": "Lituania",
+     "f": "🇱🇹",
+     "v": 1.11
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 1.14
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 1.18,
+     "focus": true
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 1.24
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 1.36
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 1.43
+    },
+    {
+     "n": "Svezia",
+     "f": "🇸🇪",
+     "v": 1.43
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 1.61
+    },
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 1.72
+    }
+   ],
+   "nota": "Meno di noi: *Malta e Spagna*.",
+   "frasi": [
+    "Italia: tra le *più basse* d'Europa",
+    "Germania: *1,36*",
+    "In testa la *Bulgaria*: 1,72"
+   ],
+   "frasi_at": [
+    "Italia",
+    "Germania",
+    "Bulgaria"
+   ],
+   "domanda": [
+    "Quanti figli",
+    "*vorresti?*"
+   ],
+   "domanda2": "Scrivi un numero 👇",
+   "fonte": "EUROSTAT, TASSO DI FECONDITÀ TOTALE, 2024 · FRANCIA DATO PROVVISORIO, POLONIA STIMA PROVVISORIA · ESTONIA ALLA PARI CON L'ITALIA (1,18), NON MOSTRATA · MEDIA UE NON PUBBLICATA",
+   "fine": "Seguici per i numeri che parlano di noi.",
+   "didascalia": "In Italia il tasso di fecondità è 1,18 figli per donna: tra i più bassi d'Europa 👶 Meno di noi solo Malta (1,01), Spagna, Lituania e Polonia. In Francia 1,61, in Bulgaria 1,72. Quanti figli vorresti?",
+   "hashtag": "#figli #natalità",
+   "copertina": [
+    "Figli",
+    "per donna:",
+    "Italia *1,18*"
+   ],
+   "copertina_numero": "1,18",
+   "argomento": "Figli",
+   "icona": "👶",
+   "copertina_titolo": "Figli per donna: Italia *1,18*"
+  },
+  {
+   "id": "P21-pressa-esplode",
+   "template": "pressa",
+   "numero": 66,
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Resiste o",
+    "*esplode?*"
+   ],
+   "oggetti": [
+    "pomodoro",
+    "pallina",
+    "pallina_natale",
+    "anguria",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Pomodoro, pallina antistress, pallina dell'albero, anguria… e il vecchio cellulare 💥 Quali pensavi che esplodessero? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Resiste o",
+    "*esplode?*"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "🍉",
+   "copertina_titolo": "Resiste o *esplode?*"
+  },
+  {
+   "id": "S12-italia-irlanda",
+   "template": "sfida",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 67,
+   "a": {
+    "n": "Italia",
+    "f": "🇮🇹",
+    "art": "l'Italia"
+   },
+   "b": {
+    "n": "Irlanda",
+    "f": "🇮🇪",
+    "art": "l'Irlanda"
+   },
+   "hook": [
+    "Italia contro Irlanda:",
+    "*6 round*"
+   ],
+   "round": [
+    {
+     "frase": "Chi guadagna *di più?*",
+     "a": 28496,
+     "b": 34060,
+     "vince": "alto",
+     "unita": "€",
+     "dec": 0
+    },
+    {
+     "frase": "Chi esce prima *di casa?*",
+     "a": 30.2,
+     "b": 26.9,
+     "vince": "basso",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi vive *più a lungo?*",
+     "a": 83.7,
+     "b": 83.1,
+     "vince": "alto",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi paga meno *la luce?*",
+     "a": 31.4,
+     "b": 38.7,
+     "vince": "basso",
+     "unita": "cent",
+     "dec": 1
+    },
+    {
+     "frase": "Prezzi saliti *di meno?*",
+     "a": 5.6,
+     "b": 4.2,
+     "vince": "basso",
+     "unita": "%",
+     "dec": 1
+    },
+    {
+     "frase": "Chi ha più *laureati?*",
+     "a": 31.1,
+     "b": 66.8,
+     "vince": "alto",
+     "unita": "%",
+     "dec": 1
+    }
+   ],
+   "domanda": [
+    "Dove vivresti",
+    "*meglio?*"
+   ],
+   "domanda2": "Scrivi ITALIA o IRLANDA 👇",
+   "fonte": "EUROSTAT: STIPENDIO NETTO ANNUO 2025 (SINGLE SENZA FIGLI, SALARIO MEDIO, IN PPS: PARITÀ DI POTERE D'ACQUISTO), ETÀ DI USCITA DI CASA 2025, SPERANZA DI VITA ALLA NASCITA 2024, LUCE PER FAMIGLIE 1° SEM. 2026 (CENT/KWH, 2.500-5.000 KWH, TASSE INCLUSE), INFLAZIONE OTTOBRE 2026, LAUREATI 25-34 ANNI 2025",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Italia contro Irlanda in 6 round: stipendi, casa, salute, luce, prezzi e laurea 🇮🇹🇮🇪 Lì lo stipendio netto, a parità di potere d'acquisto, è 34.060 contro i nostri 28.496, e i laureati tra 25 e 34 anni sono il 66,8% (da noi 31,1%). Ma da noi la luce costa meno: 31,4 centesimi al kWh contro 38,7. Come finisce secondo te? Dove vivresti meglio?",
+   "hashtag": "#italia #irlanda",
+   "argomento": "Sfida",
+   "icona": "🇮🇹🇮🇪",
+   "copertina_numero": "",
+   "copertina_titolo": "Italia contro *Irlanda*"
+  },
+  {
+   "id": "D36-social-network",
+   "template": "asse",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 68,
+   "kicker": "PERSONE 16-74 ANNI CHE USANO I SOCIAL NETWORK · 2025",
+   "hook": [
+    "Sui social? Italia *ultima*",
+    "in Europa"
+   ],
+   "min": 0,
+   "max": 100,
+   "passo": 20,
+   "unita": "punti",
+   "voci": [
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 56.4,
+     "focus": true
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 59.2
+    },
+    {
+     "n": "Croazia",
+     "f": "🇭🇷",
+     "v": 61.5
+    },
+    {
+     "n": "Slovacchia",
+     "f": "🇸🇰",
+     "v": 61.9
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 63.3
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 69.5
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 73.0
+    },
+    {
+     "n": "Svezia",
+     "f": "🇸🇪",
+     "v": 74.7
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 81.2
+    },
+    {
+     "n": "Cipro",
+     "f": "🇨🇾",
+     "v": 86.5
+    },
+    {
+     "n": "Danimarca",
+     "f": "🇩🇰",
+     "v": 89.7
+    }
+   ],
+   "media": {
+    "label": "MEDIA UE",
+    "v": 67.3
+   },
+   "messaggio": "In Danimarca li usano *9 persone su 10*.",
+   "domanda": [
+    "Quanto tempo",
+    "passi sui *social?*"
+   ],
+   "domanda2": "Scrivi le ore al giorno 👇",
+   "fonte": "EUROSTAT, PERSONE 16-74 ANNI CHE PARTECIPANO A SOCIAL NETWORK (PROFILO, POST, MESSAGGI), 2025 · % DELLA POPOLAZIONE · FRANCIA NON MOSTRATA (INTERRUZIONE DI SERIE)",
+   "fine": "Seguici per i numeri che parlano di noi.",
+   "didascalia": "Nel 2025 solo il 56,4% degli italiani tra 16 e 74 anni ha usato i social network: il dato più basso dell'Unione Europea 📱 La media UE è 67,3%, in Germania 59,2%, in Danimarca 89,7%. E tu quanto tempo ci passi?",
+   "hashtag": "#social #europa",
+   "copertina": [
+    "Social:",
+    "Italia *ultima*"
+   ],
+   "copertina_numero": "56,4%",
+   "frasi": [
+    "Chi usa i social in Europa",
+    "Media UE: *67,3%*",
+    "Italia: *56,4%*, ultima",
+    "Danimarca: *9 su 10*"
+   ],
+   "argomento": "Social",
+   "icona": "📱",
+   "copertina_titolo": "Social: Italia *ultima* in UE"
   }
  ]
 }
