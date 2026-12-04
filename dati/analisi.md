@@ -381,3 +381,29 @@ Aggiornati: SP03 regali di Natale 30 (era 7), pressa 1/12 152 e 144, console 127
 - Sfida: dopo il 3-2 con la Slovacchia (8/12), Italia-Irlanda **2-4** il 9/12 (6 round Eurostat, con i laureati).
 - Template `hype`: nuovo campo `persone` per numeri che non sono soldi (niente "$"). Template `asse`: se il focus è il primo della lista, il distacco si misura dall'ultimo (prima mostrava "+0,0").
 - Idea per i prossimi giorni: seguito su "italiani che vanno all'estero" (unico Reel con condivisioni), Game Awards il 10/12 (vincitore), Avengers: Doomsday il 18/12.
+
+## 4 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+53 Reel nel periodo (20/11-3/12), mediana **129** visualizzazioni. Post del 3/12 letti dopo circa 12-21 ore.
+
+| Reel (3/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D23 vacanze (12:30) | asse | viaggi | 150 | 129 | 40,0% | 6,2 s | 0 |
+| P15 pressa (15:00, nero) | pressa | pressa | 126 | 124 | 52,5% | 7,3 s | 0 |
+| S06 Italia-Romania (18:30) | sfida | soldi e lavoro | 136 | 120 | 38,0% | 6,2 s | 0 |
+| D34 Steam record (21:15, nero) | hype | gaming | 150 | 133 | 37,9% | 3,8 s | 0 |
+
+Aggiornati: SP04 ristoranti 20 (era 3), D22 italiani all'estero 137 (2 condivisioni, 1 salvataggio), pressa 2/12 136.
+
+**Per template**: pressa 15:00 ~140 (52-72% oltre 3 s); sfide 7 uscite 125-156 (media ~133); hype 142, 130, 150; asse 113-150; spiegone 158, 25, 31, 20.
+**Per tema**: gaming ~190 (D03 462 a trainare), cinema ~170, viaggi 150, soldi/lavoro/Eurostat 110-145.
+
+- Migliori: P01 pressa (1.522), D03 GTA 6 copie (462), Marvel incassi (230).
+- Peggiori: SP04 ristoranti (20), SP01 Black Friday (25), SP03 regali (31): sempre spiegoni.
+- Steam (hype) a 150 visualizzazioni ma solo 3,8 s di visione media: il contatore che parte da 0 forse non trattiene; da osservare sul prossimo hype.
+- Interazioni ancora quasi a zero: l'unico Reel con condivisioni resta D22 (italiani all'estero).
+
+### Decisioni (4/12)
+- Nessun template al doppio della mediana (258), nessun Reel nuovo sopra 3 volte (387): nessun seguito obbligato. Nessun template sotto metà mediana per 4 uscite di fila, a parte lo spiegone già fuori piano fino al 15/12.
+- 10/12: **seguito di D22** con un angolo nuovo (dove vanno gli italiani che partono: nel 2025 la Spagna è prima, ISTAT) alle 12:30, e **Game Awards la sera stessa dello show** (gaming, tema migliore) alle 21:15 con hype nero.
+- Sfida: dopo il 2-4 con l'Irlanda (9/12), Italia-Lituania **3-2** (5 round Eurostat; senza laureati, che avrebbe dato 3-3).
+- Spotify Wrapped 2026 non ancora uscito al 4/12: da ricontrollare domani per il pubblico musica.
