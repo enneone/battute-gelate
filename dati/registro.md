@@ -165,3 +165,15 @@
   - 9/12 21:15 **D36 social network** (asse, arancio, pubblico tecnologia): Eurostat isoc_ci_ac_i 2025, persone 16-74 anni che usano i social: Italia 56,4%, ultima in UE (Germania 59,2%, media UE 67,3%, Danimarca 89,7%).
 - Fonti lette in sessione: API Eurostat (tps00199, isoc_ci_ac_i, yth_demo_030, demo_mlexpec, earn_nt_net, nrg_pc_204, prc_hicp_minr, edat_lfse_03), GamesRadar (12/10/2026 e marzo 2025), Kotaku, PC Gamer (12/12/2020).
 - Calendario pieno fino al 9/12 (4 Reel al giorno). Prossimo rifornimento: dal 10/12.
+
+## 04/12/2026 (controllo automatico del mattino)
+- Post del 3/12 (vacanze, pressa, Italia-Romania, Steam record) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 129. Steam 150 e vacanze 150 i migliori di ieri; pressa 126 (52,5%); Italia-Romania 136.
+- Cambiato in base ai dati: seguito di D22 italiani all'estero (unico Reel con condivisioni) con l'angolo destinazioni; gaming la sera dei Game Awards; sfida vinta dall'Italia dopo il 2-4 con l'Irlanda; spiegone resta fuori fino al 15/12.
+- Programmati (video dal commit e6bd27b), tutti il 10/12:
+  - 12:30 **D37 dove vanno gli espatriati** (barre, carta, pubblico estero e giovani): ISTAT, Migrazioni 2024-2025 (agosto 2026): 109.004 espatri di italiani nel 2025 (-22,7%), Spagna prima meta 12,2%, Germania 11,5%, Svizzera 11,0%, Regno Unito 10,3%.
+  - 15:00 **P22 pressa** "Il budino ce la fa anche stavolta?" (nero): panettone, budino, uovo, pallina antistress, cellulare.
+  - 18:30 **S13 Italia-Lituania** (sfida, carta, 3-2): solo Eurostat (stipendio netto 2025 in PPS 28.496 contro 23.400, uscita di casa 2025 30,2 contro 22,7, speranza di vita 2024 83,7 contro 77,5, luce famiglie 1° sem. 2026 31,4 contro 21,6, inflazione ottobre 2026 5,6 contro 6,1).
+  - 21:15 **D38 Game Awards spettatori** (hype, nero, pubblico gaming): The Game Awards, comunicato 18/12/2025: 171 milioni di livestream stimati nel 2025, 83 nel 2020, 1,9 nel 2014; edizione 2026 il 10/12.
+- Fonti lette in sessione: API Eurostat (earn_nt_net, yth_demo_030, demo_mlexpec, nrg_pc_204, prc_hicp_minr, edat_lfse_03), ISTAT report Migrazioni 2024-2025, Euronews 3/8/2026, thegameawards.com.
+- Calendario pieno fino al 10/12 (4 Reel al giorno). Prossimo rifornimento: dall'11/12.
