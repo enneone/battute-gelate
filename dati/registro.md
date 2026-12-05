@@ -177,3 +177,15 @@
   - 21:15 **D38 Game Awards spettatori** (hype, nero, pubblico gaming): The Game Awards, comunicato 18/12/2025: 171 milioni di livestream stimati nel 2025, 83 nel 2020, 1,9 nel 2014; edizione 2026 il 10/12.
 - Fonti lette in sessione: API Eurostat (earn_nt_net, yth_demo_030, demo_mlexpec, nrg_pc_204, prc_hicp_minr, edat_lfse_03), ISTAT report Migrazioni 2024-2025, Euronews 3/8/2026, thegameawards.com.
 - Calendario pieno fino al 10/12 (4 Reel al giorno). Prossimo rifornimento: dall'11/12.
+
+## 05/12/2026 (controllo automatico del mattino)
+- Post del 4/12 (auto, pressa, Italia-Bulgaria, cibo) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione. Italia-Bulgaria ha statistiche ancora a 0 (da rileggere domani).
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 136. Pressa 136 (60,2% oltre 3 s); auto 122; cibo 119. Prezzi e spesa restano il tema più debole tra i Reel di dati.
+- Cambiato in base ai dati: niente temi prezzi l'11/12; tema caldo soldi con il template `punti` (secondo per resa); tecnologia la sera; sfida persa dall'Italia (1-4) dopo il 3-2 con la Lituania; spiegone resta fuori fino al 15/12. Template `sfida` con "Vincono" per i plurali, template `asse` con campo `distacco_da`.
+- Programmati (video dal commit fa1ad29), tutti l'11/12:
+  - 12:30 **D39 tredicesime** (punti, carta, pubblico soldi e lavoro): CGIA Mestre, dicembre 2026: 44,2 miliardi netti (58,8 lordi) a quasi 36,4 milioni di persone (16,4 milioni pensionati, 19,9 milioni dipendenti), Irpef 14,5 miliardi; Roma 2,79 milioni di beneficiari, Milano 2,5, Napoli 1,44, Torino 1,4.
+  - 15:00 **P23 pressa** "Quale si salva dalla pressa?" (nero): smartphone, pomodoro, pallina di Natale, budino, cellulare.
+  - 18:30 **S14 Italia-Paesi Bassi** (sfida, carta, 1-4): solo Eurostat (stipendio netto 2025 in PPS 28.496 contro 35.169, uscita di casa 2025 30,2 contro 23,4, speranza di vita 2024 83,7 contro 81,9, luce famiglie 1° sem. 2026 31,4 contro 24,4, inflazione ottobre 2026 5,6 contro 3,3).
+  - 21:15 **D40 intelligenza artificiale** (asse, arancio, pubblico tecnologia): Eurostat isoc_ai_iaiu 2025, persone 16-74 anni che hanno usato l'IA generativa: Italia 19,9%, penultima (Romania 17,8%), media UE 32,7%, Danimarca 48,4%; giovani 16-24: Italia 47,2%, UE 63,8%.
+- Fonti lette in sessione: comunicato CGIA "Tredicesime: in arrivo 44,2 miliardi di euro", API Eurostat (isoc_ai_iaiu, earn_nt_net, yth_demo_030, demo_mlexpec, nrg_pc_204, prc_hicp_minr), Eurostat news 10/2/2026, Tgcom24 e Spettacolo.eu su Spotify Wrapped 2026 (non usato: mancano numeri di ascolti).
+- Calendario pieno fino all'11/12 (4 Reel al giorno). Prossimo rifornimento: dal 12/12.
