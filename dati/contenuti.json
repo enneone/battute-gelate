@@ -5745,6 +5745,304 @@
    "argomento": "Game Awards",
    "icona": "🏆",
    "copertina_titolo": "Game Awards: *90 volte* il 2014"
+  },
+  {
+   "id": "D39-tredicesime",
+   "template": "punti",
+   "numero": 73,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "TREDICESIME 2026 · BENEFICIARI ENTRO NATALE",
+   "hook": [
+    "Tredicesima in arrivo:",
+    "*44,2 miliardi*"
+   ],
+   "eroe": {
+    "v": 36400000,
+    "unita_testo": "persone",
+    "testo": "Quasi *36,4 milioni* di italiani la ricevono."
+   },
+   "unita": 400000,
+   "leggenda": "PERSONE",
+   "gruppi": [
+    {
+     "n": "Pensionati",
+     "f": "👴",
+     "v": 16400000,
+     "col": "#F4F4F6",
+     "testo": "Pensionati: *16,4 milioni*."
+    },
+    {
+     "n": "Dipendenti",
+     "f": "💼",
+     "v": 19900000,
+     "col": "#FF5B4A",
+     "testo": "Lavoratori dipendenti: *19,9 milioni*."
+    }
+   ],
+   "verdetto": "Al fisco vanno *14,5 miliardi*.",
+   "classifica_titolo": "Dove arrivano *più tredicesime*",
+   "classifica": [
+    {
+     "n": "Roma",
+     "f": "🏛️",
+     "v": 2790000,
+     "me": true
+    },
+    {
+     "n": "Milano",
+     "f": "🏙️",
+     "v": 2500000
+    },
+    {
+     "n": "Napoli",
+     "f": "🌋",
+     "v": 1440000
+    },
+    {
+     "n": "Torino",
+     "f": "🚗",
+     "v": 1400000
+    }
+   ],
+   "domanda": [
+    "Come spendi",
+    "la *tredicesima?*"
+   ],
+   "domanda2": "Regali, bollette o risparmi? 👇",
+   "fonte": "CGIA MESTRE, UFFICIO STUDI, DICEMBRE 2026 · 44,2 MILIARDI NETTI (58,8 LORDI) · BENEFICIARI ENTRO NATALE · IRPEF TRATTENUTA 14,5 MILIARDI · PROVINCE PER NUMERO DI BENEFICIARI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "A dicembre arrivano 44,2 miliardi di tredicesime nette a quasi 36,4 milioni di italiani 💶 16,4 milioni sono pensionati, 19,9 milioni lavoratori dipendenti. Al fisco vanno 14,5 miliardi di Irpef, e per i regali di Natale se ne spenderanno circa 10. Tu come la spendi?",
+   "hashtag": "#tredicesima #natale",
+   "copertina": [
+    "Tredicesima:",
+    "quanto *arriva*"
+   ],
+   "copertina_numero": "44,2 MLD",
+   "frasi": [
+    "Pensionati: *16,4 milioni*",
+    "Dipendenti: *19,9 milioni*",
+    "Al fisco *14,5 miliardi*",
+    "Roma prima: *2,79 milioni*"
+   ],
+   "argomento": "Tredicesima",
+   "icona": "💶",
+   "copertina_titolo": "Tredicesime in *arrivo*"
+  },
+  {
+   "id": "P23-pressa-salva",
+   "template": "pressa",
+   "numero": 74,
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Quale si salva",
+    "dalla *pressa?*"
+   ],
+   "oggetti": [
+    "telefono",
+    "pomodoro",
+    "pallina_natale",
+    "budino",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Smartphone, pomodoro, pallina dell'albero, budino… e il vecchio cellulare 💥 Quale pensavi che si salvasse? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Quale",
+    "si salva?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "📱",
+   "copertina_titolo": "Quale *si salva?*"
+  },
+  {
+   "id": "S14-italia-paesi-bassi",
+   "template": "sfida",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 75,
+   "a": {
+    "n": "Italia",
+    "f": "🇮🇹",
+    "art": "l'Italia"
+   },
+   "b": {
+    "n": "Paesi Bassi",
+    "f": "🇳🇱",
+    "art": "i Paesi Bassi"
+   },
+   "hook": [
+    "Italia contro Paesi Bassi:",
+    "*5 round*"
+   ],
+   "round": [
+    {
+     "frase": "Chi guadagna *di più?*",
+     "a": 28496,
+     "b": 35169,
+     "vince": "alto",
+     "unita": "€",
+     "dec": 0
+    },
+    {
+     "frase": "Chi esce prima *di casa?*",
+     "a": 30.2,
+     "b": 23.4,
+     "vince": "basso",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi vive *più a lungo?*",
+     "a": 83.7,
+     "b": 81.9,
+     "vince": "alto",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi paga meno *la luce?*",
+     "a": 31.4,
+     "b": 24.4,
+     "vince": "basso",
+     "unita": "cent",
+     "dec": 1
+    },
+    {
+     "frase": "Prezzi saliti *di meno?*",
+     "a": 5.6,
+     "b": 3.3,
+     "vince": "basso",
+     "unita": "%",
+     "dec": 1
+    }
+   ],
+   "domanda": [
+    "Dove vivresti",
+    "*meglio?*"
+   ],
+   "domanda2": "Scrivi ITALIA o OLANDA 👇",
+   "fonte": "EUROSTAT: STIPENDIO NETTO ANNUO 2025 (SINGLE SENZA FIGLI, SALARIO MEDIO, IN PPS: PARITÀ DI POTERE D'ACQUISTO), ETÀ DI USCITA DI CASA 2025, SPERANZA DI VITA ALLA NASCITA 2024, LUCE PER FAMIGLIE 1° SEM. 2026 (CENT/KWH, 2.500-5.000 KWH, TASSE INCLUSE), INFLAZIONE OTTOBRE 2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Italia contro Paesi Bassi in 5 round: stipendi, casa, salute, luce e prezzi 🇮🇹🇳🇱 Lì si esce di casa a 23,4 anni, da noi a 30,2, e la luce costa 24,4 centesimi al kWh contro 31,4. Ma da noi si vive quasi 2 anni di più. Come finisce secondo te? Dove vivresti meglio?",
+   "hashtag": "#italia #olanda",
+   "argomento": "Sfida",
+   "icona": "🇮🇹🇳🇱",
+   "copertina_numero": "",
+   "copertina_titolo": "Italia contro *Paesi Bassi*"
+  },
+  {
+   "id": "D40-intelligenza-artificiale",
+   "template": "asse",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 76,
+   "kicker": "PERSONE 16-74 ANNI CHE HANNO USATO L'IA GENERATIVA · 2025",
+   "hook": [
+    "Intelligenza artificiale:",
+    "Italia *penultima*"
+   ],
+   "min": 0,
+   "max": 60,
+   "passo": 10,
+   "unita": "punti",
+   "voci": [
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 17.8
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 19.9,
+     "focus": true
+    },
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 22.5
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 22.7
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 32.3
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 37.5
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 37.9
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 44.1
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 44.7
+    },
+    {
+     "n": "Finlandia",
+     "f": "🇫🇮",
+     "v": 46.3
+    },
+    {
+     "n": "Danimarca",
+     "f": "🇩🇰",
+     "v": 48.4
+    }
+   ],
+   "media": {
+    "label": "MEDIA UE",
+    "v": 32.7
+   },
+   "messaggio": "Tra i giovani *47%*, contro il 64% UE.",
+   "domanda": [
+    "Tu usi",
+    "l'*intelligenza artificiale?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, USO DI STRUMENTI DI IA GENERATIVA NEGLI ULTIMI 3 MESI, 2025 (ISOC_AI_IAIU) · % PERSONE 16-74 ANNI · GIOVANI 16-24 ANNI: ITALIA 47,2%, UE 63,8%",
+   "fine": "Seguici per i numeri che parlano di noi.",
+   "didascalia": "Nel 2025 solo il 19,9% degli italiani tra 16 e 74 anni ha usato strumenti di intelligenza artificiale generativa: penultimi in UE, davanti solo alla Romania 🤖 La media UE è 32,7%, in Germania 32,3%, in Danimarca 48,4%. E tu la usi?",
+   "hashtag": "#intelligenzaartificiale #europa",
+   "copertina": [
+    "IA:",
+    "Italia *penultima*"
+   ],
+   "copertina_numero": "19,9%",
+   "frasi": [
+    "Chi usa l'IA in Europa",
+    "Media UE: *32,7%*",
+    "Italia: *19,9%*, penultima",
+    "Danimarca: *quasi 1 su 2*"
+   ],
+   "argomento": "IA",
+   "icona": "🤖",
+   "copertina_titolo": "IA: Italia *penultima* in UE",
+   "distacco_da": "Danimarca"
   }
  ]
 }

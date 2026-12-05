@@ -81,7 +81,7 @@ function setTime(t) {
   // distacco tra il primo e il focus
   const gp = (t - T.gap) / 0.6;
   if (gp > 0) {
-    const b = IT.find(x => x.focus), a = b === IT[0] ? IT[IT.length - 1] : IT[0], rev = b === IT[0], ya = y0 + H + 100;
+    const b = IT.find(x => x.focus), a = R.distacco_da ? IT.find(x => x.n === R.distacco_da) : (b === IT[0] ? IT[IT.length - 1] : IT[0]), rev = R.distacco_da ? a.v > b.v : b === IT[0], ya = y0 + H + 100;
     const xa = sx(a.v), xb = lerp(xa, sx(b.v), easeIO(gp));
     cx.strokeStyle = '#FF5B4A'; cx.lineWidth = 6; cx.lineCap = 'round';
     cx.beginPath(); cx.moveTo(xa, ya); cx.lineTo(xb, ya); cx.stroke();

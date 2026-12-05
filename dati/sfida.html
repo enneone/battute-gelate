@@ -59,13 +59,14 @@ function setup(reel, handle) {
   // il vincitore di ogni round: "alto" vince chi ha di piu', "basso" chi ha di meno
   let sa = 0, sb = 0;
   RES = RN.map(r => { const w = r.a === r.b ? 0 : ((r.vince === 'basso') === (r.a < r.b) ? 1 : 2); if (w === 1) sa++; if (w === 2) sb++; return { w, sa, sb }; });
-  const fin = sa === sb ? 'Finisce *pari*' : `Vince ${sa > sb ? reel.a.art || reel.a.n : reel.b.art || reel.b.n}`;
+  const WN = sa > sb ? (reel.a.art || reel.a.n) : (reel.b.art || reel.b.n), VB = /^(i|gli|le) /i.test(WN) ? 'Vincono' : 'Vince';
+  const fin = sa === sb ? 'Finisce *pari*' : `${VB} ${WN}`;
   // frasi: il gancio, poi una frase per round, poi il risultato
   reel = Object.assign({}, reel, { frasi: RN.map(r => r.frase).concat([`${fin.replace(/\*/g, '')}: *${Math.max(sa, sb)}-${Math.min(sa, sb)}*`]) });
   R = reel;
   base(reel, handle); hookBlock(reel);
   for (const [k, s] of [['a', reel.a], ['b', reel.b]]) { $('f' + k).textContent = s.f; $('n' + k).textContent = s.n; $('l' + k).textContent = s.f; $('vf' + k).textContent = s.f; }
-  $('sw').innerHTML = hl(sa === sb ? 'Finisce *pari*' : `Vince *${sa > sb ? (reel.a.art || reel.a.n) : (reel.b.art || reel.b.n)}*`);
+  $('sw').innerHTML = hl(sa === sb ? 'Finisce *pari*' : `${VB} *${WN}*`);
   $('sr').textContent = `${sa} – ${sb}`;
   T.sb = 2.3; T.r0 = 2.6; T.fin = T.r0 + RN.length * RD + 0.1; T.q = T.fin + 2.7; ENDS = T.q + 2.6;
   setFrasi(RN.map((r, k) => T.r0 + k * RD).concat([T.fin]));

@@ -407,3 +407,30 @@ Aggiornati: SP04 ristoranti 20 (era 3), D22 italiani all'estero 137 (2 condivisi
 - 10/12: **seguito di D22** con un angolo nuovo (dove vanno gli italiani che partono: nel 2025 la Spagna è prima, ISTAT) alle 12:30, e **Game Awards la sera stessa dello show** (gaming, tema migliore) alle 21:15 con hype nero.
 - Sfida: dopo il 2-4 con l'Irlanda (9/12), Italia-Lituania **3-2** (5 round Eurostat; senza laureati, che avrebbe dato 3-3).
 - Spotify Wrapped 2026 non ancora uscito al 4/12: da ricontrollare domani per il pubblico musica.
+
+## 5 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+54 Reel nel periodo (21/11-4/12), mediana **136** visualizzazioni. Post del 4/12 letti dopo circa 13-23 ore.
+
+| Reel (4/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| Auto ogni 1.000 abitanti (12:30) | asse/classifica | auto/consumi | 122 | 110 | 47,7% | 6,0 s | 0 |
+| P pressa (15:00, nero) | pressa | pressa | 136 | 124 | **60,2%** | 9,4 s | 0 |
+| S07 Italia-Bulgaria (18:30) | sfida | soldi e lavoro | 0 (non ancora letto) | 0 | – | – | – |
+| Cibo prezzi UE (21:15) | asse | cibo e prezzi | 119 | 106 | 39,8% | 5,1 s | 0 |
+
+Aggiornati: D34 Steam 150, D23 vacanze 150, S06 Italia-Romania 136, D22 italiani all'estero 138 (2 condivisioni, 1 salvataggio).
+
+**Per template**: pressa 15:00 ~140 (52-72% oltre 3 s, sempre la tenuta migliore); sfide 8 uscite 125-156 (Bulgaria da rileggere); asse 113-150; hype 142, 130, 150; spiegone 158, 25, 31, 20 (fuori piano).
+**Per tema**: gaming ~190, cinema ~170, viaggi 150, auto 122, soldi/lavoro/Eurostat 110-145, cibo e prezzi 89-119 (il più debole tra i temi di dati).
+
+- Migliori: P01 pressa (1.522), D03 GTA 6 copie (462), Marvel incassi (230).
+- Peggiori: SP04 ristoranti (20), SP01 Black Friday (25), SP03 regali (31).
+- Prezzi e spesa restano sotto la mediana (rincari 89, inflazione 117, cibo 119): meno temi "prezzi" nei prossimi giorni.
+- Italia-Bulgaria risulta a 0 su tutto: quasi certamente statistica non ancora raccolta (il post è pubblicato). Da rileggere domani.
+- Spotify Wrapped 2026 uscito il 2-3/12 (Geolier primo in Italia) ma senza numeri di ascolti per la classifica italiana: niente Reel finché non si trova un dato verificato.
+
+### Decisioni (5/12)
+- Nessun template al doppio della mediana (272), nessun Reel nuovo sopra 3 volte (408): nessun seguito obbligato. Spiegone resta fuori fino al 15/12.
+- 11/12: tema caldo soldi alle 12:30 (**tredicesime 2026, CGIA**, uscite il 4-5/12) con il template `punti` (il migliore dopo la pressa: 462 e 137); tecnologia alle 21:15 (**IA generativa, Eurostat 2025**, Italia penultima) al posto di un altro tema prezzi.
+- Sfida: dopo il 3-2 con la Lituania (10/12), Italia-Paesi Bassi **1-4** (stesse fonti Eurostat).
+- Template `sfida`: "Vincono" per i nomi plurali (i Paesi Bassi). Template `asse`: nuovo campo `distacco_da` per misurare il distacco da un paese scelto (D40: Italia-Danimarca −28,5 punti).
