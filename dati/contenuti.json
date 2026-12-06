@@ -6043,6 +6043,273 @@
    "icona": "🤖",
    "copertina_titolo": "IA: Italia *penultima* in UE",
    "distacco_da": "Danimarca"
+  },
+  {
+   "id": "D41-prezzi-case",
+   "template": "asse",
+   "numero": 77,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "PREZZI DELLE CASE · 2015 = 100 · EUROSTAT 2025",
+   "hook": [
+    "Case: in 10 anni",
+    "Italia *+16%*"
+   ],
+   "min": 50,
+   "max": 400,
+   "passo": 50,
+   "unita": "punti",
+   "voci": [
+    {
+     "n": "Finlandia",
+     "f": "🇫🇮",
+     "v": 99.0
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 116.2,
+     "focus": true
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 127.3
+    },
+    {
+     "n": "Belgio",
+     "f": "🇧🇪",
+     "v": 144.9
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 152.7
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 180.6
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 215.2
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 216.8
+    },
+    {
+     "n": "Croazia",
+     "f": "🇭🇷",
+     "v": 227.1
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 263.9
+    },
+    {
+     "n": "Ungheria",
+     "f": "🇭🇺",
+     "v": 366.6
+    }
+   ],
+   "media": {
+    "label": "MEDIA UE",
+    "v": 161.9
+   },
+   "messaggio": "Peggio di noi solo la *Finlandia*.",
+   "distacco_da": "Ungheria",
+   "domanda": [
+    "Compreresti casa",
+    "*adesso?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, INDICE DEI PREZZI DELLE ABITAZIONI (PRC_HPI_A), MEDIA ANNUA 2025, BASE 2015 = 100 · UNGHERIA E MALTA DATI PROVVISORI",
+   "fine": "Seguici per i numeri che parlano di noi.",
+   "didascalia": "Dal 2015 al 2025 i prezzi delle case in Italia sono saliti del 16%: penultimi in UE, meno di noi solo la Finlandia (-1%) 🏠 La media UE è +62%, in Spagna +81%, in Portogallo +164%, in Ungheria sono più che triplicati. Tu compreresti casa adesso?",
+   "hashtag": "#casa #mutuo",
+   "copertina": [
+    "Case:",
+    "Italia *+16%*"
+   ],
+   "copertina_numero": "+16%",
+   "frasi": [
+    "I prezzi delle case dal 2015",
+    "Media UE: *+62%*",
+    "Italia: *+16%*, penultima",
+    "Ungheria: *più che triplicati*"
+   ],
+   "argomento": "Case",
+   "icona": "🏠",
+   "copertina_titolo": "Prezzi delle case in 10 anni: Italia *penultima*"
+  },
+  {
+   "id": "P24-pressa-punti",
+   "template": "pressa",
+   "numero": 78,
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Tu su chi",
+    "*punti?*"
+   ],
+   "oggetti": [
+    "anguria",
+    "telefono",
+    "budino",
+    "uovo",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Anguria, smartphone, budino, uovo… e il vecchio cellulare 💥 Su chi avevi puntato? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Tu su chi",
+    "punti?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "🍉",
+   "copertina_titolo": "Tu su chi *punti?*"
+  },
+  {
+   "id": "S15-italia-belgio",
+   "template": "sfida",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 79,
+   "a": {
+    "n": "Italia",
+    "f": "🇮🇹",
+    "art": "l'Italia"
+   },
+   "b": {
+    "n": "Belgio",
+    "f": "🇧🇪",
+    "art": "il Belgio"
+   },
+   "hook": [
+    "Italia contro Belgio:",
+    "*5 round*"
+   ],
+   "round": [
+    {
+     "frase": "Chi guadagna *di più?*",
+     "a": 28496,
+     "b": 31250,
+     "vince": "alto",
+     "unita": "€",
+     "dec": 0
+    },
+    {
+     "frase": "Chi esce prima *di casa?*",
+     "a": 30.2,
+     "b": 26.2,
+     "vince": "basso",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi vive *più a lungo?*",
+     "a": 83.7,
+     "b": 82.4,
+     "vince": "alto",
+     "unita": "anni",
+     "dec": 1
+    },
+    {
+     "frase": "Chi paga meno *la luce?*",
+     "a": 31.4,
+     "b": 35.8,
+     "vince": "basso",
+     "unita": "cent",
+     "dec": 1
+    },
+    {
+     "frase": "Case rincarate *di meno?*",
+     "a": 16.2,
+     "b": 44.9,
+     "vince": "basso",
+     "unita": "%",
+     "dec": 1
+    }
+   ],
+   "domanda": [
+    "Dove vivresti",
+    "*meglio?*"
+   ],
+   "domanda2": "Scrivi ITALIA o BELGIO 👇",
+   "fonte": "EUROSTAT: STIPENDIO NETTO ANNUO 2025 (SINGLE SENZA FIGLI, SALARIO MEDIO, IN PPS: PARITÀ DI POTERE D'ACQUISTO), ETÀ DI USCITA DI CASA 2025, SPERANZA DI VITA ALLA NASCITA 2024, LUCE PER FAMIGLIE 1° SEM. 2026 (CENT/KWH, 2.500-5.000 KWH, TASSE INCLUSE), PREZZI DELLE CASE 2025 RISPETTO AL 2015",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Italia contro Belgio in 5 round: stipendi, casa, salute, luce e prezzi delle case 🇮🇹🇧🇪 Lì si esce di casa a 26,2 anni, da noi a 30,2, e lo stipendio netto è più alto. Ma da noi la luce costa meno (31,4 centesimi al kWh contro 35,8) e le case dal 2015 sono salite del 16%, lì del 45%. Come finisce secondo te? Dove vivresti meglio?",
+   "hashtag": "#italia #belgio",
+   "argomento": "Sfida",
+   "icona": "🇮🇹🇧🇪",
+   "copertina_numero": "",
+   "copertina_titolo": "Italia contro *Belgio*"
+  },
+  {
+   "id": "D42-avengers-doomsday",
+   "template": "hype",
+   "numero": 80,
+   "fps": 60,
+   "tema": "nero",
+   "persone": false,
+   "kicker": "PRIMO WEEKEND USA · PREVISIONE",
+   "titolo": "DOOMSDAY",
+   "valore": 370000000,
+   "etichetta": "*almeno*, al debutto",
+   "confronti": [
+    {
+     "n": "Infinity War",
+     "sub": "2018",
+     "v": 257698183
+    },
+    {
+     "n": "Brand New Day",
+     "sub": "Record · 2026",
+     "v": 360091572
+    },
+    {
+     "n": "Doomsday",
+     "sub": "Stima minima",
+     "v": 370000000
+    }
+   ],
+   "frasi": [
+    "Infinity War: *258 milioni*",
+    "Il record: *Spider-Man*, 360",
+    "Doomsday: *da 370 a 400*"
+   ],
+   "domanda": [
+    "Lo vai a vedere",
+    "*al cinema?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "BOXOFFICE PRO, PREVISIONE AL 27/11/2026: 370-400 MLN $ NEL PRIMO WEEKEND IN NORD AMERICA (STIMA) · BOX OFFICE MOJO, RECORD DI APERTURA: SPIDER-MAN: BRAND NEW DAY 360,1 MLN $ (31/7/2026), AVENGERS: INFINITY WAR 257,7 MLN $ (2018) · IN ITALIA DAL 16/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Avengers: Doomsday esce il 16 dicembre e secondo le previsioni di Boxoffice Pro può incassare tra 370 e 400 milioni di dollari nel primo weekend negli USA 🎬 Il record è di Spider-Man: Brand New Day, 360 milioni a luglio. Infinity War nel 2018 si era fermato a 258. Lo vai a vedere al cinema?",
+   "hashtag": "#avengers #marvel",
+   "copertina": [
+    "Doomsday:",
+    "verso il *record*"
+   ],
+   "copertina_numero": "370 MLN $",
+   "copertina_tema": "vice",
+   "argomento": "Avengers",
+   "icona": "🎬",
+   "copertina_titolo": "Doomsday: verso il *record*"
   }
  ]
 }

@@ -434,3 +434,27 @@ Aggiornati: D34 Steam 150, D23 vacanze 150, S06 Italia-Romania 136, D22 italiani
 - 11/12: tema caldo soldi alle 12:30 (**tredicesime 2026, CGIA**, uscite il 4-5/12) con il template `punti` (il migliore dopo la pressa: 462 e 137); tecnologia alle 21:15 (**IA generativa, Eurostat 2025**, Italia penultima) al posto di un altro tema prezzi.
 - Sfida: dopo il 3-2 con la Lituania (10/12), Italia-Paesi Bassi **1-4** (stesse fonti Eurostat).
 - Template `sfida`: "Vincono" per i nomi plurali (i Paesi Bassi). Template `asse`: nuovo campo `distacco_da` per misurare il distacco da un paese scelto (D40: Italia-Danimarca −28,5 punti).
+
+## 6 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+55 Reel nel periodo (22/11-5/12), mediana **134** visualizzazioni. Post del 5/12 letti dopo circa 12-21 ore.
+
+| Reel (5/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| Laurea 25-34 anni (12:30) | asse | giovani/istruzione | 118 | 108 | 55,1% | 5,4 s | 0 |
+| P pressa (15:00, nero) | pressa | pressa | 116 | 105 | **58,1%** | 9,3 s | 0 |
+| S08 Italia-Polonia (18:30) | sfida | soldi e lavoro | 0 (non letto) | 0 | – | – | – |
+| Freddo in casa (21:15) | asse/classifica | casa e bollette | 146 | 123 | 44,7% | 6,7 s | 0 |
+
+Aggiornati: Italia-Bulgaria (4/12) ancora **0 su tutto** dopo 2 giorni; Steam 150, vacanze 150, auto 122, pressa 4/12 136.
+
+**Per template**: pressa 15:00 mediana 140 (48-72% oltre 3 s, sempre la tenuta migliore; 116 ieri, la più bassa da due settimane); asse 104-150; hype 142-150; sfide lette 109-156; spiegone fuori piano.
+**Per tema**: gaming ~190, cinema ~170 (Marvel 230), viaggi 150, casa/bollette 146 ieri, istruzione 118, cibo e prezzi 89-119.
+
+- Migliori: P01 pressa (1.522), D03 GTA 6 copie (462), Marvel incassi (230).
+- Peggiori: SP04 ristoranti (20), SP01 Black Friday (25), SP03 regali (31).
+- **Anomalia sfide**: S07 Italia-Bulgaria (4/12) e S08 Italia-Polonia (5/12) risultano pubblicate in Metricool (con link al Reel) ma con statistiche a 0, mentre le altre sfide hanno 109-156. Stesso formato video (1080x1920, 60 fps, 22,5 s, AAC) di S06 Romania che ha 136. Probabile ritardo/errore di raccolta delle statistiche; da ricontrollare domani. Se resta a 0 anche il 6/12 (S09 Croazia), segnalare all'utente di controllare i Reel sul profilo.
+
+### Decisioni (6/12)
+- Nessun template al doppio della mediana (268), nessun Reel nuovo sopra 3 volte (402): nessun seguito obbligato. Spiegone resta fuori fino al 15/12.
+- 12/12: cinema la sera (tema secondo per resa dopo gaming, Marvel 230 il migliore tra i dati) con **Avengers: Doomsday** (in sala dal 16/12, previsione record al debutto USA) in `hype`; casa a pranzo (casa/bollette 146 ieri, sopra mediana) con **prezzi delle case 2015-2025**, Italia penultima in UE.
+- Sfida: dopo l'1-4 con i Paesi Bassi (11/12), una vinta: **Italia-Belgio 3-2**.
