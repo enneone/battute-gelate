@@ -189,3 +189,16 @@
   - 21:15 **D40 intelligenza artificiale** (asse, arancio, pubblico tecnologia): Eurostat isoc_ai_iaiu 2025, persone 16-74 anni che hanno usato l'IA generativa: Italia 19,9%, penultima (Romania 17,8%), media UE 32,7%, Danimarca 48,4%; giovani 16-24: Italia 47,2%, UE 63,8%.
 - Fonti lette in sessione: comunicato CGIA "Tredicesime: in arrivo 44,2 miliardi di euro", API Eurostat (isoc_ai_iaiu, earn_nt_net, yth_demo_030, demo_mlexpec, nrg_pc_204, prc_hicp_minr), Eurostat news 10/2/2026, Tgcom24 e Spettacolo.eu su Spotify Wrapped 2026 (non usato: mancano numeri di ascolti).
 - Calendario pieno fino all'11/12 (4 Reel al giorno). Prossimo rifornimento: dal 12/12.
+
+## 06/12/2026 (controllo automatico del mattino)
+- Post del 5/12 (laurea, pressa, Italia-Polonia, freddo in casa) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- **Anomalia**: S07 Italia-Bulgaria (4/12) e S08 Italia-Polonia (5/12) sono pubblicate (link al Reel presente) ma Metricool dà statistiche a 0 su tutto; le altre sfide hanno 109-156. File video identici nel formato a S06 (136). Da ricontrollare domani insieme a S09 Croazia.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 134. Freddo in casa 146 il migliore di ieri; laurea 118 (55,1%); pressa 116 (58,1%).
+- Cambiato in base ai dati: cinema la sera (Marvel 230 il miglior Reel di dati recente) con Avengers: Doomsday a 4 giorni dall'uscita; casa a pranzo (146 ieri); sfida vinta dall'Italia dopo l'1-4 con i Paesi Bassi; spiegone resta fuori fino al 15/12.
+- Programmati (video dal commit 418859a), tutti il 12/12:
+  - 12:30 **D41 prezzi delle case** (asse, carta, pubblico casa): Eurostat prc_hpi_a 2025, base 2015 = 100: Italia 116,2 (penultima), Finlandia 99,0, media UE 161,9, Spagna 180,6, Portogallo 263,9, Ungheria 366,6 (provvisorio).
+  - 15:00 **P24 pressa** "Tu su chi punti?" (nero): anguria, smartphone, budino, uovo, cellulare.
+  - 18:30 **S15 Italia-Belgio** (sfida, carta, 3-2): solo Eurostat (stipendio netto 2025 in PPS 28.496 contro 31.250, uscita di casa 2025 30,2 contro 26,2, speranza di vita 2024 83,7 contro 82,4, luce famiglie 1° sem. 2026 31,4 contro 35,8, prezzi delle case 2015-2025 +16,2% contro +44,9%).
+  - 21:15 **D42 Avengers: Doomsday** (hype, nero, pubblico cinema): Boxoffice Pro previsione al 27/11/2026 370-400 mln $ al debutto in Nord America (stima); Box Office Mojo: Brand New Day 360,1 mln $ (record), Infinity War 257,7; in Italia dal 16/12 (Napolike 5/10/2026).
+- Fonti lette in sessione: API Eurostat (prc_hpi_a, earn_nt_net, yth_demo_030, demo_mlexpec, nrg_pc_204, nrg_pc_202, prc_hicp_minr), Boxoffice Pro Long Range Forecast, Box Office Mojo top opening weekends, Napolike.
+- Calendario pieno fino al 12/12 (4 Reel al giorno). Prossimo rifornimento: dal 13/12.
