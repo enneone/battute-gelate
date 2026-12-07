@@ -6310,6 +6310,312 @@
    "argomento": "Avengers",
    "icona": "🎬",
    "copertina_titolo": "Doomsday: verso il *record*"
+  },
+  {
+   "id": "D43-aeroporti-italia",
+   "template": "classifica3d",
+   "numero": 81,
+   "fps": 60,
+   "tema": "carta",
+   "hook": [
+    "Fiumicino:",
+    "*51 milioni* di passeggeri"
+   ],
+   "sottotitolo": "PASSEGGERI 2025, IN MILIONI · <b>PRIMI 10 SCALI</b>",
+   "suffisso": "",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Bari",
+     "f": "✈️",
+     "v": 8.0
+    },
+    {
+     "n": "Palermo",
+     "f": "✈️",
+     "v": 9.2
+    },
+    {
+     "n": "Linate",
+     "f": "✈️",
+     "v": 11.1
+    },
+    {
+     "n": "Bologna",
+     "f": "✈️",
+     "v": 11.1
+    },
+    {
+     "n": "Venezia",
+     "f": "✈️",
+     "v": 11.9
+    },
+    {
+     "n": "Catania",
+     "f": "✈️",
+     "v": 12.4
+    },
+    {
+     "n": "Napoli",
+     "f": "✈️",
+     "v": 13.3
+    },
+    {
+     "n": "Bergamo",
+     "f": "✈️",
+     "v": 16.9
+    },
+    {
+     "n": "Malpensa",
+     "f": "✈️",
+     "v": 31.4
+    },
+    {
+     "n": "Fiumicino",
+     "f": "✈️",
+     "v": 51.3,
+     "focus": true
+    }
+   ],
+   "nota": "In tutta Italia *230 milioni* di passeggeri, +5%.",
+   "domanda": [
+    "Da quale aeroporto",
+    "*parti di solito?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "ASSAEROPORTI, TRAFFICO PASSEGGERI 2025 (VIA ITALIAVOLA, 4/2/2026) · TOTALE ITALIA 230,1 MILIONI, +5,0% SUL 2024 · PRIMI 10 SCALI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2025 Roma Fiumicino ha avuto 51,3 milioni di passeggeri, più di Malpensa (31,4) e Bergamo (16,9) messi insieme ✈️ In tutta Italia 230 milioni, +5% sul 2024, e tra i primi 10 scali solo Bergamo è in calo (-2,4%). Da quale aeroporto parti di solito?",
+   "hashtag": "#aeroporti #viaggi",
+   "copertina": [
+    "Aeroporti:",
+    "i più *trafficati*"
+   ],
+   "copertina_numero": "51,3 MLN",
+   "frasi": [
+    "Napoli: *13,3 milioni*",
+    "Bergamo: l'unico *in calo*",
+    "Malpensa: *31,4 milioni*",
+    "Fiumicino: *51,3 milioni*"
+   ],
+   "frasi_at": [
+    "Napoli",
+    "Bergamo",
+    "Malpensa",
+    "Fiumicino"
+   ],
+   "argomento": "Aeroporti",
+   "icona": "✈️",
+   "copertina_titolo": "Gli aeroporti più *trafficati*"
+  },
+  {
+   "id": "P25-pressa-indovina",
+   "template": "pressa",
+   "numero": 82,
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Prima indovina,",
+    "poi *guarda*"
+   ],
+   "oggetti": [
+    "uovo",
+    "lattina",
+    "panettone",
+    "pallina",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Uovo, lattina, panettone, pallina antistress… e il vecchio cellulare 💥 Quanti ne avevi indovinati? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Prima indovina,",
+    "poi guarda"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "🥚",
+   "copertina_titolo": "Prima indovina, poi *guarda*"
+  },
+  {
+   "id": "D44-ricavi-club",
+   "template": "barre",
+   "numero": 83,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "RICAVI 2024/25 · MILIONI DI EURO · DELOITTE",
+   "hook": [
+    "L'Inter incassa",
+    "*meno della metà* del Real"
+   ],
+   "voci": [
+    {
+     "n": "Real Madrid",
+     "v": 1161
+    },
+    {
+     "n": "Barcellona",
+     "v": 975
+    },
+    {
+     "n": "Bayern",
+     "v": 861
+    },
+    {
+     "n": "PSG",
+     "v": 837
+    },
+    {
+     "n": "Liverpool",
+     "v": 836
+    },
+    {
+     "n": "Man. City",
+     "v": 829
+    },
+    {
+     "n": "Arsenal",
+     "v": 822
+    },
+    {
+     "n": "Man. United",
+     "v": 793
+    },
+    {
+     "n": "Tottenham",
+     "v": 673
+    },
+    {
+     "n": "Chelsea",
+     "v": 584
+    },
+    {
+     "n": "Inter",
+     "v": 538
+    },
+    {
+     "n": "Dortmund",
+     "v": 531
+    },
+    {
+     "n": "Atlético",
+     "v": 455
+    },
+    {
+     "n": "Aston Villa",
+     "v": 450
+    },
+    {
+     "n": "Milan",
+     "v": 410
+    },
+    {
+     "n": "Juventus",
+     "v": 402
+    },
+    {
+     "n": "Newcastle",
+     "v": 398
+    },
+    {
+     "n": "Stoccarda",
+     "v": 296
+    },
+    {
+     "n": "Benfica",
+     "v": 283
+    },
+    {
+     "n": "West Ham",
+     "v": 276
+    }
+   ],
+   "suffisso": " mln",
+   "evidenzia_top": 1,
+   "messaggio": "Il Real incassa più di *Inter e Milan insieme*.",
+   "domanda": [
+    "Tifi per una",
+    "*di queste?*"
+   ],
+   "domanda2": "Scrivi la tua squadra 👇",
+   "fonte": "DELOITTE FOOTBALL MONEY LEAGUE 2026 (22/1/2026), RICAVI DELLA STAGIONE 2024/25 IN MILIONI DI EURO, ARROTONDATI · VIA SKY SPORT",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nella stagione 2024/25 il Real Madrid ha incassato 1,16 miliardi di euro: primo al mondo per ricavi 💰 La prima italiana è l'Inter, 11ª con 537,5 milioni, poi Milan (410,4) e Juventus (401,7). Il Real da solo incassa più di Inter e Milan insieme. Tifi per una di queste?",
+   "hashtag": "#calcio #inter",
+   "copertina": [
+    "I club",
+    "più *ricchi*"
+   ],
+   "copertina_numero": "1,16 MLD €",
+   "frasi": [
+    "I club che incassano di più",
+    "In cima il *Real Madrid*",
+    "Inter *11ª*, Milan e Juve dopo",
+    "Solo *3 italiane* nella top 20"
+   ],
+   "argomento": "Calcio",
+   "icona": "⚽",
+   "copertina_titolo": "I club più *ricchi* del mondo",
+   "dec": 0
+  },
+  {
+   "id": "D45-ps5-100-milioni",
+   "template": "hype",
+   "numero": 84,
+   "fps": 60,
+   "tema": "nero",
+   "persone": true,
+   "kicker": "CONSOLE DISTRIBUITE NEL MONDO · SONY",
+   "titolo": "PS5",
+   "valore": 100000000,
+   "etichetta": "*oltre*, distribuite",
+   "confronti": [
+    {
+     "n": "PS3",
+     "sub": "2006",
+     "v": 87400000
+    },
+    {
+     "n": "PS4",
+     "sub": "2013",
+     "v": 117000000
+    },
+    {
+     "n": "PS2",
+     "sub": "Record · 2000",
+     "v": 160000000
+    }
+   ],
+   "frasi": [
+    "PS3: *87,4 milioni*",
+    "PS4: *117 milioni*",
+    "La regina resta la *PS2*: 160"
+   ],
+   "domanda": [
+    "Qual è stata la tua",
+    "*prima console?*"
+   ],
+   "domanda2": "Scrivila nei commenti 👇",
+   "fonte": "SONY INTERACTIVE ENTERTAINMENT, BUSINESS DATA & SALES: PS5 OLTRE 100 MILIONI DI UNITÀ DISTRIBUITE (SELL-IN) AL 10/11/2026 · PS4 OLTRE 117 MLN, PS3 OLTRE 87,4 MLN, PS2 OLTRE 160 MLN · VIA MULTIPLAYER.IT",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "La PS5 ha superato i 100 milioni di console distribuite nel mondo 🎮 Prima di lei ci erano riuscite solo la prima PlayStation, la PS2 e la PS4. La PS4 è arrivata a 117 milioni, la PS2 resta il record con 160. Qual è stata la tua prima console?",
+   "hashtag": "#ps5 #playstation",
+   "copertina": [
+    "PS5:",
+    "*100 milioni*"
+   ],
+   "copertina_numero": "100 MLN",
+   "copertina_tema": "vice",
+   "argomento": "PlayStation",
+   "icona": "🎮",
+   "copertina_titolo": "PS5 a *100 milioni*"
   }
  ]
 }

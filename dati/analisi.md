@@ -458,3 +458,25 @@ Aggiornati: Italia-Bulgaria (4/12) ancora **0 su tutto** dopo 2 giorni; Steam 15
 - Nessun template al doppio della mediana (268), nessun Reel nuovo sopra 3 volte (402): nessun seguito obbligato. Spiegone resta fuori fino al 15/12.
 - 12/12: cinema la sera (tema secondo per resa dopo gaming, Marvel 230 il migliore tra i dati) con **Avengers: Doomsday** (in sala dal 16/12, previsione record al debutto USA) in `hype`; casa a pranzo (casa/bollette 146 ieri, sopra mediana) con **prezzi delle case 2015-2025**, Italia penultima in UE.
 - Sfida: dopo l'1-4 con i Paesi Bassi (11/12), una vinta: **Italia-Belgio 3-2**.
+
+## 7 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (23/11-6/12), 53 con statistiche: mediana **130** visualizzazioni. Post del 6/12 letti dopo circa 12-22 ore.
+
+| Reel (6/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D28 acquisti online (12:30) | asse | shopping/tecnologia | 121 | 101 | 45,5% | 5,3 s | 0 |
+| P18 pressa (15:00, nero) | pressa | pressa | 128 | 115 | **50,9%** | 6,9 s | 0 |
+| S09 Italia-Croazia (18:30) | sfida | soldi e lavoro | **0** (1 riproduzione su Instagram) | 0 | – | – | – |
+| D29 turisti stranieri (21:15) | classifica3d | viaggi | 117 | 110 | 34,3% | 4,6 s | 0 |
+
+**Per template** (14 giorni): pressa 16 uscite, mediana 138, media 138, 49-72% oltre 3 s (la tenuta migliore, ma senza più picchi); asse 104-150; hype 124-230; barre 115-138; classifica3d 117-128 (la tenuta più bassa, 34-38%); sfide lette 125-156 fino al 3/12, poi **0 per tre uscite**; spiegone fuori piano (20-31).
+**Per tema**: cinema ~180 (Marvel 230), gaming ~140 (Steam 150, Switch 127, GTA voti 128), viaggi 117-150, casa/bollette 116-146, soldi e lavoro 104-138, cibo e prezzi 89-119.
+
+- Migliori del periodo: Marvel Endgame incassi (230, hype), iPhone 18 prezzi (173, 46,1%), Italia-Spagna (156) e pressa 1/12 (153).
+- Peggiori: SP04 ristoranti (20), SP01 Black Friday (25), SP03 regali (31): spiegoni.
+- **Sfide non distribuite**: S07 Bulgaria (4/12), S08 Polonia (5/12) e S09 Croazia (6/12) sono pubblicate ma Instagram non le mostra: Metricool 0 su tutto, la pagina del Reel Italia-Croazia segna **1 riproduzione** dopo 14 ore. Gli altri Reel degli stessi giorni fanno 107-150, quindi il blocco riguarda solo le sfide. Template non cambiato dal 30/11 (Romania 3/12: 136). Ipotesi: Instagram le tratta come contenuto ripetitivo/non originale (9 sfide quasi identiche in 12 giorni, stessa grafica e struttura) o le ha rese non idonee ai consigliati. Utente avvisato con notifica il 7/12.
+
+### Decisioni (7/12)
+- **Sfida fuori dal piano per una settimana** (regola dei 4 Reel sotto la metà della mediana: 3 a 0 e la quarta, Austria, esce stasera). 13/12 alle 18:30 un Reel di dati (calcio, `barre`). Le sfide già programmate dal 7 al 12/12 restano finché l'utente non decide (avvisato). Se Austria e Slovacchia (7-8/12) restano a 0, il prossimo rifornimento sostituisce le sfide del 10-12/12 con Reel di dati.
+- Nessun template al doppio della mediana (260), nessun Reel nuovo sopra 3 volte (390): nessun seguito obbligato. Spiegone resta fuori fino al 15/12.
+- 13/12: viaggi a pranzo (**aeroporti 2025, Assaeroporti**: viaggi 150 il 3/12, tema dei viaggi di Natale), calcio alle 18:30 (**ricavi dei club, Deloitte**: l'Inter prima italiana è 11ª), gaming la sera in `hype` (il template con il picco più alto) con la **PS5 oltre 100 milioni**.
