@@ -202,3 +202,16 @@
   - 21:15 **D42 Avengers: Doomsday** (hype, nero, pubblico cinema): Boxoffice Pro previsione al 27/11/2026 370-400 mln $ al debutto in Nord America (stima); Box Office Mojo: Brand New Day 360,1 mln $ (record), Infinity War 257,7; in Italia dal 16/12 (Napolike 5/10/2026).
 - Fonti lette in sessione: API Eurostat (prc_hpi_a, earn_nt_net, yth_demo_030, demo_mlexpec, nrg_pc_204, nrg_pc_202, prc_hicp_minr), Boxoffice Pro Long Range Forecast, Box Office Mojo top opening weekends, Napolike.
 - Calendario pieno fino al 12/12 (4 Reel al giorno). Prossimo rifornimento: dal 13/12.
+
+## 07/12/2026 (controllo automatico del mattino)
+- Post del 6/12 (acquisti online, pressa, Italia-Croazia, turisti stranieri) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- **Problema sfide**: Italia-Croazia (6/12) a 0 in Metricool come Bulgaria (4/12) e Polonia (5/12); la pagina Instagram del Reel segna 1 sola riproduzione dopo 14 ore. Gli altri Reel degli stessi giorni fanno 107-150: Instagram non distribuisce più le sfide. Utente avvisato con notifica (controllare Stato dell'account).
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 130. Pressa 128 ieri (50,9%), acquisti online 121, turisti 117 (classifica3d, 34,3%).
+- Cambiato in base ai dati: **sfida fuori dal piano per una settimana** (dal 13/12 al 19/12: 18:30 a un Reel di dati); le sfide già programmate dal 7 al 12/12 restano in attesa della decisione dell'utente. Calcio alle 18:30, gaming in `hype` la sera, viaggi a pranzo.
+- Programmati (video dal commit a3821ed), tutti il 13/12:
+  - 12:30 **D43 aeroporti** (classifica3d, carta, pubblico viaggi): Assaeroporti 2025 (via Italiavola 4/2/2026): Fiumicino 51,3 milioni di passeggeri, Malpensa 31,4, Bergamo 16,9 (unico in calo nei primi 10, -2,4%), totale 230,1 milioni (+5,0%); ENAC 229,7 milioni, coerente.
+  - 15:00 **P25 pressa** "Prima indovina, poi guarda" (nero): uovo, lattina, panettone, pallina antistress, cellulare.
+  - 18:30 **D44 ricavi dei club** (barre, carta, pubblico calcio): Deloitte Football Money League 2026, stagione 2024/25 (via Sky Sport 22/1/2026): Real Madrid 1.161 mln €, Inter 11ª 537,5, Milan 15° 410,4, Juventus 16ª 401,7.
+  - 21:15 **D45 PS5 100 milioni** (hype, nero, pubblico gaming): Sony Business Data & Sales via Multiplayer.it 11/11/2026: PS5 oltre 100 milioni distribuite al 10/11/2026; PS4 117, PS3 87,4, PS2 160.
+- Fonti lette in sessione: Multiplayer.it, Sky Sport, ENAC executive summary 2025, Italiavola (dati Assaeroporti), pagina Instagram del Reel Italia-Croazia.
+- Calendario pieno fino al 13/12 (4 Reel al giorno). Prossimo rifornimento: dal 14/12.
