@@ -480,3 +480,27 @@ Aggiornati: Italia-Bulgaria (4/12) ancora **0 su tutto** dopo 2 giorni; Steam 15
 - **Sfida fuori dal piano per una settimana** (regola dei 4 Reel sotto la metà della mediana: 3 a 0 e la quarta, Austria, esce stasera). 13/12 alle 18:30 un Reel di dati (calcio, `barre`). Le sfide già programmate dal 7 al 12/12 restano finché l'utente non decide (avvisato). Se Austria e Slovacchia (7-8/12) restano a 0, il prossimo rifornimento sostituisce le sfide del 10-12/12 con Reel di dati.
 - Nessun template al doppio della mediana (260), nessun Reel nuovo sopra 3 volte (390): nessun seguito obbligato. Spiegone resta fuori fino al 15/12.
 - 13/12: viaggi a pranzo (**aeroporti 2025, Assaeroporti**: viaggi 150 il 3/12, tema dei viaggi di Natale), calcio alle 18:30 (**ricavi dei club, Deloitte**: l'Inter prima italiana è 11ª), gaming la sera in `hype` (il template con il picco più alto) con la **PS5 oltre 100 milioni**.
+
+## 8 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (24/11-7/12): mediana **128** visualizzazioni (127,5 contando le sfide a 0). Post del 7/12 letti dopo circa 12-20 ore.
+
+| Reel (7/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D30 lavoro da casa (12:30) | asse | soldi e lavoro | 119 | 109 | 34,3% | 4,6 s | 0 |
+| P19 pressa (15:00, nero) | pressa | pressa | 122 | 110 | **59,1%** | 9,8 s | 0 |
+| S10 Italia-Austria (18:30) | sfida | soldi e lavoro | **1** | 1 | 0% | 1,7 s | 0 |
+| D31 speranza di vita (21:15) | classifica3d | salute | 0 (non ancora letto) | 0 | – | – | – |
+
+Aggiornati: freddo in casa (5/12) salito a 150; acquisti online 121; turisti 120; Italia-Croazia 2.
+
+**Per template**: pressa mediana ~128 e sempre la tenuta migliore (51-60% oltre 3 s, 7-10 s di visione); asse 104-150 (34-55%); hype 124-230; classifica3d 117-128 (tenuta 34-35%); barre 115-138; **sfide: 4 uscite di fila a 0-2 visualizzazioni** (Bulgaria, Polonia, Croazia, Austria); spiegone fuori piano.
+**Per tema**: cinema ~180 (Marvel 230), gaming ~140, casa/bollette 116-150, viaggi 117-150, soldi e lavoro 104-138, cibo e prezzi 89-119.
+
+- Migliori del periodo: Marvel incassi (230, hype), iPhone 18 prezzi (173), Italia-Spagna (156, prima del blocco).
+- Peggiori (escluse sfide bloccate): SP04 ristoranti (20), SP01 Black Friday (25), SP03 regali (31).
+- Nessun commento nuovo con proposte di oggetti per la pressa (0 commenti nel periodo).
+
+### Decisioni (8/12)
+- **Sfide**: con l'Austria (1 visualizzazione) siamo a 4 uscite di fila sotto la metà della mediana: regola applicata, sfida fuori dal piano. Sostituite con Reel di dati le sfide del **9/12** (Irlanda → D46 dolci di Natale) e del **10/12** (Lituania → D47 stadi in Europa). Slovacchia (oggi 18:30) resta come ultima verifica; le sfide dell'11 e del 12/12 (Paesi Bassi, Belgio) vanno sostituite domani se la Slovacchia è a 0.
+- Nessun template al doppio della mediana (256), nessun Reel sopra 3 volte (384): nessun seguito obbligato. Spiegone fuori fino al 15/12.
+- 14/12: viaggi a pranzo (vacanze che non ci si può permettere, Eurostat), prezzi alle 18:30 (inflazione di novembre, Italia ferma al 5,6%), cinema la sera (tema migliore) con la classifica Cinetel 2026 in `countdown` arancio.

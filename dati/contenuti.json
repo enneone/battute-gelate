@@ -6616,6 +6616,488 @@
    "argomento": "PlayStation",
    "icona": "🎮",
    "copertina_titolo": "PS5 a *100 milioni*"
+  },
+  {
+   "id": "D46-dolci-natale",
+   "template": "barre",
+   "numero": 85,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "RINCARI 2021-2026 · DOLCI E ADDOBBI DI NATALE · %",
+   "hook": [
+    "Pandoro e panettone:",
+    "*+49%* in 5 anni"
+   ],
+   "voci": [
+    {
+     "n": "Cioccolato",
+     "v": 57
+    },
+    {
+     "n": "Torroni",
+     "v": 56
+    },
+    {
+     "n": "Pandori e panettoni",
+     "v": 49
+    },
+    {
+     "n": "Panettoni artigianali",
+     "v": 25
+    },
+    {
+     "n": "Albero sintetico",
+     "v": 24
+    }
+   ],
+   "suffisso": "%",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "messaggio": "Il cacao in borsa: *+125%*.",
+   "frasi": [
+    "Quanto sono rincarati dal 2021",
+    "In cima il *cioccolato*",
+    "Pandori e panettoni: *+49%*",
+    "Il cacao in borsa: *+125%*"
+   ],
+   "domanda": [
+    "Quest'anno",
+    "*pandoro o panettone?*"
+   ],
+   "domanda2": "Scrivi PANDORO o PANETTONE 👇",
+   "fonte": "CODACONS, DICEMBRE 2026 (VIA ANSA E SOLDIONLINE, 5/12/2026) · RINCARI 2021-2026 · PANDORI E PANETTONI INDUSTRIALI · CIOCCOLATO = PRODOTTI A BASE DI CACAO · VALORI ARROTONDATI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "In 5 anni pandori e panettoni industriali sono rincarati del 48,7% secondo il Codacons 🎄 I torroni del 56,4%, i prodotti al cioccolato del 57,3%, l'albero sintetico del 24%. Rispetto al 2025 i lievitati costano circa il 3% in più. Quest'anno pandoro o panettone?",
+   "hashtag": "#natale #panettone",
+   "copertina": [
+    "Natale:",
+    "quanto è *rincarato*"
+   ],
+   "copertina_numero": "+49%",
+   "argomento": "Natale",
+   "icona": "🎄",
+   "copertina_titolo": "Pandoro e panettone: *+49%* in 5 anni"
+  },
+  {
+   "id": "D47-stadi-europa",
+   "template": "classifica3d",
+   "numero": 86,
+   "fps": 60,
+   "tema": "carta",
+   "hook": [
+    "Allo stadio l'Italia",
+    "è *quarta* in Europa"
+   ],
+   "sottotitolo": "SPETTATORI 2025/26, IN MILIONI · <b>TUTTE LE COMPETIZIONI</b>",
+   "suffisso": "",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 5.6
+    },
+    {
+     "n": "Scozia",
+     "f": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+     "v": 6.0
+    },
+    {
+     "n": "Russia",
+     "f": "🇷🇺",
+     "v": 6.6
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 6.8
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 9.8
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 14.7
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 23.1,
+     "focus": true
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 23.7
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 33.1
+    },
+    {
+     "n": "Inghilterra",
+     "f": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+     "v": 48.4
+    }
+   ],
+   "nota": "L'Inter è *terza* in Europa per spettatori in casa.",
+   "frasi": [
+    "Francia: *14,7 milioni*",
+    "Italia: *23,1 milioni*",
+    "Germania: *33,1 milioni*",
+    "Inghilterra: *48,4 milioni*"
+   ],
+   "frasi_at": [
+    "Francia",
+    "Italia",
+    "Germania",
+    "Inghilterra"
+   ],
+   "domanda": [
+    "Quante volte vai",
+    "*allo stadio?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "UEFA, THE EUROPEAN CLUB TALENT AND COMPETITION LANDSCAPE · STAGIONE 2025/26, SPETTATORI TOTALI DELLE COMPETIZIONI MASCHILI PER CLUB, PER PAESE · VIA CALCIO E FINANZA, 25/9/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2025/26 gli stadi italiani hanno contato 23,1 milioni di spettatori: quarti in Europa 🏟️ Davanti a noi Inghilterra (48,4 milioni), Germania (33,1) e, di poco, Spagna (23,7). E l'Inter è terza in Europa tra i club per spettatori in casa. Quante volte vai allo stadio?",
+   "hashtag": "#calcio #seriea",
+   "copertina": [
+    "Stadi:",
+    "Italia *quarta*"
+   ],
+   "copertina_numero": "23,1 MLN",
+   "argomento": "Stadi",
+   "icona": "🏟️",
+   "copertina_titolo": "Chi va di più *allo stadio*"
+  },
+  {
+   "id": "D48-vacanze-europa",
+   "template": "classifica3d",
+   "numero": 87,
+   "fps": 60,
+   "tema": "carta",
+   "hook": [
+    "Una settimana di vacanza?",
+    "*1 italiano su 3* non può"
+   ],
+   "sottotitolo": "% CHE NON PUÒ PERMETTERSI UNA SETTIMANA DI VACANZA · <b>2025</b>",
+   "suffisso": "%",
+   "dec": 0,
+   "voci": [
+    {
+     "n": "Lussemburgo",
+     "f": "🇱🇺",
+     "v": 10.6
+    },
+    {
+     "n": "Svezia",
+     "f": "🇸🇪",
+     "v": 12.4
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 21
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 23
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 32
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 33
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 35.7,
+     "focus": true
+    },
+    {
+     "n": "Ungheria",
+     "f": "🇭🇺",
+     "v": 39.1
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 46.6
+    },
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 61.4
+    }
+   ],
+   "nota": "Media UE *27,5%*. In Italia nel 2024 era il 31,4%.",
+   "frasi": [
+    "Germania: *1 su 5*",
+    "Spagna: *32%*",
+    "Italia: *36%*, sopra la media",
+    "Romania: *61%*"
+   ],
+   "frasi_at": [
+    "Germania",
+    "Spagna",
+    "Italia",
+    "Romania"
+   ],
+   "domanda": [
+    "Quest'anno fai",
+    "*una vacanza?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, EU-SILC 2025: PERSONE CHE NON POSSONO PERMETTERSI UNA SETTIMANA DI VACANZA FUORI CASA · VIA EUNEWS (30/7/2026) ED EURONEWS (10/8/2026) · VALORI ARROTONDATI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2025 il 35,7% degli italiani non poteva permettersi una settimana di vacanza fuori casa: nel 2024 era il 31,4% 🏖️ La media UE è 27,5%, in Germania circa 1 su 5, in Romania il 61%. Quest'anno fai una vacanza?",
+   "hashtag": "#vacanze #europa",
+   "copertina": [
+    "Vacanze:",
+    "*1 su 3* rinuncia"
+   ],
+   "copertina_numero": "36%",
+   "argomento": "Vacanze",
+   "icona": "🏖️",
+   "copertina_titolo": "Chi non può permettersi *le vacanze*"
+  },
+  {
+   "id": "P26-pressa-natale",
+   "template": "pressa",
+   "numero": 88,
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Natale sotto",
+    "la *pressa*"
+   ],
+   "oggetti": [
+    "pallina_natale",
+    "budino",
+    "anguria",
+    "uovo",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Pallina dell'albero, budino, anguria, uovo… e il vecchio cellulare 💥 Chi pensavi che resistesse? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Natale sotto",
+    "la pressa"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "🎄",
+   "copertina_titolo": "Natale sotto la *pressa*"
+  },
+  {
+   "id": "D49-inflazione-novembre",
+   "template": "asse",
+   "numero": 89,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "INFLAZIONE ANNUA · NOVEMBRE 2026 · STIMA FLASH EUROSTAT",
+   "hook": [
+    "Prezzi: Italia *+5,6%*,",
+    "eurozona +3,7%"
+   ],
+   "min": 0,
+   "max": 7,
+   "passo": 1,
+   "unita": "%",
+   "voci": [
+    {
+     "n": "Slovacchia",
+     "f": "🇸🇰",
+     "v": 2.2
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 2.7
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 3.2
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 3.4
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 4.1
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 4.5
+    },
+    {
+     "n": "Belgio",
+     "f": "🇧🇪",
+     "v": 5.1
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 5.6,
+     "focus": true
+    },
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 6.0
+    },
+    {
+     "n": "Lituania",
+     "f": "🇱🇹",
+     "v": 6.1
+    }
+   ],
+   "media": {
+    "label": "EUROZONA",
+    "v": 3.7
+   },
+   "messaggio": "Gli altri rallentano, noi *fermi al 5,6%*.",
+   "frasi": [
+    "L'inflazione di novembre",
+    "Eurozona: *3,7%*",
+    "Italia: *5,6%*, come a ottobre",
+    "Germania: *2,7%*"
+   ],
+   "domanda": [
+    "La spesa ti costa",
+    "*di più?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, STIMA FLASH 1/12/2026, INFLAZIONE ANNUA (HICP) DI NOVEMBRE 2026 · ALCUNI PAESI DELL'EUROZONA · VIA EURONEWS",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "A novembre l'inflazione nell'eurozona è scesa al 3,7% (dal 4%), ma in Italia è rimasta ferma al 5,6% 🛒 In Germania è al 2,7%, in Francia al 3,2%, in Spagna al 4,1%. Più di noi Bulgaria (6%) e Lituania (6,1%). La spesa ti costa di più?",
+   "hashtag": "#inflazione #prezzi",
+   "copertina": [
+    "Prezzi:",
+    "Italia *+5,6%*"
+   ],
+   "copertina_numero": "+5,6%",
+   "argomento": "Prezzi",
+   "icona": "🛒",
+   "copertina_titolo": "Inflazione: Italia *sopra* l'eurozona"
+  },
+  {
+   "id": "D50-box-office-italia",
+   "template": "countdown",
+   "numero": 90,
+   "fps": 60,
+   "tema": "arancio",
+   "kicker": "INCASSI IN ITALIA NEL 2026 · MILIONI DI EURO",
+   "hook": [
+    "I film più visti",
+    "in Italia nel *2026*"
+   ],
+   "voci": [
+    {
+     "n": "Odissea",
+     "s": "Christopher Nolan",
+     "v": 59.0
+    },
+    {
+     "n": "Buen Camino",
+     "s": "Checco Zalone · solo 2026",
+     "v": 40.46
+    },
+    {
+     "n": "Spider-Man",
+     "s": "Brand New Day",
+     "v": 38.6
+    },
+    {
+     "n": "Il diavolo veste Prada 2",
+     "s": "Commedia",
+     "v": 32.22
+    },
+    {
+     "n": "Michael",
+     "s": "Biopic",
+     "v": 25.84
+    },
+    {
+     "n": "Super Mario Galaxy",
+     "s": "Il film",
+     "v": 14.49
+    },
+    {
+     "n": "Oceania",
+     "s": "Disney",
+     "v": 11.51
+    },
+    {
+     "n": "Cime tempestose",
+     "s": "Dramma",
+     "v": 11.27
+    },
+    {
+     "n": "Toy Story 5",
+     "s": "Pixar",
+     "v": 9.34
+    },
+    {
+     "n": "Avatar: Fuoco e cenere",
+     "s": "Solo incassi 2026",
+     "v": 8.48
+    }
+   ],
+   "suffisso": " mln",
+   "dec": 1,
+   "nota": "Dati Cinetel *al 23 novembre*. Buen Camino e Avatar: solo gli incassi del 2026.",
+   "frasi": [
+    "Cime tempestose: *11,3 milioni*",
+    "Spider-Man: *38,6 milioni*",
+    "Primo *Odissea*: 59 milioni"
+   ],
+   "frasi_at": [
+    8,
+    3,
+    1
+   ],
+   "domanda": [
+    "Quale hai visto",
+    "*al cinema?*"
+   ],
+   "domanda2": "Scrivi il numero in classifica 👇",
+   "fonte": "CINETEL, INCASSI IN ITALIA DALL'1/1 AL 23/11/2026, IN MILIONI DI EURO · BUEN CAMINO E AVATAR: SOLO INCASSI 2026 · VIA IL CINEOCCHIO, 24/11/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Il film che ha incassato di più in Italia nel 2026 è Odissea di Christopher Nolan: 59 milioni di euro al 23 novembre 🎬 Poi Buen Camino di Checco Zalone (40,5 milioni solo nel 2026) e Spider-Man: Brand New Day (38,6). Quale hai visto al cinema?",
+   "hashtag": "#cinema #boxoffice",
+   "copertina": [
+    "Cinema:",
+    "i più *visti*"
+   ],
+   "copertina_numero": "59 MLN €",
+   "argomento": "Cinema",
+   "icona": "🎬",
+   "copertina_titolo": "I film più visti del *2026*"
   }
  ]
 }
