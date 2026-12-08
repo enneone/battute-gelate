@@ -215,3 +215,18 @@
   - 21:15 **D45 PS5 100 milioni** (hype, nero, pubblico gaming): Sony Business Data & Sales via Multiplayer.it 11/11/2026: PS5 oltre 100 milioni distribuite al 10/11/2026; PS4 117, PS3 87,4, PS2 160.
 - Fonti lette in sessione: Multiplayer.it, Sky Sport, ENAC executive summary 2025, Italiavola (dati Assaeroporti), pagina Instagram del Reel Italia-Croazia.
 - Calendario pieno fino al 13/12 (4 Reel al giorno). Prossimo rifornimento: dal 14/12.
+
+## 08/12/2026 (controllo automatico del mattino)
+- Post del 7/12 (lavoro da casa, pressa, Italia-Austria, speranza di vita) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- **Sfide**: Italia-Austria (7/12) ferma a 1 visualizzazione: quarta sfida di fila non distribuita (Bulgaria, Polonia, Croazia, Austria). Regola dei 4 Reel sotto la metà della mediana applicata: sfida fuori dal piano.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 128. Pressa 122 ieri (59,1% oltre 3 s, la tenuta migliore), lavoro da casa 119; freddo in casa salito a 150. Speranza di vita (7/12 sera) non ancora letta.
+- Cambiato in base ai dati: **sostituite con Reel di dati le sfide del 9/12 (Irlanda) e del 10/12 (Lituania)** con `updateScheduledPost`; Slovacchia (oggi) resta come ultima verifica, Paesi Bassi (11/12) e Belgio (12/12) da sostituire domani se resta a 0. Cinema (tema migliore) la sera del 14/12; spiegone fuori fino al 15/12.
+- Programmati (video dal commit 016d4e0):
+  - 9/12 18:30 **D46 dolci di Natale** (barre, carta, pubblico cibo e prezzi), al posto di S12: Codacons via ANSA/SoldiOnline 5/12/2026, rincari 2021-2026: pandori e panettoni industriali +48,7%, torroni +56,4%, prodotti al cacao +57,3%, panettoni artigianali +25%, albero sintetico +24%; cacao in borsa +125%; sul 2025 circa +3%.
+  - 10/12 18:30 **D47 stadi in Europa** (classifica3d, carta, pubblico calcio), al posto di S13: UEFA via Calcio e Finanza 25/9/2026, spettatori 2025/26: Inghilterra 48,4 mln, Germania 33,1, Spagna 23,7, Italia 23,1 (quarta), Francia 14,7; Inter terza in Europa per spettatori in casa (1.866.874).
+  - 14/12 12:30 **D48 vacanze** (classifica3d, carta, pubblico viaggi): Eurostat EU-SILC 2025 via Eunews 30/7/2026 ed Euronews 10/8/2026: Italia 35,7% non può permettersi una settimana di vacanza (31,4% nel 2024), media UE 27,5%, Romania 61,4%, Lussemburgo 10,6%.
+  - 14/12 15:00 **P26 pressa** "Natale sotto la pressa" (nero): pallina di Natale, budino, anguria, uovo, cellulare.
+  - 14/12 18:30 **D49 inflazione di novembre** (asse, carta, pubblico soldi): stima flash Eurostat 1/12/2026 via Euronews: eurozona 3,7% (da 4,0%), Italia 5,6% invariata, Germania 2,7%, Francia 3,2%, Spagna 4,1%, Bulgaria 6,0%, Lituania 6,1% (solo i paesi citati).
+  - 14/12 21:15 **D50 film più visti in Italia** (countdown, arancio, pubblico cinema): Cinetel al 23/11/2026 via Il Cineocchio 24/11: Odissea 59,0 mln €, Buen Camino 40,46 (solo 2026), Spider-Man: Brand New Day 38,6, Il diavolo veste Prada 2 32,22, Michael 25,84.
+- Fonti lette in sessione: Il Cineocchio, Calcio e Finanza (2 articoli), La Nazione (Confcommercio, non usato), SoldiOnline (Codacons), Eunews, Euronews (vacanze e inflazione), QuiFinanza (Trovaprezzi, scartato: periodi di confronto non chiari), The Numbers (box office mondiale, non usato), LevelUp (GTA 6, stime non ufficiali: scartato), fuel-prices.eu (carburanti, dati per paese incompleti: scartato).
+- Calendario pieno fino al 14/12 (4 Reel al giorno). Prossimo rifornimento: dal 15/12 (rientra lo spiegone).
