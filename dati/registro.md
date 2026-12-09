@@ -230,3 +230,19 @@
   - 14/12 21:15 **D50 film più visti in Italia** (countdown, arancio, pubblico cinema): Cinetel al 23/11/2026 via Il Cineocchio 24/11: Odissea 59,0 mln €, Buen Camino 40,46 (solo 2026), Spider-Man: Brand New Day 38,6, Il diavolo veste Prada 2 32,22, Michael 25,84.
 - Fonti lette in sessione: Il Cineocchio, Calcio e Finanza (2 articoli), La Nazione (Confcommercio, non usato), SoldiOnline (Codacons), Eunews, Euronews (vacanze e inflazione), QuiFinanza (Trovaprezzi, scartato: periodi di confronto non chiari), The Numbers (box office mondiale, non usato), LevelUp (GTA 6, stime non ufficiali: scartato), fuel-prices.eu (carburanti, dati per paese incompleti: scartato).
 - Calendario pieno fino al 14/12 (4 Reel al giorno). Prossimo rifornimento: dal 15/12 (rientra lo spiegone).
+
+## 09/12/2026 (controllo automatico del mattino)
+- Post dell'8/12 (gioco dell'anno, pressa, Italia-Slovacchia, casa di proprietà) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- **Sfide**: Italia-Slovacchia (8/12) a 0, quinta di fila non distribuita. Sostituite con `updateScheduledPost` le ultime due sfide in calendario (11/12 Paesi Bassi, 12/12 Belgio): da oggi nessuna sfida programmata.
+- **Anomalia**: D31 speranza di vita (7/12 21:15) ancora a 0 dopo 36 ore pur pubblicato: primo Reel non-sfida a 0, da ricontrollare domani.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 126,5. Pressa 122 (66,4% oltre 3 s), gioco dell'anno 130, casa di proprietà 124.
+- Cambiato in base ai dati: sfide fuori fino al 19/12 (da ripensare prima del rientro); rientra lo spiegone il 15/12 come ultima prova su un tema di consumo del momento.
+- Programmati (video dal commit e2f61bd):
+  - 11/12 18:30 **D51 voli di Natale** (barre, carta, pubblico viaggi), al posto di S14: Assoutenti via Open 6/12/2026, tariffe più basse A/R 23/12-6/1: Ancona-Catania 561 €, Verona-Catania 482, Firenze-Palermo 457, Milano-Reggio C. 421, Milano-Palermo 305; treno Torino-Reggio 302 (Trenitalia).
+  - 12/12 18:30 **D52 qualità della vita** (countdown, carta, pubblico città), al posto di S15: ItaliaOggi 2026 via GreenMe 16/11/2026: Bolzano 1000, Milano 949, Bologna 908 ... Verona 752 (10ª); Torino 26ª, Roma 30ª, Napoli 98ª, Taranto ultima (107ª).
+  - 15/12 12:30 **D53 giochi Switch 2** (classifica3d, carta, pubblico gaming): Nintendo IR, Top Selling Title Sales Units al 30/9/2026: Mario Kart World 16,48 mln, Donkey Kong Bananza 5,05, Pokémon Z-A e Pokopia 4,04, Splatoon Raiders 2,42 ... Star Fox 1,17.
+  - 15/12 15:00 **P27 pressa** "Chi arriva al boss finale?" (nero): lattina, budino, smartphone, pomodoro, cellulare.
+  - 15/12 18:30 **D54 premi Champions** (barre, carta, pubblico calcio): stime Calcio e Finanza / Swiss Ramble 31/5/2026, Champions 2025/26: PSG 145,5 mln, Arsenal 142, Bayern 127,5 ... Inter 71,3 (13ª), Atalanta 70,4, Juventus 64,1 (17ª), Napoli 48,6 (23°).
+  - 15/12 21:15 **SP06 spesa di Natale** (spiegone, arancio, pubblico soldi/consumi): Facile.it e Consumerismo, "Caro Natale" via SoldiOnline 1/12/2026: 17,8 miliardi (+8,4%), regali 9,2 mld (216 € a testa, +6%), viaggi 5 mld (27% parte, budget 673 €), tavola 3,2 mld (74 € a testa, +17%).
+- Fonti lette in sessione: Open (Assoutenti), GreenMe (ItaliaOggi), Nintendo IR, Nintendo Everything (scartato per Splatoon: 2,24 contro 2,42 ufficiale), Calcio e Finanza, SoldiOnline, Rolling Stone (Spotify Wrapped Italia: senza numeri, non usato).
+- Calendario pieno fino al 15/12 (4 Reel al giorno). Prossimo rifornimento: dal 16/12.
