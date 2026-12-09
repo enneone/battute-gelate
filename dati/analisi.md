@@ -504,3 +504,25 @@ Aggiornati: freddo in casa (5/12) salito a 150; acquisti online 121; turisti 120
 - **Sfide**: con l'Austria (1 visualizzazione) siamo a 4 uscite di fila sotto la metà della mediana: regola applicata, sfida fuori dal piano. Sostituite con Reel di dati le sfide del **9/12** (Irlanda → D46 dolci di Natale) e del **10/12** (Lituania → D47 stadi in Europa). Slovacchia (oggi 18:30) resta come ultima verifica; le sfide dell'11 e del 12/12 (Paesi Bassi, Belgio) vanno sostituite domani se la Slovacchia è a 0.
 - Nessun template al doppio della mediana (256), nessun Reel sopra 3 volte (384): nessun seguito obbligato. Spiegone fuori fino al 15/12.
 - 14/12: viaggi a pranzo (vacanze che non ci si può permettere, Eurostat), prezzi alle 18:30 (inflazione di novembre, Italia ferma al 5,6%), cinema la sera (tema migliore) con la classifica Cinetel 2026 in `countdown` arancio.
+
+## 9 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (25/11-8/12): mediana **126,5** visualizzazioni (contando le sfide a 0). Post dell'8/12 letti dopo circa 12-21 ore.
+
+| Reel (8/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D32 gioco dell'anno (12:30) | barre | gaming | 130 | 123 | 52,5% | 4,6 s | 0 |
+| P20 pressa (15:00, nero) | pressa | pressa | 122 | 110 | **66,4%** | 10,1 s | 0 |
+| S11 Italia-Slovacchia (18:30) | sfida | soldi e lavoro | **0** | 0 | – | – | – |
+| D33 casa di proprietà (21:15) | asse | casa | 124 | 107 | 31,8% | 4,7 s | 0 |
+
+- **Sfide**: Slovacchia a 0, quinta di fila non distribuita (Bulgaria, Polonia, Croazia, Austria, Slovacchia). Confermato il blocco del template `sfida`.
+- **Anomalia**: D31 speranza di vita (7/12 21:15, classifica3d) è ancora a 0 dopo 36 ore, pur risultando pubblicato in Metricool. È il primo Reel non-sfida a 0: da ricontrollare domani (se resta a 0, anche altri formati con bandiere e confronto Italia-UE potrebbero essere penalizzati).
+- **Per template**: pressa ~122-153, sempre la tenuta migliore (50-66% oltre 3 s, 7-10 s di visione); barre 115-138 (gioco dell'anno 130, 52,5%); asse 104-150; hype 124-230; classifica3d 117-128 (tenuta più bassa, 32-35%).
+- **Per tema**: cinema ~180, gaming ~135, casa/bollette 116-150, viaggi 117-150, soldi e lavoro 104-138, cibo e prezzi 89-119.
+- Migliori: Marvel incassi (230), iPhone 18 (173), Italia-Spagna (156). Peggiori: spiegoni SP04 (20), SP01 (25), SP03 (31).
+- Interazioni ancora quasi a zero (2 condivisioni e 1 salvataggio in 14 giorni); nessun commento con proposte per la pressa.
+
+### Decisioni (9/12)
+- **Sostituite le ultime due sfide in calendario**: 11/12 18:30 S14 Paesi Bassi → **D51 voli di Natale** (barre, viaggi); 12/12 18:30 S15 Belgio → **D52 qualità della vita** (countdown, città). Sfida fuori piano almeno fino al 19/12; al rientro va ripensata (grafica e struttura diverse), non riproposta uguale.
+- Nessun template al doppio della mediana (253), nessun Reel sopra 3 volte (380): nessun seguito obbligato.
+- 15/12: gaming a pranzo (Switch 2, classifica3d), calcio alle 18:30 (premi Champions, barre), **rientra lo spiegone** alle 21:15 con un tema di consumo del momento (spesa di Natale): ultima prova, se resta sotto 60 si riduce a 1 a settimana.

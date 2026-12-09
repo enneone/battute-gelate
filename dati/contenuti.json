@@ -7098,6 +7098,479 @@
    "argomento": "Cinema",
    "icona": "🎬",
    "copertina_titolo": "I film più visti del *2026*"
+  },
+  {
+   "id": "D51-caro-voli-natale",
+   "template": "barre",
+   "numero": 91,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "VOLI A/R 23 DIC - 6 GEN · TARIFFA PIÙ BASSA · EURO",
+   "hook": [
+    "Tornare al Sud",
+    "a Natale: *561 €*"
+   ],
+   "voci": [
+    {
+     "n": "Ancona-Catania",
+     "v": 561
+    },
+    {
+     "n": "Verona-Catania",
+     "v": 482
+    },
+    {
+     "n": "Firenze-Catania",
+     "v": 461
+    },
+    {
+     "n": "Firenze-Palermo",
+     "v": 457
+    },
+    {
+     "n": "Bologna-Catania",
+     "v": 436
+    },
+    {
+     "n": "Pisa-Catania",
+     "v": 431
+    },
+    {
+     "n": "Milano-Reggio C.",
+     "v": 421
+    },
+    {
+     "n": "Venezia-Catania",
+     "v": 416
+    },
+    {
+     "n": "Bologna-Palermo",
+     "v": 400
+    },
+    {
+     "n": "Milano-Catania",
+     "v": 387
+    },
+    {
+     "n": "Verona-Bari",
+     "v": 360
+    },
+    {
+     "n": "Torino-Olbia",
+     "v": 344
+    },
+    {
+     "n": "Bologna-Lamezia",
+     "v": 342
+    },
+    {
+     "n": "Torino-Brindisi",
+     "v": 336
+    },
+    {
+     "n": "Milano-Palermo",
+     "v": 305
+    }
+   ],
+   "suffisso": " €",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "messaggio": "In treno Torino-Reggio: *302 €*.",
+   "frasi": [
+    "Andata e ritorno per le feste",
+    "In cima *Ancona-Catania*",
+    "Milano-Palermo, la più bassa: *305 €*",
+    "In treno Torino-Reggio: *302 €*"
+   ],
+   "domanda": [
+    "Tu a Natale",
+    "*torni a casa?*"
+   ],
+   "domanda2": "Scrivi da dove a dove 👇",
+   "fonte": "ASSOUTENTI, TARIFFE PIÙ BASSE A/R CON PARTENZA IL 23/12 E RITORNO IL 6/1, RILEVATE A INIZIO DICEMBRE 2026 · VIA OPEN, 6/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Per tornare a casa a Natale, andata il 23 dicembre e ritorno il 6 gennaio, il volo più economico da Ancona a Catania costa 561 euro ✈️ Da Milano a Reggio Calabria 421, da Firenze a Palermo 457. E in treno da Torino a Reggio si spendono almeno 302 euro. Tu a Natale torni a casa?",
+   "hashtag": "#natale #voli",
+   "copertina": [
+    "Voli di Natale:",
+    "fino a *561 €*"
+   ],
+   "copertina_numero": "561 €",
+   "argomento": "Voli di Natale",
+   "icona": "✈️",
+   "copertina_titolo": "Tornare al Sud *costa caro*"
+  },
+  {
+   "id": "D52-qualita-vita",
+   "template": "countdown",
+   "numero": 92,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "QUALITÀ DELLA VITA 2026 · PUNTEGGIO DELLE PROVINCE · ITALIAOGGI",
+   "hook": [
+    "Dove si vive meglio",
+    "in *Italia?*"
+   ],
+   "voci": [
+    {
+     "n": "Bolzano",
+     "s": "Trentino-Alto Adige",
+     "v": 1000
+    },
+    {
+     "n": "Milano",
+     "s": "Lombardia",
+     "v": 949
+    },
+    {
+     "n": "Bologna",
+     "s": "Emilia-Romagna",
+     "v": 908
+    },
+    {
+     "n": "Padova",
+     "s": "Veneto",
+     "v": 832
+    },
+    {
+     "n": "Trento",
+     "s": "Trentino-Alto Adige",
+     "v": 821
+    },
+    {
+     "n": "Rimini",
+     "s": "Emilia-Romagna",
+     "v": 820
+    },
+    {
+     "n": "Firenze",
+     "s": "Toscana",
+     "v": 796
+    },
+    {
+     "n": "Parma",
+     "s": "Emilia-Romagna",
+     "v": 782
+    },
+    {
+     "n": "Monza e Brianza",
+     "s": "Lombardia",
+     "v": 782
+    },
+    {
+     "n": "Verona",
+     "s": "Veneto",
+     "v": 752
+    }
+   ],
+   "suffisso": " punti",
+   "dec": 0,
+   "nota": "Roma *30ª*, Torino 26ª, Napoli 98ª. Ultima Taranto (107ª).",
+   "frasi": [
+    "Firenze è *settima*",
+    "Bologna *terza*",
+    "Prima *Bolzano*: 1000 punti",
+    "Napoli *98ª* su 107"
+   ],
+   "frasi_at": [
+    7,
+    3,
+    1,
+    "fine"
+   ],
+   "domanda": [
+    "La tua provincia",
+    "*dove sta?*"
+   ],
+   "domanda2": "Scrivi la tua città 👇",
+   "fonte": "ITALIAOGGI, INDAGINE SULLA QUALITÀ DELLA VITA 2026, PUNTEGGIO DA 0 A 1000 SU 107 PROVINCE · VIA GREENME, 16/11/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Secondo l'indagine di ItaliaOggi sulla qualità della vita 2026 la provincia dove si vive meglio è Bolzano 🏙️ Seconda Milano, terza Bologna. Roma è 30ª, Torino 26ª, Napoli 98ª su 107, ultima Taranto. La tua provincia dove sta?",
+   "hashtag": "#qualitadellavita #italia",
+   "copertina": [
+    "Dove si vive",
+    "*meglio*"
+   ],
+   "copertina_numero": "1° BOLZANO",
+   "argomento": "Città",
+   "icona": "🏙️",
+   "copertina_titolo": "Dove si vive *meglio* in Italia"
+  },
+  {
+   "id": "D53-switch2-giochi",
+   "template": "classifica3d",
+   "numero": 93,
+   "fps": 60,
+   "tema": "carta",
+   "hook": [
+    "Mario Kart World:",
+    "*16,5 milioni* di copie"
+   ],
+   "sottotitolo": "I GIOCHI PIÙ VENDUTI SU SWITCH 2 · MILIONI DI COPIE · AL <b>30/9/2026</b>",
+   "suffisso": " mln",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Star Fox",
+     "f": "🦊",
+     "v": 1.17
+    },
+    {
+     "n": "Mario Party",
+     "f": "🎲",
+     "v": 1.28
+    },
+    {
+     "n": "Fire Emblem",
+     "f": "⚔️",
+     "v": 1.34
+    },
+    {
+     "n": "Kirby",
+     "f": "⭐",
+     "v": 1.94
+    },
+    {
+     "n": "Splatoon",
+     "f": "🦑",
+     "v": 2.42
+    },
+    {
+     "n": "Pokopia",
+     "f": "🌱",
+     "v": 4.04
+    },
+    {
+     "n": "Pokémon Z-A",
+     "f": "⚡",
+     "v": 4.04
+    },
+    {
+     "n": "Donkey Kong",
+     "f": "🍌",
+     "v": 5.05
+    },
+    {
+     "n": "Mario Kart",
+     "f": "🏎️",
+     "v": 16.48,
+     "focus": true
+    }
+   ],
+   "nota": "Dati Nintendo *al 30 settembre 2026*.",
+   "frasi": [
+    "Kirby: *quasi 2 milioni*",
+    "Donkey Kong: *5 milioni*",
+    "Mario Kart: *16,5 milioni*",
+    "Più di *3 volte* il secondo"
+   ],
+   "frasi_at": [
+    "Kirby",
+    "Donkey Kong",
+    "Mario Kart",
+    "fine"
+   ],
+   "domanda": [
+    "A cosa giochi",
+    "*su Switch 2?*"
+   ],
+   "domanda2": "Scrivi il tuo gioco 👇",
+   "fonte": "NINTENDO, TOP SELLING TITLE SALES UNITS, NINTENDO SWITCH 2, AL 30/9/2026 · COPIE DISTRIBUITE · POKÉMON Z-A E MARIO PARTY: EDIZIONI SWITCH 2",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Mario Kart World ha venduto 16,48 milioni di copie su Switch 2: più di tre volte il secondo, Donkey Kong Bananza (5,05) 🎮 Poi i due Pokémon a 4,04 milioni e Splatoon Raiders a 2,42. Dati Nintendo al 30 settembre. A cosa giochi su Switch 2?",
+   "hashtag": "#nintendo #switch2",
+   "copertina": [
+    "Switch 2:",
+    "i più *venduti*"
+   ],
+   "copertina_numero": "16,5 MLN",
+   "argomento": "Switch 2",
+   "icona": "🎮",
+   "copertina_titolo": "I giochi più *venduti* su Switch 2"
+  },
+  {
+   "id": "P27-pressa-boss",
+   "template": "pressa",
+   "numero": 94,
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Chi arriva",
+    "al *boss finale?*"
+   ],
+   "oggetti": [
+    "lattina",
+    "budino",
+    "telefono",
+    "pomodoro",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Lattina, budino, smartphone, pomodoro… e il vecchio cellulare 💥 Chi pensavi che arrivasse al boss finale? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Chi arriva",
+    "al boss finale?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi arriva al *boss finale?*"
+  },
+  {
+   "id": "D54-champions-premi",
+   "template": "barre",
+   "numero": 95,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "CHAMPIONS 2025/26 · SOLDI UEFA AI CLUB · MILIONI DI EURO · STIME",
+   "hook": [
+    "Champions: al PSG",
+    "*il doppio* dell'Inter"
+   ],
+   "voci": [
+    {
+     "n": "PSG",
+     "v": 145.5
+    },
+    {
+     "n": "Arsenal",
+     "v": 142
+    },
+    {
+     "n": "Bayern",
+     "v": 127.5
+    },
+    {
+     "n": "Liverpool",
+     "v": 109.5
+    },
+    {
+     "n": "Atlético",
+     "v": 107.5
+    },
+    {
+     "n": "Real Madrid",
+     "v": 104.5
+    },
+    {
+     "n": "Barcellona",
+     "v": 101.5
+    },
+    {
+     "n": "Man. City",
+     "v": 97
+    },
+    {
+     "n": "Chelsea",
+     "v": 92
+    },
+    {
+     "n": "Tottenham",
+     "v": 84
+    },
+    {
+     "n": "Leverkusen",
+     "v": 80
+    },
+    {
+     "n": "Sporting",
+     "v": 76.5
+    },
+    {
+     "n": "Inter",
+     "v": 71.3
+    },
+    {
+     "n": "Atalanta",
+     "v": 70.4
+    }
+   ],
+   "suffisso": " mln",
+   "dec": 1,
+   "evidenzia_top": 1,
+   "messaggio": "Juve *17ª* con 64 milioni, Napoli 23° con 49.",
+   "frasi": [
+    "Quanto ha incassato ogni club",
+    "In cima il *PSG* campione",
+    "Inter *13ª*, Atalanta 14ª",
+    "Juve 17ª, Napoli *23°*"
+   ],
+   "domanda": [
+    "La tua squadra",
+    "*quest'anno dove arriva?*"
+   ],
+   "domanda2": "Scrivi la tua squadra 👇",
+   "fonte": "STIME CALCIO E FINANZA (CLUB ITALIANI) E SWISS RAMBLE (ALTRI CLUB) SULLA DISTRIBUZIONE UEFA, CHAMPIONS LEAGUE 2025/26, 31/5/2026 · MILIONI DI EURO, ARROTONDATI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nella Champions 2025/26 il PSG campione ha incassato dall'UEFA circa 145,5 milioni di euro, il doppio dell'Inter (71,3), prima italiana al 13° posto 💰 Atalanta 14ª con 70,4, Juventus 17ª con 64,1, Napoli 23° con 48,6. Stime Calcio e Finanza. Quest'anno la tua squadra dove arriva?",
+   "hashtag": "#championsleague #calcio",
+   "copertina": [
+    "Champions:",
+    "chi *incassa*"
+   ],
+   "copertina_numero": "145 MLN €",
+   "argomento": "Champions",
+   "icona": "⚽",
+   "copertina_titolo": "Quanto *incassano* in Champions"
+  },
+  {
+   "id": "SP06-natale-spesa",
+   "template": "spiegone",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 96,
+   "icona": "🎄",
+   "badge": "3 NUMERI",
+   "hook": [
+    "Natale 2026:",
+    "*17,8 miliardi* di spesa"
+   ],
+   "punti": [
+    {
+     "n": "9,2 mld",
+     "t": "Regali sotto l'albero",
+     "d": "216 euro a testa in media, il 6% in più del 2025.",
+     "emoji": "🎁"
+    },
+    {
+     "n": "5 mld",
+     "t": "Viaggi delle feste",
+     "d": "parte il 27% degli italiani, con un budget medio di 673 euro.",
+     "emoji": "✈️"
+    },
+    {
+     "n": "3,2 mld",
+     "t": "Pranzo e cenone",
+     "d": "74 euro a testa tra Vigilia e Natale: il 17% in più dell'anno scorso.",
+     "emoji": "🍝"
+    }
+   ],
+   "risultato": {
+    "frase": "Il conto? *+8,4%* sul 2025",
+    "k": "SPESA TOTALE PER IL NATALE 2026",
+    "v": "17,8 miliardi",
+    "s": "l'8,4% in più dell'anno scorso"
+   },
+   "domanda": [
+    "Tu quest'anno",
+    "*spendi di più?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "FACILE.IT E CONSUMERISMO NO PROFIT, REPORT \"CARO NATALE\" 2026 · VIA SOLDIONLINE (1/12/2026) · STIME",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Per il Natale 2026 gli italiani spenderanno circa 17,8 miliardi, l'8,4% in più dell'anno scorso 🎄 9,2 miliardi in regali (216 euro a testa), 5 in viaggi e 3,2 tra Vigilia e pranzo di Natale, il 17% in più. Stime Facile.it e Consumerismo. Tu quest'anno spendi di più?",
+   "hashtag": "#natale #spese",
+   "argomento": "Natale",
+   "copertina_numero": "",
+   "copertina_titolo": "Dove finiscono i *soldi di Natale*"
   }
  ]
 }
