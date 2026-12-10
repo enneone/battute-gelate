@@ -7571,6 +7571,347 @@
    "argomento": "Natale",
    "copertina_numero": "",
    "copertina_titolo": "Dove finiscono i *soldi di Natale*"
+  },
+  {
+   "id": "D55-studenti-stranieri",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "STUDENTI UNIVERSITARI DA ALTRI PAESI · % DEGLI ISCRITTI · 2024",
+   "hook": [
+    "Studenti stranieri:",
+    "Italia *quartultima* in UE"
+   ],
+   "min": 0,
+   "max": 60,
+   "passo": 10,
+   "unita": "%",
+   "voci": [
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 2.6
+    },
+    {
+     "n": "Croazia",
+     "f": "🇭🇷",
+     "v": 3.5
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 4.6
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 5.3,
+     "focus": true
+    },
+    {
+     "n": "Austria",
+     "f": "🇦🇹",
+     "v": 20.8
+    },
+    {
+     "n": "Cipro",
+     "f": "🇨🇾",
+     "v": 21.6
+    },
+    {
+     "n": "Malta",
+     "f": "🇲🇹",
+     "v": 35.6
+    },
+    {
+     "n": "Lussemburgo",
+     "f": "🇱🇺",
+     "v": 51.5
+    }
+   ],
+   "media": {
+    "label": "MEDIA UE",
+    "v": 8.7
+   },
+   "messaggio": "Da noi viene da fuori *1 studente su 19*.",
+   "frasi": [
+    "Quanti universitari vengono da fuori",
+    "Media UE: *8,7%*",
+    "Italia: *5,3%*",
+    "Lussemburgo: *più di 1 su 2*"
+   ],
+   "domanda": [
+    "Andresti a studiare",
+    "*all'estero?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, STUDENTI INTERNAZIONALI NELL'ISTRUZIONE TERZIARIA, 2024, % SUL TOTALE DEGLI ISCRITTI · ALCUNI PAESI UE · VIA EUNEWS, 17/11/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2024 solo il 5,3% degli universitari in Italia veniva da un altro paese: quartultimi in UE 🎓 La media UE è 8,7%, in Austria 20,8%, in Lussemburgo 51,5%, più di uno su due. In tutta l'UE sono 1,65 milioni. Andresti a studiare all'estero?",
+   "hashtag": "#università #erasmus",
+   "copertina": [
+    "Studenti stranieri:",
+    "Italia *5,3%*"
+   ],
+   "copertina_numero": "5,3 %",
+   "argomento": "Università",
+   "icona": "🎓",
+   "copertina_titolo": "Chi *attira* studenti in Europa",
+   "numero": 97,
+   "distacco_da": "Austria"
+  },
+  {
+   "id": "P28-pressa-dura",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Chi dura",
+    "*di più?*"
+   ],
+   "oggetti": [
+    "pallina_natale",
+    "telefono",
+    "uovo",
+    "anguria",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Pallina dell'albero, smartphone, uovo, anguria… e il vecchio cellulare 💥 Chi pensavi che durasse di più? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Chi dura",
+    "di più?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi dura *di più?*",
+   "numero": 98
+  },
+  {
+   "id": "D56-salario-minimo",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "SALARIO MINIMO LEGALE · LORDO MENSILE · LUGLIO 2026 · EURO",
+   "hook": [
+    "Salario minimo:",
+    "l'Italia *non ce l'ha*"
+   ],
+   "voci": [
+    {
+     "n": "Lussemburgo",
+     "v": 2771
+    },
+    {
+     "n": "Irlanda",
+     "v": 2391
+    },
+    {
+     "n": "Germania",
+     "v": 2343
+    },
+    {
+     "n": "Paesi Bassi",
+     "v": 2338
+    },
+    {
+     "n": "Belgio",
+     "v": 2234
+    },
+    {
+     "n": "Francia",
+     "v": 1867
+    },
+    {
+     "n": "Slovenia",
+     "v": 1482
+    },
+    {
+     "n": "Spagna",
+     "v": 1425
+    },
+    {
+     "n": "Lituania",
+     "v": 1153
+    },
+    {
+     "n": "Polonia",
+     "v": 1119
+    },
+    {
+     "n": "Cipro",
+     "v": 1088
+    },
+    {
+     "n": "Grecia",
+     "v": 1073
+    },
+    {
+     "n": "Portogallo",
+     "v": 1073
+    },
+    {
+     "n": "Croazia",
+     "v": 1050
+    },
+    {
+     "n": "Malta",
+     "v": 994
+    },
+    {
+     "n": "Estonia",
+     "v": 946
+    },
+    {
+     "n": "Cechia",
+     "v": 923
+    },
+    {
+     "n": "Slovacchia",
+     "v": 915
+    },
+    {
+     "n": "Ungheria",
+     "v": 906
+    },
+    {
+     "n": "Bulgaria",
+     "v": 620
+    }
+   ],
+   "suffisso": " €",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "messaggio": "Senza minimo: *Italia*, Austria, Danimarca, Finlandia, Svezia.",
+   "frasi": [
+    "Il salario minimo in Europa",
+    "Lussemburgo: *2.771 €* al mese",
+    "Spagna *1.425 €*, Grecia 1.073",
+    "E l'Italia? *Non c'è*"
+   ],
+   "domanda": [
+    "Lo vorresti",
+    "*anche in Italia?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, SALARI MINIMI LEGALI LORDI MENSILI, LUGLIO 2026 · PAESI UE CON DATO DISPONIBILE · VIA EURONEWS, 4/8/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "In 22 paesi dell'Unione Europea c'è un salario minimo per legge, in Italia no 💶 In Lussemburgo è 2.771 euro lordi al mese, in Germania 2.343, in Spagna 1.425, in Grecia 1.073. Senza salario minimo anche Austria, Danimarca, Finlandia e Svezia. Lo vorresti anche in Italia?",
+   "hashtag": "#salariominimo #lavoro",
+   "copertina": [
+    "Salario minimo:",
+    "Italia *0*"
+   ],
+   "copertina_numero": "2.771 €",
+   "argomento": "Stipendi",
+   "icona": "💶",
+   "copertina_titolo": "Il salario minimo *in Europa*",
+   "numero": 99
+  },
+  {
+   "id": "D57-tennis-guadagni",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "arancio",
+   "kicker": "TENNIS ATP 2026 · PREMI VINTI IN STAGIONE · MILIONI DI DOLLARI",
+   "hook": [
+    "Tennis 2026: chi ha",
+    "*guadagnato di più?*"
+   ],
+   "voci": [
+    {
+     "n": "Zverev",
+     "s": "Germania",
+     "v": 17.9
+    },
+    {
+     "n": "Alcaraz",
+     "s": "Spagna",
+     "v": 12.4
+    },
+    {
+     "n": "Sinner",
+     "s": "Italia",
+     "v": 11.5
+    },
+    {
+     "n": "Shelton",
+     "s": "USA",
+     "v": 8.21
+    },
+    {
+     "n": "Medvedev",
+     "s": "Russia",
+     "v": 5.6
+    },
+    {
+     "n": "Tiafoe",
+     "s": "USA",
+     "v": 5.19
+    },
+    {
+     "n": "Cobolli",
+     "s": "Italia",
+     "v": 4.97
+    },
+    {
+     "n": "Fils",
+     "s": "Francia",
+     "v": 4.64
+    },
+    {
+     "n": "De Minaur",
+     "s": "Australia",
+     "v": 4.16
+    },
+    {
+     "n": "Djokovic",
+     "s": "Serbia",
+     "v": 4.05
+    }
+   ],
+   "suffisso": " mln $",
+   "dec": 1,
+   "nota": "Darderi *25°*, Musetti 36°, Berrettini 42°.",
+   "frasi": [
+    "Cobolli *settimo*: quasi 5 milioni",
+    "Sinner *terzo*: 11,5 milioni",
+    "Primo *Zverev*: 17,9 milioni",
+    "Alcaraz ha superato Sinner *a fine anno*"
+   ],
+   "frasi_at": [
+    7,
+    3,
+    1,
+    "fine"
+   ],
+   "domanda": [
+    "Chi è il tuo",
+    "*tennista preferito?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "CLASSIFICA ATP DEI PREMI VINTI (PRIZE MONEY) NEL 2026, SOLO MONTEPREMI DEI TORNEI, SENZA SPONSOR · VIA OA SPORT, 1/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2026 il tennista che ha vinto più premi è Alexander Zverev: 17,9 milioni di dollari 🎾 Secondo Alcaraz con 12,4, terzo Sinner con 11,5, fermo per infortunio da luglio. Cobolli è settimo con quasi 5 milioni. Solo montepremi dei tornei, sponsor esclusi. Chi è il tuo tennista preferito?",
+   "hashtag": "#tennis #sinner",
+   "copertina": [
+    "Tennis:",
+    "chi *guadagna*"
+   ],
+   "copertina_numero": "17,9 MLN $",
+   "argomento": "Tennis",
+   "icona": "🎾",
+   "copertina_titolo": "Chi ha *guadagnato* di più nel tennis",
+   "numero": 100
   }
  ]
 }

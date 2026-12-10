@@ -526,3 +526,24 @@ Aggiornati: freddo in casa (5/12) salito a 150; acquisti online 121; turisti 120
 - **Sostituite le ultime due sfide in calendario**: 11/12 18:30 S14 Paesi Bassi → **D51 voli di Natale** (barre, viaggi); 12/12 18:30 S15 Belgio → **D52 qualità della vita** (countdown, città). Sfida fuori piano almeno fino al 19/12; al rientro va ripensata (grafica e struttura diverse), non riproposta uguale.
 - Nessun template al doppio della mediana (253), nessun Reel sopra 3 volte (380): nessun seguito obbligato.
 - 15/12: gaming a pranzo (Switch 2, classifica3d), calcio alle 18:30 (premi Champions, barre), **rientra lo spiegone** alle 21:15 con un tema di consumo del momento (spesa di Natale): ultima prova, se resta sotto 60 si riduce a 1 a settimana.
+
+## 10 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (26/11-9/12): mediana **125,5** visualizzazioni (contando i Reel a 0). Post del 9/12 letti dopo circa 11-20 ore.
+
+| Reel (9/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D40 fecondità (12:30) | classifica3d | famiglia | 125 | 110 | 40,0% | 6,7 s | 0 |
+| P24 pressa (15:00, nero) | pressa | pressa | 130 | 115 | **62,6%** | 9,1 s | 0 |
+| D46 dolci di Natale (18:30) | barre | cibo e prezzi | **3** | 3 | 33,3% | 1,8 s | 0 |
+| D41 social (21:15) | asse | tecnologia | 116 | 108 | 33,7% | 4,1 s | 0 |
+
+- **Secondo Reel non-sfida non distribuito**: D46 dolci di Natale è a 3 visualizzazioni dopo 14 ore, gli altri Reel dello stesso giorno 116-130. D31 speranza di vita (7/12) è ancora a 0. Con le 5 sfide (4-8/12) sono 7 Reel bloccati in 6 giorni, 6 su 7 alle 18:30 (D31 era alle 21:15). Ipotesi: lo slot delle 18:30 o un controllo di originalità che scatta su alcuni post; la grafica non è cambiata rispetto ai Reel che vanno.
+- **Per template**: pressa mediana 134, sempre la tenuta migliore (49-72% oltre 3 s, 7-10 s di visione); asse 104-150; barre 115-138 (più D46 a 3); classifica3d 110-128; countdown e hype nella media; sfide fuori piano; spiegone in prova il 15/12.
+- **Per tema**: cinema ~180, gaming ~135, casa/viaggi 117-150, soldi e lavoro 104-138, cibo e prezzi 89-119 (più D46 a 3).
+- Migliori: Marvel incassi (230), iPhone 18 (173), pressa 1/12 (153). Peggiori: D46 dolci (3), spiegoni SP04 (20) e SP01 (25).
+- Interazioni quasi a zero (2 condivisioni, 2 salvataggi, 0 commenti in 14 giorni).
+
+### Decisioni (10/12)
+- Nessun template al doppio della mediana (251), nessun Reel sopra 3 volte (377): nessun seguito obbligato. Nessun template sotto la metà della mediana per 4 uscite di fila (barre: una sola).
+- **18:30 sotto osservazione**: se anche D47 stadi (oggi 18:30) resta sotto 20 dopo 24 ore, il prossimo rifornimento sposta i Reel di dati delle 18:30 alle 18:00 e prova un formato diverso in quello slot.
+- 16/12: università a pranzo (pubblico nuovo, giovani), soldi e lavoro alle 18:30 (salario minimo: l'Italia non ce l'ha), **sport nuovo** la sera (tennis, premi ATP 2026) in `countdown` arancio. Corretto `countdown`: ora rispetta `dec` (prima arrotondava sempre all'intero).
