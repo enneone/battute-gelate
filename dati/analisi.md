@@ -532,10 +532,10 @@ Aggiornati: freddo in casa (5/12) salito a 150; acquisti online 121; turisti 120
 
 | Reel (9/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
 |---|---|---|---|---|---|---|---|
-| D40 fecondità (12:30) | classifica3d | famiglia | 125 | 110 | 40,0% | 6,7 s | 0 |
-| P24 pressa (15:00, nero) | pressa | pressa | 130 | 115 | **62,6%** | 9,1 s | 0 |
+| D35 fecondità (12:30) | classifica3d | famiglia | 125 | 110 | 40,0% | 6,7 s | 0 |
+| P21 pressa (15:00, nero) | pressa | pressa | 130 | 115 | **62,6%** | 9,1 s | 0 |
 | D46 dolci di Natale (18:30) | barre | cibo e prezzi | **3** | 3 | 33,3% | 1,8 s | 0 |
-| D41 social (21:15) | asse | tecnologia | 116 | 108 | 33,7% | 4,1 s | 0 |
+| D36 social (21:15) | asse | tecnologia | 116 | 108 | 33,7% | 4,1 s | 0 |
 
 - **Secondo Reel non-sfida non distribuito**: D46 dolci di Natale è a 3 visualizzazioni dopo 14 ore, gli altri Reel dello stesso giorno 116-130. D31 speranza di vita (7/12) è ancora a 0. Con le 5 sfide (4-8/12) sono 7 Reel bloccati in 6 giorni, 6 su 7 alle 18:30 (D31 era alle 21:15). Ipotesi: lo slot delle 18:30 o un controllo di originalità che scatta su alcuni post; la grafica non è cambiata rispetto ai Reel che vanno.
 - **Per template**: pressa mediana 134, sempre la tenuta migliore (49-72% oltre 3 s, 7-10 s di visione); asse 104-150; barre 115-138 (più D46 a 3); classifica3d 110-128; countdown e hype nella media; sfide fuori piano; spiegone in prova il 15/12.

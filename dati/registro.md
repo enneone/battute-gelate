@@ -246,3 +246,16 @@
   - 15/12 21:15 **SP06 spesa di Natale** (spiegone, arancio, pubblico soldi/consumi): Facile.it e Consumerismo, "Caro Natale" via SoldiOnline 1/12/2026: 17,8 miliardi (+8,4%), regali 9,2 mld (216 € a testa, +6%), viaggi 5 mld (27% parte, budget 673 €), tavola 3,2 mld (74 € a testa, +17%).
 - Fonti lette in sessione: Open (Assoutenti), GreenMe (ItaliaOggi), Nintendo IR, Nintendo Everything (scartato per Splatoon: 2,24 contro 2,42 ufficiale), Calcio e Finanza, SoldiOnline, Rolling Stone (Spotify Wrapped Italia: senza numeri, non usato).
 - Calendario pieno fino al 15/12 (4 Reel al giorno). Prossimo rifornimento: dal 16/12.
+
+## 10/12/2026 (controllo automatico del mattino)
+- Post del 9/12 (fecondità, pressa, dolci di Natale, social) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- **Anomalia**: D46 dolci di Natale (9/12 18:30, barre) a 3 visualizzazioni dopo 14 ore, gli altri del giorno 116-130. D31 speranza di vita (7/12) ancora a 0. Sette Reel non distribuiti in 6 giorni, sei alle 18:30. Utente avvisato con notifica.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 125,5. Pressa 130 (62,6% oltre 3 s), fecondità 125, social 116.
+- Cambiato in base ai dati: 18:30 sotto osservazione (se D47 di stasera resta sotto 20, i dati delle 18:30 passano alle 18:00); pubblico nuovo sport (tennis) e università; corretto `countdown` che arrotondava sempre all'intero ignorando `dec`.
+- Programmati (video dal commit bec3eb7):
+  - 16/12 12:30 **D55 studenti stranieri** (asse, carta, pubblico giovani/università): Eurostat 2024 via Eunews 17/11/2026: Italia 5,3% degli iscritti (quartultima), media UE 8,7%, Lussemburgo 51,5%, Malta 35,6%, Cipro 21,6%, Austria 20,8%, Spagna 4,6%, Croazia 3,5%, Grecia 2,6%.
+  - 16/12 15:00 **P28 pressa** "Chi dura di più?" (nero): pallina di Natale, smartphone, uovo, anguria, cellulare.
+  - 16/12 18:30 **D56 salario minimo** (barre, carta, pubblico soldi e lavoro): Eurostat luglio 2026 via Euronews 4/8/2026, 20 paesi UE con dato: Lussemburgo 2.771 €, Irlanda 2.391, Germania 2.343 ... Spagna 1.425, Grecia 1.073 ... Bulgaria 620; senza salario minimo Italia, Austria, Danimarca, Finlandia, Svezia.
+  - 16/12 21:15 **D57 premi tennis** (countdown, arancio, pubblico sport): classifica ATP prize money 2026 via OA Sport 1/12/2026: Zverev 17,9 mln $, Alcaraz 12,4, Sinner 11,5, Shelton 8,21 ... Cobolli 4,97 (7°), Djokovic 4,05 (10°).
+- Fonti lette in sessione: Eunews (studenti), Euronews (salari minimi), OA Sport (tennis), Il Sole 24 Ore English (Spotify Wrapped: solo classifiche senza numeri, non usato), QuiFinanza (Circana USA: senza numeri, non usato), Infobuild (case riqualificate: dati incompleti, non usato), Box Office Mojo (copia ferma a febbraio, non usata).
+- Calendario pieno fino al 16/12 (4 Reel al giorno). Prossimo rifornimento: dal 17/12.
