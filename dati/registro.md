@@ -259,3 +259,16 @@
   - 16/12 21:15 **D57 premi tennis** (countdown, arancio, pubblico sport): classifica ATP prize money 2026 via OA Sport 1/12/2026: Zverev 17,9 mln $, Alcaraz 12,4, Sinner 11,5, Shelton 8,21 ... Cobolli 4,97 (7°), Djokovic 4,05 (10°).
 - Fonti lette in sessione: Eunews (studenti), Euronews (salari minimi), OA Sport (tennis), Il Sole 24 Ore English (Spotify Wrapped: solo classifiche senza numeri, non usato), QuiFinanza (Circana USA: senza numeri, non usato), Infobuild (case riqualificate: dati incompleti, non usato), Box Office Mojo (copia ferma a febbraio, non usata).
 - Calendario pieno fino al 16/12 (4 Reel al giorno). Prossimo rifornimento: dal 17/12.
+
+## 11/12/2026 (controllo automatico del mattino)
+- Post del 10/12 (espatri Spagna, pressa, stadi, Game Awards) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- **Anomalia delle 18:30 rientrata**: D47 stadi (10/12 18:30) a 117 e **D46 dolci di Natale risalito da 3 a 111**: era un ritardo di distribuzione. Niente spostamento alle 18:00. D38 Game Awards (10/12 21:15, hype) a 24 dopo 12 ore: da ricontrollare domani.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 124. Pressa 119 (55,2% oltre 3 s), stadi 117, espatri 113.
+- Cambiato in base ai dati: 18:30 confermato; pubblico nuovo motori; spiegone in attesa del test SP06 (15/12); template `barre` con punto delle migliaia a 4 cifre (6.044) e campo `no_low`.
+- Programmati (video dal commit c8e88f2):
+  - 17/12 12:30 **D58 auto più vendute** (barre, carta, pubblico motori): UNRAE novembre 2026 via Fleet Magazine 3/12 e Motor1 2/12: Fiat Panda 6.044, Dacia Sandero 4.084, Jeep Avenger 3.886 ... VW T-Roc 2.355; mercato 130.661 (+5,2%).
+  - 17/12 15:00 **P29 pressa** "Chi regge la pressione?" (nero): uovo, panettone, pallina, pomodoro, cellulare.
+  - 17/12 18:30 **D59 disoccupazione giovanile** (asse, carta, pubblico giovani e lavoro): Eurostat ottobre 2026 via Orizzonte Scuola 2/12: Italia 21,8% (19,1% un anno fa), UE 15,9%, Finlandia 24,4, Francia 21,5, Grecia 14,7, Austria 13,2, Germania 7,6. UE ed eurozona confermati da biznis.rs.
+  - 17/12 21:15 **D60 serie Netflix più viste** (countdown, arancio, pubblico TV): Netflix Tudum 16/7/2026, primo semestre 2026: His & Hers 104 mln, Bridgerton 100,2, I Will Find You 63,9, Stranger Things 55,6 ... The Night Agent 36,1.
+- Fonti lette in sessione: Fleet Magazine, Motor1, Orizzonte Scuola, biznis.rs, Netflix Tudum, Affaritaliani (ascolti Sanremo, tenuto per gennaio), Money.it (livelli dei prezzi: scartato, numeri diversi da NSI Bulgaria), Pagella Politica (efficienza edifici: dati incompleti), ItaliaOggi (povertà: manca il dato italiano), Eunews (natalità: tema troppo vicino a D35).
+- Calendario pieno fino al 17/12 (4 Reel al giorno). Prossimo rifornimento: dal 18/12.
