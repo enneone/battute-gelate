@@ -547,3 +547,27 @@ Aggiornati: freddo in casa (5/12) salito a 150; acquisti online 121; turisti 120
 - Nessun template al doppio della mediana (251), nessun Reel sopra 3 volte (377): nessun seguito obbligato. Nessun template sotto la metà della mediana per 4 uscite di fila (barre: una sola).
 - **18:30 sotto osservazione**: se anche D47 stadi (oggi 18:30) resta sotto 20 dopo 24 ore, il prossimo rifornimento sposta i Reel di dati delle 18:30 alle 18:00 e prova un formato diverso in quello slot.
 - 16/12: università a pranzo (pubblico nuovo, giovani), soldi e lavoro alle 18:30 (salario minimo: l'Italia non ce l'ha), **sport nuovo** la sera (tennis, premi ATP 2026) in `countdown` arancio. Corretto `countdown`: ora rispetta `dec` (prima arrotondava sempre all'intero).
+
+## 11 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (27/11-10/12): mediana **124** visualizzazioni (contando i Reel a 0). Post del 10/12 letti dopo circa 12-21 ore.
+
+| Reel (10/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D37 espatri Spagna (12:30) | barre | soldi e lavoro | 113 | 105 | 36,2% | 4,2 s | 0 |
+| P22 pressa (15:00, nero) | pressa | pressa | 119 | 108 | **55,2%** | 7,6 s | 0 |
+| D47 stadi in Europa (18:30) | classifica3d | calcio | 117 | 108 | 46,2% | 6,4 s | 0 |
+| D38 Game Awards (21:15, nero) | hype | gaming | **24** | 21 | 47,8% | 5,0 s | 0 |
+
+- **18:30 tornato normale**: D47 stadi a 117 dopo 15 ore, e **D46 dolci di Natale è risalito da 3 a 111**. Il blocco delle 18:30 era un ritardo di distribuzione, non una penalizzazione dello slot: niente spostamento alle 18:00. Restano a 0 le 5 sfide e D31 speranza di vita.
+- **D38 Game Awards a 24** dopo 12 ore (uscito la sera stessa della cerimonia): da ricontrollare domani, potrebbe essere lo stesso ritardo visto con D46.
+- **Per template**: pressa sempre la tenuta migliore (55-67% oltre 3 s, 7-10 s di visione) ma ferma intorno alla mediana; barre 111-138; classifica3d 110-128 (D47 46%, la migliore tenuta del formato); asse 104-150; hype 124-230 (più D38 da verificare).
+- **Per tema**: cinema ~180, gaming ~135, casa/viaggi 117-150, calcio 115-122, soldi e lavoro 104-138, cibo e prezzi 89-119.
+- Migliori: Marvel incassi (230), iPhone 18 (173), pressa 1/12 (153). Peggiori (escluse sfide): D38 Game Awards (24, ancora giovane), SP04 ristoranti (20), SP01 Black Friday (25).
+- Interazioni: 0 condivisioni, salvataggi e commenti sui Reel del 10/12; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (11/12)
+- Nessun template al doppio della mediana (248), nessun Reel sopra 3 volte (372): nessun seguito obbligato. Nessun template sotto la metà della mediana per 4 uscite di fila (le sfide sono già fuori).
+- 18:30 confermato per i Reel di dati. Sfide ancora fuori fino al 19/12.
+- Spiegone: si aspetta il risultato di SP06 (15/12) prima di rimetterne altri; il 17/12 alle 21:15 un `countdown` sulla TV (il tema intrattenimento è il secondo migliore).
+- 17/12: **pubblico nuovo motori** a pranzo (auto più vendute di novembre, barre), giovani e lavoro alle 18:30 (disoccupazione under 25, asse), TV la sera (serie Netflix più viste 2026, countdown arancio).
+- Template `barre`: numeri ora con il punto delle migliaia anche a 4 cifre (6.044, prima 6044) e nuovo campo `no_low` per non evidenziare l'ultima voce quando non ha senso (classifiche di vendite).

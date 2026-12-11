@@ -7912,6 +7912,298 @@
    "icona": "🎾",
    "copertina_titolo": "Chi ha *guadagnato* di più nel tennis",
    "numero": 100
+  },
+  {
+   "id": "D58-auto-novembre",
+   "template": "barre",
+   "numero": 101,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "AUTO NUOVE IMMATRICOLATE IN ITALIA · NOVEMBRE 2026 · NUMERO DI AUTO",
+   "hook": [
+    "L'auto più venduta",
+    "in Italia: *la Panda*"
+   ],
+   "voci": [
+    {
+     "n": "Fiat Panda",
+     "v": 6044
+    },
+    {
+     "n": "Dacia Sandero",
+     "v": 4084
+    },
+    {
+     "n": "Jeep Avenger",
+     "v": 3886
+    },
+    {
+     "n": "Toyota Yaris Cross",
+     "v": 3410
+    },
+    {
+     "n": "Renault Clio",
+     "v": 3173
+    },
+    {
+     "n": "Citroën C3",
+     "v": 3127
+    },
+    {
+     "n": "MG ZS",
+     "v": 2657
+    },
+    {
+     "n": "Dacia Duster",
+     "v": 2607
+    },
+    {
+     "n": "Toyota Aygo X",
+     "v": 2359
+    },
+    {
+     "n": "Volkswagen T-Roc",
+     "v": 2355
+    }
+   ],
+   "suffisso": "",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "messaggio": "In tutto *130.661* auto nuove, +5,2%.",
+   "frasi": [
+    "Le auto più vendute a novembre",
+    "Prima la Panda: *6.044*",
+    "Quasi *2.000 in più* della Sandero",
+    "In tutto *130.661* auto nuove"
+   ],
+   "domanda": [
+    "Tu che auto",
+    "*guidi?*"
+   ],
+   "domanda2": "Scrivi il modello 👇",
+   "fonte": "UNRAE, IMMATRICOLAZIONI DI AUTO NUOVE IN ITALIA, NOVEMBRE 2026 · VIA FLEET MAGAZINE 3/12/2026 E MOTOR1 2/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "A novembre l'auto più venduta in Italia è stata ancora la Fiat Panda: 6.044 immatricolazioni 🚗 Seconda la Dacia Sandero con 4.084, terza la Jeep Avenger con 3.886. In tutto 130.661 auto nuove, il 5,2% in più di un anno fa. Tu che auto guidi?",
+   "hashtag": "#auto #fiatpanda",
+   "copertina": [
+    "Auto più vendute:",
+    "*la Panda*"
+   ],
+   "copertina_numero": "6.044 AUTO",
+   "argomento": "Auto",
+   "icona": "🚗",
+   "copertina_titolo": "Le auto *più vendute* a novembre",
+   "no_low": true
+  },
+  {
+   "id": "P29-pressa-pressione",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Chi regge",
+    "la *pressione?*"
+   ],
+   "oggetti": [
+    "uovo",
+    "panettone",
+    "pallina",
+    "pomodoro",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Uovo, panettone, pallina antistress, pomodoro… e il vecchio cellulare 💥 Chi pensavi che reggesse la pressione? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Chi regge",
+    "la pressione?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi regge *la pressione?*",
+   "numero": 102
+  },
+  {
+   "id": "D59-disoccupazione-giovani",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "DISOCCUPAZIONE DEI GIOVANI SOTTO I 25 ANNI · OTTOBRE 2026 · %",
+   "hook": [
+    "Giovani senza lavoro:",
+    "Italia *21,8%*"
+   ],
+   "min": 0,
+   "max": 30,
+   "passo": 5,
+   "unita": "%",
+   "voci": [
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 7.6
+    },
+    {
+     "n": "Austria",
+     "f": "🇦🇹",
+     "v": 13.2
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 14.7
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 21.5
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 21.8,
+     "focus": true
+    },
+    {
+     "n": "Finlandia",
+     "f": "🇫🇮",
+     "v": 24.4
+    }
+   ],
+   "media": {
+    "label": "MEDIA UE",
+    "v": 15.9
+   },
+   "messaggio": "Un anno fa in Italia era *19,1%*.",
+   "frasi": [
+    "Under 25 che cercano lavoro",
+    "Media UE: *15,9%*",
+    "Italia: *21,8%*, Grecia 14,7%",
+    "Un anno fa era *19,1%*"
+   ],
+   "domanda": [
+    "Trovare lavoro",
+    "*è più difficile?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, TASSO DI DISOCCUPAZIONE SOTTO I 25 ANNI, OTTOBRE 2026, DATI DESTAGIONALIZZATI · ALCUNI PAESI UE · VIA ORIZZONTE SCUOLA, 2/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "A ottobre in Italia il 21,8% dei giovani sotto i 25 anni che cercano lavoro non lo trovava 💼 Un anno fa era il 19,1%. La media UE è 15,9%, in Germania 7,6%, in Grecia 14,7%. Peggio di noi Finlandia, Spagna, Svezia ed Estonia. Trovare lavoro è più difficile?",
+   "hashtag": "#lavoro #giovani",
+   "copertina": [
+    "Giovani senza lavoro:",
+    "*21,8%*"
+   ],
+   "copertina_numero": "21,8 %",
+   "argomento": "Lavoro",
+   "icona": "💼",
+   "copertina_titolo": "Giovani senza lavoro: *Italia sopra la media*",
+   "numero": 103,
+   "distacco_da": "Grecia"
+  },
+  {
+   "id": "D60-netflix-serie-2026",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "arancio",
+   "kicker": "NETFLIX · SERIE PIÙ VISTE GENNAIO-GIUGNO 2026 · MILIONI DI VISUALIZZAZIONI",
+   "hook": [
+    "Netflix 2026: la serie",
+    "*più vista?*"
+   ],
+   "voci": [
+    {
+     "n": "His & Hers",
+     "s": "thriller",
+     "v": 104
+    },
+    {
+     "n": "Bridgerton",
+     "s": "stagione 4",
+     "v": 100.2
+    },
+    {
+     "n": "I Will Find You",
+     "s": "thriller",
+     "v": 63.9
+    },
+    {
+     "n": "Stranger Things",
+     "s": "fantascienza",
+     "v": 55.6
+    },
+    {
+     "n": "Run Away",
+     "s": "thriller",
+     "v": 50.3
+    },
+    {
+     "n": "Teach You a Lesson",
+     "s": "serie",
+     "v": 48.2
+    },
+    {
+     "n": "One Piece",
+     "s": "live action",
+     "v": 47.3
+    },
+    {
+     "n": "Man on Fire",
+     "s": "azione",
+     "v": 40.4
+    },
+    {
+     "n": "Ms. Rachel",
+     "s": "bambini",
+     "v": 37
+    },
+    {
+     "n": "The Night Agent",
+     "s": "azione",
+     "v": 36.1
+    }
+   ],
+   "suffisso": " mln",
+   "dec": 1,
+   "nota": "Visualizzazioni = ore viste diviso durata.",
+   "frasi": [
+    "Stranger Things solo *quarta*",
+    "Bridgerton: *100 milioni*",
+    "Prima *His & Hers*: 104 milioni",
+    "Primo semestre *2026*"
+   ],
+   "frasi_at": [
+    4,
+    2,
+    1,
+    "fine"
+   ],
+   "domanda": [
+    "Quale hai",
+    "*visto?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "NETFLIX, WHAT WE WATCHED, SERIE PIÙ VISTE DA GENNAIO A GIUGNO 2026, VISUALIZZAZIONI = ORE VISTE DIVISO DURATA · NETFLIX TUDUM, 16/7/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel primo semestre 2026 la serie più vista su Netflix è His & Hers: 104 milioni di visualizzazioni 📺 Seconda Bridgerton con 100,2, Stranger Things solo quarta con 55,6. Visualizzazioni = ore viste diviso durata. Quale hai visto?",
+   "hashtag": "#netflix #serietv",
+   "copertina": [
+    "Netflix:",
+    "la serie *più vista*"
+   ],
+   "copertina_numero": "104 MLN",
+   "argomento": "Netflix",
+   "icona": "📺",
+   "copertina_titolo": "Le serie *più viste* del 2026",
+   "numero": 104
   }
  ]
 }
