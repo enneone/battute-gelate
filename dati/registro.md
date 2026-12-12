@@ -272,3 +272,16 @@
   - 17/12 21:15 **D60 serie Netflix più viste** (countdown, arancio, pubblico TV): Netflix Tudum 16/7/2026, primo semestre 2026: His & Hers 104 mln, Bridgerton 100,2, I Will Find You 63,9, Stranger Things 55,6 ... The Night Agent 36,1.
 - Fonti lette in sessione: Fleet Magazine, Motor1, Orizzonte Scuola, biznis.rs, Netflix Tudum, Affaritaliani (ascolti Sanremo, tenuto per gennaio), Money.it (livelli dei prezzi: scartato, numeri diversi da NSI Bulgaria), Pagella Politica (efficienza edifici: dati incompleti), ItaliaOggi (povertà: manca il dato italiano), Eunews (natalità: tema troppo vicino a D35).
 - Calendario pieno fino al 17/12 (4 Reel al giorno). Prossimo rifornimento: dal 18/12.
+
+## 12/12/2026 (controllo automatico del mattino)
+- Post dell'11/12 (tredicesime, pressa, voli di Natale, intelligenza artificiale) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- D38 Game Awards risalito da 24 a 112: altro ritardo di distribuzione rientrato. Partenza lenta per D39 tredicesime (48) e D51 voli di Natale (22): da ricontrollare domani; i temi "spese di Natale" partono quasi sempre piano.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 123,5. Pressa 144 (61,4% oltre 3 s, la migliore del giorno), IA 129.
+- Cambiato in base ai dati: niente Natale/spese il 18/12; cinema la sera (tema migliore) come seguito del Reel Marvel da 230; template `barre` ora mostra il `prefisso` ("+590%").
+- Programmati (video dal commit ba842c0):
+  - 18/12 12:30 **D61 effetto GTA VI in Italia** (barre, carta, pubblico gaming): NielsenIQ 1/12/2026, settimana di lancio 19-22/11 sulla settimana prima: GTA VI 17 mln € in 4 giorni (~75% dei giochi fisici), mercato 53 mln (+179%), giochi +590%, gamepad +139%, cuffie +130%, volanti +96%, PC gaming +74%, sedie +66%, console +64%, batterie +58%.
+  - 18/12 15:00 **P30 pressa** "Quanti restano in piedi?" (nero): anguria, pallina, lattina, budino, cellulare.
+  - 18/12 18:30 **D62 vita lavorativa** (asse, carta, pubblico soldi e lavoro): Eurostat 2025 via Eunews 16/7/2026: UE 37,5 anni, Italia 33 (penultima), Romania 32,7, Bulgaria 34,6, Germania 40,2, Danimarca 42,6, Svezia 43,4, Paesi Bassi 44; donne italiane 28,4, ultime in UE.
+  - 18/12 21:15 **D63 film Marvel più visti** (classifica3d, arancio, pubblico cinema): The Numbers letto il 12/12/2026: Endgame 2,94 mld $, Brand New Day 2,53, Infinity War 2,05, No Way Home 1,92, Avengers 1,52 ... Civil War 1,15; Doomsday al cinema dal 16/12 (Napolike).
+- Fonti lette in sessione: NielsenIQ, Eunews (vita lavorativa; PIL Q3 scartato, troppo pochi paesi), The Numbers, Napolike, La Nazione (box office 3-6/12, non usato), SoldiOnline (carburanti: prezzi con 3 decimali non adatti ad `asse`, tenuto da parte), Motor1 e Mimit (prezzi UE fermi ad aprile, scartati), Panorama e Il Giorno (incassi di sempre in Italia: lista senza Odissea, scartata), Fortune Italia (Supercoppa: articolo del 2025, scartato), Sisal (classifica giochi incompleta).
+- Calendario pieno fino al 18/12 (4 Reel al giorno). Prossimo rifornimento: dal 19/12 (rientro possibile della sfida, ripensata).
