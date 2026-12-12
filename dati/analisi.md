@@ -571,3 +571,26 @@ Aggiornati: freddo in casa (5/12) salito a 150; acquisti online 121; turisti 120
 - Spiegone: si aspetta il risultato di SP06 (15/12) prima di rimetterne altri; il 17/12 alle 21:15 un `countdown` sulla TV (il tema intrattenimento è il secondo migliore).
 - 17/12: **pubblico nuovo motori** a pranzo (auto più vendute di novembre, barre), giovani e lavoro alle 18:30 (disoccupazione under 25, asse), TV la sera (serie Netflix più viste 2026, countdown arancio).
 - Template `barre`: numeri ora con il punto delle migliaia anche a 4 cifre (6.044, prima 6044) e nuovo campo `no_low` per non evidenziare l'ultima voce quando non ha senso (classifiche di vendite).
+
+## 12 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (28/11-11/12): mediana **123,5** visualizzazioni (contando i Reel a 0). Post dell'11/12 letti dopo circa 13-22 ore.
+
+| Reel (11/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D39 tredicesime (12:30) | punti | soldi | **48** | 41 | 29,3% | 3,5 s | 0 |
+| P23 pressa (15:00, nero) | pressa | pressa | **144** | 126 | **61,4%** | 10,0 s | 0 |
+| D51 voli di Natale (18:30) | barre | viaggi | **22** | 21 | 28,6% | 3,2 s | 0 |
+| D40 intelligenza artificiale (21:15) | asse | tecnologia | 129 | 117 | 32,2% | 4,1 s | 0 |
+
+- **D38 Game Awards risalito da 24 a 112**: confermato che i Reel lenti nelle prime ore spesso recuperano (come D46). Tredicesime (48) e voli di Natale (22) vanno ricontrollati domani prima di trarre conclusioni.
+- Da notare: i Reel su **spese e consumi di Natale** partono quasi sempre piano (regali 31, ristoranti 20, SP01 Black Friday 25, tredicesime 48, voli 22; dolci di Natale si è ripreso a 114). Se tredicesime e voli restano sotto 60, il tema "Natale e spese" va ridotto.
+- **Per template**: pressa mediana 134 e sempre la tenuta migliore (51-67% oltre 3 s, 7-10 s di visione), oggi la migliore del giorno; asse 104-150; barre 113-138 (più voli a 22); classifica3d 110-128; hype 100-230.
+- **Per tema**: cinema ~180 (Marvel 230), gaming ~130, casa/viaggi 117-150, calcio 115-122, soldi e lavoro 104-138, cibo e consumi di Natale i più deboli.
+- Migliori: Marvel incassi (230), pressa 1/12 (153), iPhone 18 / Steam / freddo in casa (150). Peggiori (escluse sfide): ristoranti (20), voli di Natale (22, giovane), Black Friday (25).
+- Interazioni: 0 condivisioni, salvataggi e commenti sui Reel dell'11/12; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (12/12)
+- Nessun template al doppio della mediana (247), nessun Reel sopra 3 volte (370): nessun seguito obbligato.
+- Cinema resta il tema migliore: il 18/12 alle 21:15 un `classifica3d` arancio sui film Marvel più visti, due giorni dopo l'uscita di Avengers: Doomsday (seguito naturale del Reel Marvel da 230).
+- Niente Natale/spese il 18/12 in attesa della verifica su tredicesime e voli.
+- 18/12: gaming a pranzo (effetto GTA VI sul mercato italiano, NielsenIQ, barre), lavoro alle 18:30 (durata della vita lavorativa, Italia penultima, asse), Marvel la sera. Template `barre`: ora mostra il `prefisso` (es. "+590%").

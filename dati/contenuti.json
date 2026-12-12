@@ -8204,6 +8204,297 @@
    "icona": "📺",
    "copertina_titolo": "Le serie *più viste* del 2026",
    "numero": 104
+  },
+  {
+   "id": "D61-gta6-italia-vendite",
+   "template": "barre",
+   "numero": 105,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "MERCATO GAMING IN ITALIA · SETTIMANA DI LANCIO DI GTA VI · CRESCITA SULLA SETTIMANA PRIMA",
+   "hook": [
+    "GTA VI in Italia:",
+    "*17 milioni* in 4 giorni"
+   ],
+   "voci": [
+    {
+     "n": "Giochi (dischi e codici)",
+     "v": 590
+    },
+    {
+     "n": "Gamepad",
+     "v": 139
+    },
+    {
+     "n": "Cuffie",
+     "v": 130
+    },
+    {
+     "n": "Volanti",
+     "v": 96
+    },
+    {
+     "n": "PC da gaming",
+     "v": 74
+    },
+    {
+     "n": "Sedie da gaming",
+     "v": 66
+    },
+    {
+     "n": "Console",
+     "v": 64
+    },
+    {
+     "n": "Batterie e ricarica",
+     "v": 58
+    }
+   ],
+   "prefisso": "+",
+   "suffisso": "%",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "no_low": true,
+   "messaggio": "In tutto *53 milioni €* in una settimana, +179%.",
+   "frasi": [
+    "Quanto è cresciuto ogni settore",
+    "Giochi: *+590%*",
+    "Gamepad *+139%*, cuffie *+130%*",
+    "In tutto *53 milioni* in una settimana"
+   ],
+   "domanda": [
+    "Tu GTA VI",
+    "l'hai *già preso?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "NIELSENIQ, MERCATO GAMING ITALIA, SETTIMANA DI LANCIO DI GTA VI (19-22/11/2026) RISPETTO ALLA SETTIMANA PRECEDENTE · CANALI MONITORATI, VALORE IN EURO · 1/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nei primi 4 giorni GTA VI ha incassato 17 milioni di euro in Italia, circa il 75% di tutti i giochi fisici venduti quella settimana 🎮 Le vendite di giochi sono salite del 590%, i gamepad del 139%, le cuffie del 130%. In tutto il mercato ha fatto 53 milioni in una settimana. Tu l'hai già preso?",
+   "hashtag": "#gta6 #videogiochi",
+   "copertina": [
+    "GTA VI",
+    "in Italia"
+   ],
+   "copertina_numero": "17 MLN €",
+   "argomento": "GTA 6",
+   "icona": "🎮",
+   "copertina_titolo": "Effetto GTA: *giochi +590%*"
+  },
+  {
+   "id": "P30-pressa-in-piedi",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "hook": [
+    "Quanti restano",
+    "*in piedi?*"
+   ],
+   "oggetti": [
+    "anguria",
+    "pallina",
+    "lattina",
+    "budino",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Anguria, pallina antistress, lattina, budino… e il vecchio cellulare 💥 Quanti pensavi che restassero in piedi? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Quanti restano",
+    "in piedi?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Quanti restano *in piedi?*",
+   "numero": 106
+  },
+  {
+   "id": "D62-vita-lavorativa",
+   "template": "asse",
+   "numero": 107,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "DURATA ATTESA DELLA VITA LAVORATIVA · 2025 · ANNI",
+   "hook": [
+    "Una vita di lavoro:",
+    "Italia *33 anni*"
+   ],
+   "min": 30,
+   "max": 46,
+   "passo": 2,
+   "unita": "",
+   "voci": [
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 32.7
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 33.0,
+     "focus": true
+    },
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 34.6
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 40.2
+    },
+    {
+     "n": "Danimarca",
+     "f": "🇩🇰",
+     "v": 42.6
+    },
+    {
+     "n": "Svezia",
+     "f": "🇸🇪",
+     "v": 43.4
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 44.0
+    }
+   ],
+   "media": {
+    "label": "MEDIA UE",
+    "v": 37.5
+   },
+   "messaggio": "Le donne italiane: *28,4 anni*, ultime in UE.",
+   "frasi": [
+    "Quanti anni si lavora in una vita",
+    "Media UE: *37,5 anni*",
+    "Italia *33*: penultima in UE",
+    "Le donne italiane: *28,4 anni*"
+   ],
+   "domanda": [
+    "A che età vorresti",
+    "*andare in pensione?*"
+   ],
+   "domanda2": "Scrivi un numero 👇",
+   "fonte": "EUROSTAT, DURATA ATTESA DELLA VITA LAVORATIVA DAI 15 ANNI, 2025 · ALCUNI PAESI UE · VIA EUNEWS, 16/7/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Un italiano di 15 anni può aspettarsi di lavorare 33 anni in tutta la vita: penultimi in UE, dietro solo alla Romania (32,7) 💼 La media UE è 37,5 anni, in Germania 40,2, nei Paesi Bassi 44. Le donne italiane si fermano a 28,4, ultime in Europa. A che età vorresti andare in pensione?",
+   "hashtag": "#lavoro #europa",
+   "copertina": [
+    "Una vita di lavoro:",
+    "*33 anni*"
+   ],
+   "copertina_numero": "33 ANNI",
+   "argomento": "Lavoro",
+   "icona": "💼",
+   "copertina_titolo": "Quanti anni *si lavora* in Europa",
+   "distacco_da": "Paesi Bassi"
+  },
+  {
+   "id": "D63-marvel-incassi",
+   "template": "classifica3d",
+   "numero": 108,
+   "fps": 60,
+   "tema": "arancio",
+   "hook": [
+    "Il Marvel *più visto*",
+    "di sempre"
+   ],
+   "sottotitolo": "INCASSI NEL MONDO, MILIARDI DI $ · <b>FILM MARVEL</b>",
+   "suffisso": "",
+   "dec": 2,
+   "voci": [
+    {
+     "n": "Civil War",
+     "f": "🛡️",
+     "v": 1.15
+    },
+    {
+     "n": "Iron Man 3",
+     "f": "🤖",
+     "v": 1.21
+    },
+    {
+     "n": "Black Panther",
+     "f": "🐾",
+     "v": 1.33
+    },
+    {
+     "n": "Deadpool",
+     "f": "⚔️",
+     "v": 1.34
+    },
+    {
+     "n": "Avengers 2",
+     "f": "🦾",
+     "v": 1.4
+    },
+    {
+     "n": "Avengers",
+     "f": "🗽",
+     "v": 1.52,
+     "focus": true
+    },
+    {
+     "n": "No Way Home",
+     "f": "🕷️",
+     "v": 1.92
+    },
+    {
+     "n": "Avengers 3",
+     "f": "💎",
+     "v": 2.05
+    },
+    {
+     "n": "Brand New Day",
+     "f": "🕷️",
+     "v": 2.53
+    },
+    {
+     "n": "Avengers 4",
+     "f": "🧤",
+     "v": 2.94
+    }
+   ],
+   "nota": "Doomsday è nei cinema *dal 16 dicembre*.",
+   "frasi": [
+    "Avengers, 2012: *1,52 miliardi*",
+    "Infinity War: *2,05*",
+    "Brand New Day: *2,53*",
+    "Endgame resta primo: *2,94*"
+   ],
+   "frasi_at": [
+    "Avengers",
+    "Avengers 3",
+    "Brand New Day",
+    "Avengers 4"
+   ],
+   "domanda": [
+    "Doomsday batterà",
+    "*Endgame?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "THE NUMBERS, INCASSI MONDIALI DEI FILM MARVEL, AL 12/12/2026 · AVENGERS 2, 3, 4 = AGE OF ULTRON, INFINITY WAR, ENDGAME",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Il film Marvel che ha incassato di più resta Avengers: Endgame, 2,94 miliardi di dollari nel mondo 🎬 Secondo Spider-Man: Brand New Day con 2,53, terzo Infinity War con 2,05. Doomsday è al cinema dal 16 dicembre: secondo te li batte?",
+   "hashtag": "#marvel #avengers",
+   "copertina": [
+    "Marvel:",
+    "chi ha *incassato* di più"
+   ],
+   "copertina_numero": "2,94 MLD $",
+   "argomento": "Marvel",
+   "icona": "🎬",
+   "copertina_titolo": "I Marvel che hanno *incassato di più*"
   }
  ]
 }
