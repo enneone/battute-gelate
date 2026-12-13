@@ -8495,6 +8495,296 @@
    "argomento": "Marvel",
    "icona": "🎬",
    "copertina_titolo": "I Marvel che hanno *incassato di più*"
+  },
+  {
+   "id": "D64-laurea-stipendio",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 109,
+   "kicker": "QUANTO GUADAGNA IN PIÙ UN LAUREATO RISPETTO A UN DIPLOMATO · 25-34 ANNI · %",
+   "hook": [
+    "Laurea in Italia:",
+    "solo *+20,4%* di stipendio"
+   ],
+   "min": 0,
+   "max": 50,
+   "passo": 10,
+   "unita": "%",
+   "voci": [
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 20.4,
+     "focus": true
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 29.1
+    },
+    {
+     "n": "Regno Unito",
+     "f": "🇬🇧",
+     "v": 41.5
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 43.8
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 47.9
+    }
+   ],
+   "messaggio": "In Spagna la laurea rende *più del doppio*.",
+   "frasi": [
+    "Laureati contro diplomati, 25-34 anni",
+    "Italia: solo *+20,4%*",
+    "In Spagna *+47,9%*: più del doppio",
+    "Germania +29,1%, Francia *+43,8%*"
+   ],
+   "domanda": [
+    "La laurea",
+    "*conviene ancora?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "CENSIS, 60° RAPPORTO SULLA SITUAZIONE SOCIALE DEL PAESE, 2026 · DIFFERENZA DI GUADAGNO MEDIO TRA LAUREATI E DIPLOMATI DI 25-34 ANNI · VIA L'ESPRESSO, 4/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "In Italia un laureato tra i 25 e i 34 anni guadagna in media il 20,4% in più di un diplomato 🎓 In Germania il 29,1%, nel Regno Unito il 41,5%, in Francia il 43,8%, in Spagna il 47,9%: più del doppio di noi. Dati del 60° Rapporto Censis. Secondo te la laurea conviene ancora?",
+   "hashtag": "#laurea #lavoro",
+   "copertina": [
+    "Laurea in Italia:",
+    "*+20,4%*"
+   ],
+   "copertina_numero": "+20,4 %",
+   "argomento": "Laurea",
+   "icona": "🎓",
+   "copertina_titolo": "Quanto *rende* la laurea",
+   "distacco_da": "Spagna"
+  },
+  {
+   "id": "P31-pressa-scommetti",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 110,
+   "hook": [
+    "Scommetti prima",
+    "del *crack*"
+   ],
+   "oggetti": [
+    "telefono",
+    "budino",
+    "panettone",
+    "pomodoro",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Smartphone, budino, panettone, pomodoro… e il vecchio cellulare 💥 Avevi scommesso giusto? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Scommetti prima",
+    "del crack"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Scommetti prima *del crack*"
+  },
+  {
+   "id": "D65-priorita-giovani",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 111,
+   "kicker": "COSA CONTA DI PIÙ NELLA VITA · GIOVANI 18-34 ANNI · 2026 · % DI RISPOSTE",
+   "hook": [
+    "Per i giovani il lavoro",
+    "conta *solo al 4° posto*"
+   ],
+   "voci": [
+    {
+     "n": "Famiglia",
+     "v": 63.5
+    },
+    {
+     "n": "Equilibrio psichico",
+     "v": 45.0
+    },
+    {
+     "n": "Amore",
+     "v": 35.9
+    },
+    {
+     "n": "Lavoro",
+     "v": 27.2
+    },
+    {
+     "n": "Autonomia",
+     "v": 26.9
+    },
+    {
+     "n": "Soldi",
+     "v": 26.6
+    },
+    {
+     "n": "Amicizia",
+     "v": 18.9
+    },
+    {
+     "n": "Tempo libero",
+     "v": 18.1
+    },
+    {
+     "n": "Corpo in forma",
+     "v": 10.5
+    },
+    {
+     "n": "Casa di proprietà",
+     "v": 8.9
+    },
+    {
+     "n": "Successo",
+     "v": 3.7
+    },
+    {
+     "n": "Potere",
+     "v": 2.5
+    }
+   ],
+   "suffisso": "%",
+   "dec": 1,
+   "evidenzia_top": 1,
+   "messaggio": "La casa di proprietà: solo *8,9%*.",
+   "frasi": [
+    "Cosa conta di più a 18-34 anni",
+    "Prima la *famiglia*: 63,5%",
+    "Il lavoro solo *quarto*: 27,2%",
+    "Casa di proprietà: *8,9%*"
+   ],
+   "domanda": [
+    "E per te cosa",
+    "*conta di più?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "CENSIS, 60° RAPPORTO SULLA SITUAZIONE SOCIALE DEL PAESE, 2026 · GIOVANI 18-34 ANNI, PIÙ RISPOSTE POSSIBILI · VIA L'ESPRESSO, 4/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Per il 63,5% dei giovani tra 18 e 34 anni la cosa che conta di più è la famiglia 👨‍👩‍👧 Poi l'equilibrio psichico (45%) e l'amore (35,9%). Il lavoro arriva solo quarto con il 27,2%, i soldi al 26,6%, la casa di proprietà all'8,9%. Ultimi successo (3,7%) e potere (2,5%). Dati del 60° Rapporto Censis. E per te cosa conta di più?",
+   "hashtag": "#giovani #lavoro",
+   "copertina": [
+    "Giovani: il lavoro",
+    "*solo quarto*"
+   ],
+   "copertina_numero": "27,2 %",
+   "argomento": "Giovani",
+   "icona": "🧭",
+   "copertina_titolo": "Giovani: il lavoro *solo quarto*"
+  },
+  {
+   "id": "D66-bomber-serie-a",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 112,
+   "kicker": "SERIE A 2026/27 · GOL DEI CENTRAVANTI DOPO 14 GIORNATE",
+   "hook": [
+    "Il centravanti più forte?",
+    "*Malen, 13 gol*"
+   ],
+   "voci": [
+    {
+     "n": "Malen",
+     "s": "Roma",
+     "v": 13
+    },
+    {
+     "n": "Varela",
+     "s": "Monza",
+     "v": 12
+    },
+    {
+     "n": "Thuram",
+     "s": "Inter",
+     "v": 9
+    },
+    {
+     "n": "Pio Esposito",
+     "s": "Inter",
+     "v": 8
+    },
+    {
+     "n": "Raimondo",
+     "s": "Frosinone",
+     "v": 8
+    },
+    {
+     "n": "Douvikas",
+     "s": "Como",
+     "v": 7
+    },
+    {
+     "n": "Krstovic",
+     "s": "Atalanta",
+     "v": 7
+    },
+    {
+     "n": "Noslin",
+     "s": "Lazio",
+     "v": 6
+    },
+    {
+     "n": "Osmajic",
+     "s": "Genoa",
+     "v": 6
+    },
+    {
+     "n": "Pellegrino",
+     "s": "Fiorentina",
+     "v": 6
+    }
+   ],
+   "suffisso": " gol",
+   "dec": 0,
+   "nota": "Lautaro *5 gol*, Hojlund 3.",
+   "frasi": [
+    "I centravanti con più gol",
+    "Pio Esposito: *8 gol*",
+    "Primo *Malen*: 13 gol",
+    "La Roma: *15 gol* dai centravanti"
+   ],
+   "frasi_at": [
+    8,
+    4,
+    1,
+    "fine"
+   ],
+   "domanda": [
+    "Chi è il tuo",
+    "*bomber preferito?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "GOL DEI CENTRAVANTI IN SERIE A DOPO 14 GIORNATE · STUDIO TUTTOMERCATOWEB, 11/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Dopo 14 giornate il centravanti con più gol in Serie A è Donyell Malen della Roma: 13 ⚽ Secondo Varela del Monza con 12, terzo Thuram con 9. Pio Esposito e Raimondo a 8, Lautaro è fermo a 5. La Roma ha avuto 15 gol dai suoi centravanti, più di tutti. Chi è il tuo bomber preferito?",
+   "hashtag": "#seriea #calcio",
+   "copertina": [
+    "Serie A:",
+    "*Malen 13 gol*"
+   ],
+   "copertina_numero": "13 GOL",
+   "argomento": "Serie A",
+   "icona": "⚽",
+   "copertina_titolo": "I centravanti *più letali*"
   }
  ]
 }
