@@ -285,3 +285,16 @@
   - 18/12 21:15 **D63 film Marvel più visti** (classifica3d, arancio, pubblico cinema): The Numbers letto il 12/12/2026: Endgame 2,94 mld $, Brand New Day 2,53, Infinity War 2,05, No Way Home 1,92, Avengers 1,52 ... Civil War 1,15; Doomsday al cinema dal 16/12 (Napolike).
 - Fonti lette in sessione: NielsenIQ, Eunews (vita lavorativa; PIL Q3 scartato, troppo pochi paesi), The Numbers, Napolike, La Nazione (box office 3-6/12, non usato), SoldiOnline (carburanti: prezzi con 3 decimali non adatti ad `asse`, tenuto da parte), Motor1 e Mimit (prezzi UE fermi ad aprile, scartati), Panorama e Il Giorno (incassi di sempre in Italia: lista senza Odissea, scartata), Fortune Italia (Supercoppa: articolo del 2025, scartato), Sisal (classifica giochi incompleta).
 - Calendario pieno fino al 18/12 (4 Reel al giorno). Prossimo rifornimento: dal 19/12 (rientro possibile della sfida, ripensata).
+
+## 13/12/2026 (controllo automatico del mattino)
+- Post del 12/12 (prezzi delle case, pressa, qualità della vita, Avengers Doomsday) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- Tredicesime (116) e voli di Natale (132) recuperati dopo la partenza lenta. D52 qualità della vita (12/12 18:30) a 0 dopo 16 ore: da ricontrollare domani.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 123. Pressa 121 (54,5% oltre 3 s), Avengers 123, prezzi delle case 88.
+- Cambiato in base ai dati: il tema Natale/spese resta (i Reel lenti si riprendono); calcio la sera come nuovo test del `countdown` arancio; sfida ancora fuori (manca la grafica ripensata).
+- Programmati (video dal commit 71ebcfd):
+  - 19/12 12:30 **D64 premio della laurea** (asse, carta, pubblico soldi e studio): Censis 60° Rapporto 2026 via L'Espresso 4/12 e sintesi Censis: laureati 25-34 anni guadagnano +20,4% rispetto ai diplomati in Italia, Germania +29,1, Regno Unito +41,5, Francia +43,8, Spagna +47,9.
+  - 19/12 15:00 **P31 pressa** "Scommetti prima del crack" (nero): smartphone, budino, panettone, pomodoro, cellulare.
+  - 19/12 18:30 **D65 priorità dei giovani** (barre, carta, pubblico giovani): Censis 2026, 18-34 anni: famiglia 63,5%, equilibrio psichico 45, amore 35,9, lavoro 27,2 (quarto), autonomia 26,9, soldi 26,6 ... casa di proprietà 8,9, successo 3,7, potere 2,5.
+  - 19/12 21:15 **D66 centravanti Serie A** (countdown, arancio, pubblico calcio): studio TuttoMercatoWeb 11/12/2026 dopo 14 giornate: Malen 13, Varela 12, Thuram 9, Pio Esposito 8, Raimondo 8 ... Pellegrino 6; Roma 15 gol dai centravanti.
+- Fonti lette in sessione: L'Espresso e Quotidiano.net (Censis), sintesi Censis 2026 (Tecnica della Scuola), TuttoMercatoWeb, Forbes Italia (Spotify Wrapped: classifiche senza numeri, non usato), Il Foglio (gol italiani: pochi numeri, non usato), Multiplayer.it (smartphone: mancano 2022-2023, non usato), Eurosport (bloccato).
+- Calendario pieno fino al 19/12 (4 Reel al giorno). Prossimo rifornimento: dal 20/12.

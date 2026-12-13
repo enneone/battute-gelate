@@ -594,3 +594,25 @@ Aggiornati: freddo in casa (5/12) salito a 150; acquisti online 121; turisti 120
 - Cinema resta il tema migliore: il 18/12 alle 21:15 un `classifica3d` arancio sui film Marvel più visti, due giorni dopo l'uscita di Avengers: Doomsday (seguito naturale del Reel Marvel da 230).
 - Niente Natale/spese il 18/12 in attesa della verifica su tredicesime e voli.
 - 18/12: gaming a pranzo (effetto GTA VI sul mercato italiano, NielsenIQ, barre), lavoro alle 18:30 (durata della vita lavorativa, Italia penultima, asse), Marvel la sera. Template `barre`: ora mostra il `prefisso` (es. "+590%").
+
+## 13 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (29/11-12/12): mediana **123** visualizzazioni (contando i Reel a 0). Post del 12/12 letti dopo circa 12-22 ore.
+
+| Reel (12/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D41 prezzi delle case (12:30) | asse | casa | 88 | 77 | 28,6% | 3,3 s | 0 |
+| P24 pressa (15:00, nero) | pressa | pressa | 121 | 114 | **54,5%** | 7,1 s | 0 |
+| D52 qualità della vita (18:30) | countdown | città | **0** | 0 | – | – | 0 |
+| D42 Avengers Doomsday (21:15, nero) | hype | cinema | 123 | 112 | 45,9% | 5,9 s | 0 |
+
+- **Tredicesime e voli di Natale recuperati**: D39 da 48 a 116, D51 da 22 a 132 (il migliore dell'11/12). Il tema "Natale e spese" non va ridotto: parte piano ma arriva nella media.
+- **D52 qualità della vita a 0** dopo 16 ore: altro Reel delle 18:30 fermo nelle prime ore (come D46 e D47, poi recuperati). Da ricontrollare domani.
+- **Per template**: pressa sempre la tenuta migliore (51-67% oltre 3 s, 7-10 s di visione) e stabile tra 109 e 153; asse 88-150; barre 105-138; hype 112-133; classifica3d 110-128; countdown da verificare (D52).
+- **Per tema**: cinema ~180 (Marvel 230), voli/viaggi 132-150, gaming ~130, tecnologia 117-150, soldi e lavoro 104-138, casa 88-150.
+- Migliori: Marvel incassi (230), pressa 1/12 (153), freddo in casa / Steam / vacanze (150). Peggiori (escluse sfide bloccate): ristoranti (20), regali (31), D41 prezzi delle case (88).
+- Interazioni: 0 condivisioni, salvataggi e commenti sui Reel del 12/12; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (13/12)
+- Nessun template al doppio della mediana (246), nessun Reel sopra 3 volte (369): nessun seguito obbligato. Nessun template sotto la metà della mediana per 4 uscite di fila.
+- Sfida: il rientro richiede una grafica nuova (decisione del 9/12) che non è ancora pronta; il 19/12 alle 18:30 resta un Reel di dati. Rientro rimandato a quando il template sarà ripensato.
+- 19/12: soldi e studio a pranzo (premio della laurea, Censis, asse), giovani alle 18:30 (cosa conta nella vita, Censis, barre), **calcio la sera** (centravanti con più gol dopo 14 giornate, countdown arancio), pressa P31 con sequenza nuova (smartphone, budino, panettone, pomodoro).
