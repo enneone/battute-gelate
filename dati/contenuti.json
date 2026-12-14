@@ -8785,6 +8785,231 @@
    "argomento": "Serie A",
    "icona": "⚽",
    "copertina_titolo": "I centravanti *più letali*"
+  },
+  {
+   "id": "D67-cibo-natale-rincari",
+   "template": "barre",
+   "numero": 113,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "PREZZI DEL CIBO IN ITALIA · AUMENTO RISPETTO A UN ANNO PRIMA · %",
+   "hook": [
+    "Natale a tavola:",
+    "ortaggi *+33,9%*"
+   ],
+   "voci": [
+    {
+     "n": "Ortaggi freschi",
+     "v": 33.9
+    },
+    {
+     "n": "Legumi verdi",
+     "v": 10
+    },
+    {
+     "n": "Tuberi",
+     "v": 9.6
+    },
+    {
+     "n": "Insalate e cicorie",
+     "v": 9.5
+    },
+    {
+     "n": "Frutta fresca",
+     "v": 6.5
+    },
+    {
+     "n": "Uova",
+     "v": 6.2
+    },
+    {
+     "n": "Acqua minerale",
+     "v": 4.3
+    },
+    {
+     "n": "Carne fresca",
+     "v": 3.9
+    },
+    {
+     "n": "Pesce",
+     "v": 3.6
+    }
+   ],
+   "prefisso": "+",
+   "suffisso": "%",
+   "dec": 1,
+   "evidenzia_top": 1,
+   "no_low": true,
+   "messaggio": "Il pranzo di Natale: *100 milioni* in più.",
+   "frasi": [
+    "Quanto costa di più in un anno",
+    "Ortaggi freschi: *+33,9%*",
+    "Frutta *+6,5%*, uova *+6,2%*",
+    "Pranzo di Natale: *100 milioni* in più"
+   ],
+   "domanda": [
+    "Al pranzo di Natale",
+    "*cosa non manca mai?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "ADUSBEF SU DATI ISTAT, PREZZI AL CONSUMO · VARIAZIONI RISPETTO A UN ANNO PRIMA · VIA ANSA E SOLDIONLINE, 5/12/2026 · 100 MILIONI: STIMA A PARITÀ DI CONSUMI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Gli ortaggi freschi costano il 33,9% in più di un anno fa 🥦 Legumi verdi +10%, insalate +9,5%, frutta +6,5%, uova +6,2%. Secondo Adusbef, su dati Istat, a parità di consumi il pranzo di Natale costerà agli italiani circa 100 milioni in più. Al tuo pranzo di Natale cosa non manca mai?",
+   "hashtag": "#natale #spesa",
+   "copertina": [
+    "Natale a tavola:",
+    "*+33,9%*"
+   ],
+   "copertina_numero": "+33,9 %",
+   "argomento": "Spesa",
+   "icona": "🥦",
+   "copertina_titolo": "Il pranzo di Natale *costa di più*"
+  },
+  {
+   "id": "P32-pressa-conta",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 114,
+   "hook": [
+    "Conta quanti",
+    "*si rompono*"
+   ],
+   "oggetti": [
+    "panettone",
+    "pallina",
+    "lattina",
+    "anguria",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Panettone, pallina antistress, lattina, anguria… e il vecchio cellulare 💥 Quanti ne hai contati? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Conta quanti",
+    "si rompono"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Conta quanti *si rompono*"
+  },
+  {
+   "id": "D68-game-awards-record",
+   "template": "barre",
+   "numero": 115,
+   "fps": 60,
+   "tema": "carta",
+   "kicker": "PREMI VINTI DA UN GIOCO IN UNA SOLA EDIZIONE DEI THE GAME AWARDS · I PRIMI 4",
+   "hook": [
+    "GTA VI ai Game Awards:",
+    "*8 premi*"
+   ],
+   "voci": [
+    {
+     "n": "Clair Obscur (2025)",
+     "v": 9
+    },
+    {
+     "n": "GTA VI (2026)",
+     "v": 8
+    },
+    {
+     "n": "The Last of Us 2 (2020)",
+     "v": 7
+    },
+    {
+     "n": "Baldur's Gate 3 (2023)",
+     "v": 6
+    }
+   ],
+   "prefisso": "",
+   "suffisso": " premi",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "no_low": true,
+   "messaggio": "Il record resta a *Clair Obscur*: 9.",
+   "frasi": [
+    "I giochi più premiati in una sera",
+    "Il record: *Clair Obscur, 9*",
+    "GTA VI si ferma a *8 su 9*",
+    "Con il 2024 e il 2025: *10 in tutto*"
+   ],
+   "domanda": [
+    "GTA VI meritava",
+    "il *gioco dell'anno?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "THE GAME AWARDS 2026 (10/12/2026): GTA VI 8 PREMI SU 9 CANDIDATURE, 10 CON I MOST ANTICIPATED 2024 E 2025 · VIA WCCFTECH · 2025 E 2023 VIA PC GAMER · 2020 VIA OPENCRITIC",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Ai Game Awards 2026 GTA VI ha vinto 8 premi su 9 candidature, compreso il gioco dell'anno 🏆 Il record in una sola edizione resta di Clair Obscur: Expedition 33, con 9 premi nel 2025. Dietro The Last of Us Part II (7 nel 2020) e Baldur's Gate 3 (6 nel 2023). Secondo te GTA VI meritava il gioco dell'anno?",
+   "hashtag": "#gta6 #gameawards",
+   "copertina": [
+    "GTA VI",
+    "8 premi"
+   ],
+   "copertina_numero": "8 PREMI",
+   "argomento": "Game Awards",
+   "icona": "🏆",
+   "copertina_titolo": "Il gioco *più premiato?*"
+  },
+  {
+   "id": "SP07-netflix-aumenti",
+   "template": "spiegone",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 116,
+   "icona": "📺",
+   "badge": "3 NUMERI",
+   "hook": [
+    "Netflix da dicembre:",
+    "*fino a 2 € in più*"
+   ],
+   "punti": [
+    {
+     "n": "7,99 €",
+     "t": "Piano con pubblicità",
+     "d": "il più economico sale di un euro al mese: prima costava 6,99.",
+     "emoji": "📺"
+    },
+    {
+     "n": "14,99 €",
+     "t": "Piano Standard",
+     "d": "anche qui un euro in più al mese, 12 euro all'anno.",
+     "emoji": "💳"
+    },
+    {
+     "n": "21,99 €",
+     "t": "Piano Premium",
+     "d": "due euro in più al mese, e l'utente extra sale a 5,99.",
+     "emoji": "🍿"
+    }
+   ],
+   "risultato": {
+    "frase": "Premium? *263,88 €* l'anno",
+    "k": "NETFLIX PREMIUM PER UN ANNO",
+    "v": "263,88 €",
+    "s": "24 euro in più di prima"
+   },
+   "domanda": [
+    "Tu Netflix lo tieni",
+    "o lo *disdici?*"
+   ],
+   "domanda2": "Scrivi TENGO o DISDICO 👇",
+   "fonte": "NETFLIX ITALIA, PREZZI MENSILI: NUOVI ABBONATI DAL 5/11/2026, GIÀ ABBONATI DAL RINNOVO DI DICEMBRE 2026 · VIA SELECTRA, 30/11/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Da dicembre Netflix costa di più anche per chi è già abbonato 📺 Il piano con pubblicità passa da 6,99 a 7,99 euro al mese, lo Standard da 13,99 a 14,99, il Premium da 19,99 a 21,99: 263,88 euro all'anno, 24 in più. L'utente extra sale di un euro. Tu lo tieni o lo disdici?",
+   "hashtag": "#netflix #streaming",
+   "argomento": "Netflix",
+   "copertina_numero": "",
+   "copertina_titolo": "Netflix ti costa *di più*"
   }
  ]
 }
