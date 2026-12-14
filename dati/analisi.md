@@ -616,3 +616,26 @@ Aggiornati: freddo in casa (5/12) salito a 150; acquisti online 121; turisti 120
 - Nessun template al doppio della mediana (246), nessun Reel sopra 3 volte (369): nessun seguito obbligato. Nessun template sotto la metà della mediana per 4 uscite di fila.
 - Sfida: il rientro richiede una grafica nuova (decisione del 9/12) che non è ancora pronta; il 19/12 alle 18:30 resta un Reel di dati. Rientro rimandato a quando il template sarà ripensato.
 - 19/12: soldi e studio a pranzo (premio della laurea, Censis, asse), giovani alle 18:30 (cosa conta nella vita, Censis, barre), **calcio la sera** (centravanti con più gol dopo 14 giornate, countdown arancio), pressa P31 con sequenza nuova (smartphone, budino, panettone, pomodoro).
+
+## 14 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (30/11-13/12): mediana **122,5** visualizzazioni (contando i Reel a 0). Post del 13/12 letti dopo circa 12-22 ore.
+
+| Reel (13/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D43 aeroporti (12:30) | classifica3d | viaggi | 112 | 101 | 32,4% | 5,4 s | 0 |
+| P25 pressa (15:00, nero) | pressa | pressa | 123 | 112 | **59,8%** | **8,7 s** | 0 |
+| D44 ricavi dei club (18:30) | barre | calcio | 119 | 102 | 30,7% | 6,4 s | 0 |
+| D45 PS5 100 milioni (21:15, nero) | hype | gaming | **138** | 123 | 45,5% | 5,5 s | 0 |
+
+- **D52 qualità della vita (12/12 18:30) ancora a 0** dopo circa 40 ore: come D31 speranza di vita (7/12), non si è più ripreso. Altri Reel non-sfida rimasti a 0: ora sono 2 (più le 5 sfide). Sei degli ultimi 8 Reel bloccati sono usciti alle 18:30.
+- **Pressa** (16 uscite nel periodo): media 132, mediana 129, sempre la tenuta migliore (48-67% oltre 3 s, 7-10 s di visione).
+- **Per template**: hype 112-138, barre 105-132, classifica3d 101-129, asse 104-125, countdown 0 (D52, unico dato).
+- **Per tema**: cinema ~180 (Marvel 230), gaming 112-150, viaggi 112-150, soldi e lavoro 104-138, calcio 110-119, Natale/spese 20-132.
+- Migliori: Marvel incassi (230), pressa 1/12 (153), freddo in casa / Steam / vacanze (150). Peggiori (esclusi i Reel a 0): ristoranti (20), regali (31), prezzi delle case (118 visualizzazioni ma 3,98 s di visione).
+- Interazioni: ancora 0 condivisioni, salvataggi e commenti sui Reel del 13/12; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (14/12)
+- Nessun template al doppio della mediana (245), nessun Reel sopra 3 volte (368): nessun seguito obbligato. Nessun template sotto la metà della mediana per 4 uscite di fila (countdown ha un solo dato).
+- Sfida ancora fuori: il 20/12 alle 18:30 un Reel di dati gaming (record ai Game Awards), il pubblico che va meglio tra quelli disponibili dopo il cinema.
+- Spiegone di nuovo alle 21:15 (aumenti Netflix, arancio): ne serve almeno 3 a settimana, finora solo SP06 nella settimana.
+- 20/12: cibo e prezzi a pranzo (rincari del cibo di Natale, barre), pressa P32 con sequenza nuova (panettone, pallina, lattina, anguria), gaming alle 18:30, TV/streaming la sera.

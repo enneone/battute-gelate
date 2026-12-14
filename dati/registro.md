@@ -298,3 +298,16 @@
   - 19/12 21:15 **D66 centravanti Serie A** (countdown, arancio, pubblico calcio): studio TuttoMercatoWeb 11/12/2026 dopo 14 giornate: Malen 13, Varela 12, Thuram 9, Pio Esposito 8, Raimondo 8 ... Pellegrino 6; Roma 15 gol dai centravanti.
 - Fonti lette in sessione: L'Espresso e Quotidiano.net (Censis), sintesi Censis 2026 (Tecnica della Scuola), TuttoMercatoWeb, Forbes Italia (Spotify Wrapped: classifiche senza numeri, non usato), Il Foglio (gol italiani: pochi numeri, non usato), Multiplayer.it (smartphone: mancano 2022-2023, non usato), Eurosport (bloccato).
 - Calendario pieno fino al 19/12 (4 Reel al giorno). Prossimo rifornimento: dal 20/12.
+
+## 14/12/2026 (controllo automatico del mattino)
+- Post del 13/12 (aeroporti, pressa, ricavi dei club, PS5) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- D52 qualità della vita (12/12 18:30) resta a 0 dopo 40 ore: non recuperato, come D31. Il resto del 13/12 tra 112 e 138 (PS5 il migliore).
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 122,5. Pressa media 132 con la tenuta più alta.
+- Cambiato in base ai dati: spiegone di nuovo alle 21:15 (serve almeno 3 a settimana); gaming alle 18:30 al posto della sfida, che resta fuori.
+- Programmati (video dal commit 08fcbf1):
+  - 20/12 12:30 **D67 rincari del cibo di Natale** (barre, carta, pubblico cibo e prezzi): Adusbef su dati Istat via ANSA/Soldionline 5/12/2026, su un anno: ortaggi freschi +33,9%, legumi verdi +10, tuberi +9,6, insalate +9,5, frutta +6,5, uova +6,2, acqua +4,3, carne +3,9, pesce +3,6; pranzo di Natale circa 100 milioni in più a parità di consumi.
+  - 20/12 15:00 **P32 pressa** "Conta quanti si rompono" (nero): panettone, pallina, lattina, anguria, cellulare.
+  - 20/12 18:30 **D68 record ai Game Awards** (barre, carta, pubblico gaming): Clair Obscur 9 (2025), GTA VI 8 su 9 candidature (2026, 10 in tutto con i Most Anticipated), The Last of Us Part II 7 (2020), Baldur's Gate 3 6 (2023). Fonti: Wccftech, PC Gamer, OpenCritic.
+  - 20/12 21:15 **SP07 aumenti Netflix** (spiegone, arancio, pubblico TV/streaming): Selectra 30/11/2026: pubblicità 6,99→7,99, Standard 13,99→14,99, Premium 19,99→21,99 (263,88 €/anno, +24), utente extra +1 €.
+- Fonti lette in sessione: Open (Big di Sanremo 2027: 25 nomi, nessun numero utile, tenuto per gennaio), Soldionline (Adusbef; città più care Codacons di settembre, valori approssimativi, non usato), QuiFinanza (OnePlaceSubs abbonamenti, tenuto da parte; città più care), Istat prezzi provvisori novembre (energetici +62,7%, aspettare i definitivi del 16/12), Selectra, Wccftech, PC Gamer, OpenCritic. La Sicilia (saldi) non raggiungibile.
+- Calendario pieno fino al 20/12 (4 Reel al giorno). Prossimo rifornimento: dal 21/12.
