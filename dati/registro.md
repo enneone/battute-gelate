@@ -311,3 +311,16 @@
   - 20/12 21:15 **SP07 aumenti Netflix** (spiegone, arancio, pubblico TV/streaming): Selectra 30/11/2026: pubblicità 6,99→7,99, Standard 13,99→14,99, Premium 19,99→21,99 (263,88 €/anno, +24), utente extra +1 €.
 - Fonti lette in sessione: Open (Big di Sanremo 2027: 25 nomi, nessun numero utile, tenuto per gennaio), Soldionline (Adusbef; città più care Codacons di settembre, valori approssimativi, non usato), QuiFinanza (OnePlaceSubs abbonamenti, tenuto da parte; città più care), Istat prezzi provvisori novembre (energetici +62,7%, aspettare i definitivi del 16/12), Selectra, Wccftech, PC Gamer, OpenCritic. La Sicilia (saldi) non raggiungibile.
 - Calendario pieno fino al 20/12 (4 Reel al giorno). Prossimo rifornimento: dal 21/12.
+
+## 15/12/2026 (controllo automatico del mattino)
+- Post del 14/12 (vacanze, pressa, inflazione, film più visti in Italia) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- D49 inflazione (14/12 18:30) a 32 dopo 16 ore: da ricontrollare domani. P26 pressa con la tenuta migliore del mese (70,4% oltre 3 s, 10,6 s di visione).
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 122. Pressa media 130; vacanze 122, film 103.
+- Cambiato in base ai dati: nessuna soglia superata; sfida ancora fuori, calcio alle 18:30 legato a una partita del giorno dopo; spiegone viaggi la sera (il tema viaggi tiene).
+- Programmati (video dal commit 7dc81ab):
+  - 21/12 12:30 **D69 Una poltrona per due** (asse, carta, pubblico TV): Auditel via TV Sorrisi e Canzoni e Centro Meteo Italiano, spettatori il 24/12: 2020 2,933 mln (12,7%), 2021 2,459 (14,6%), 2022 1,948 (14,2%), 2023 2,092 (15,4%), 2024 2,408 (17,17%), 2025 2,086 (15,4%).
+  - 21/12 15:00 **P33 pressa** "Fai il tuo pronostico" (nero): panettone, uovo, pallina dell'albero, lattina, cellulare.
+  - 21/12 18:30 **D70 Supercoppa** (barre, carta, pubblico calcio): Sky Sport 22/12/2025: Juventus 9, Inter 8, Milan 8, Lazio 5, Napoli 3, Roma 2, Sampdoria, Parma, Fiorentina 1 (38 edizioni); Inter-Lazio a San Siro il 22/12/2026 ore 21 (Calcio e Finanza, 39ª edizione).
+  - 21/12 21:15 **SP08 skipass** (spiegone, arancio, pubblico viaggi/montagna): Altroconsumo 18/11/2026, 40 località: giornaliero più caro 89 € (Dolomiti Superski, Madonna di Campiglio, Adamello-Brenta), più economico Champorcher 36 €, medio 70 € (52 nel 2021/22, +6% sull'anno), Zermatt-Cervinia 124,51 €, 5 giorni 313 € (236 nel 2021/22).
+- Fonti lette in sessione: Il Sole 24 Ore e Rolling Stone (Spotify Wrapped 2026: classifiche senza numeri, non usato), Calcio e Finanza, Sky Sport, Altroconsumo, Sky TG24 (skipass, Assoutenti), QuiFinanza (sigarette 2027: manovra non ancora approvata, tenuto da parte), Eunews (sprechi alimentari senza dati per paese; caregiver, tenuto da parte; passeggeri marittimi, solo 3 paesi), TV Sorrisi e Canzoni, Centro Meteo Italiano. La Sicilia non raggiungibile.
+- Calendario pieno fino al 21/12 (4 Reel al giorno). Prossimo rifornimento: dal 22/12 (servono altri 2 spiegoni nella settimana 21-27/12).
