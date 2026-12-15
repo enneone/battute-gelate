@@ -639,3 +639,27 @@ Aggiornati: freddo in casa (5/12) salito a 150; acquisti online 121; turisti 120
 - Sfida ancora fuori: il 20/12 alle 18:30 un Reel di dati gaming (record ai Game Awards), il pubblico che va meglio tra quelli disponibili dopo il cinema.
 - Spiegone di nuovo alle 21:15 (aumenti Netflix, arancio): ne serve almeno 3 a settimana, finora solo SP06 nella settimana.
 - 20/12: cibo e prezzi a pranzo (rincari del cibo di Natale, barre), pressa P32 con sequenza nuova (panettone, pallina, lattina, anguria), gaming alle 18:30, TV/streaming la sera.
+
+## 15 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (1/12-14/12): mediana **122** visualizzazioni (contando i Reel a 0). Post del 14/12 letti dopo circa 13-22 ore.
+
+| Reel (14/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D48 vacanze (12:30) | classifica3d | viaggi | 122 | 103 | 50,5% | 7,5 s | 0 |
+| P26 pressa (15:00, nero) | pressa | pressa | 123 | 109 | **70,4%** | **10,6 s** | 0 |
+| D49 inflazione (18:30) | asse | soldi e prezzi | **32** | 28 | 22,2% | 3,4 s | 0 |
+| D50 film più visti in Italia (21:15, arancio) | countdown | cinema | 103 | 93 | 28,4% | 4,2 s | 0 |
+
+- **Pressa** (15 uscite nel periodo): media 130, mediana 127; P26 ha la tenuta migliore del mese (70,4% oltre 3 s, 10,6 s di visione).
+- **Inflazione a 32** dopo 16 ore: ancora un Reel delle 18:30 che parte lento (come voli e tredicesime, poi recuperati). Da ricontrollare domani.
+- D48 vacanze 122 con il 50,5% oltre 3 s: il tema vacanze/viaggi tiene (150 il 3/12 con lo stesso dato).
+- **Per template**: pressa 121-153; asse 32-125; barre 105-132; hype 112-138; classifica3d 101-129; countdown 0 e 103 (due dati, il secondo nella media).
+- **Per tema**: cinema 103-230, viaggi 112-150, gaming 112-150, soldi e lavoro 104-138, calcio 110-119, prezzi 32-119.
+- Migliori: pressa 1/12 (153), freddo in casa / Steam / vacanze (150). Peggiori (esclusi i Reel a 0): ristoranti (20), regali (31), inflazione (32, da ricontrollare).
+- Interazioni: ancora 0 condivisioni, salvataggi e commenti sui Reel del 14/12; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (15/12)
+- Nessun template al doppio della mediana (244), nessun Reel sopra 3 volte (366): nessun seguito obbligato. Nessun template sotto la metà della mediana per 4 uscite di fila.
+- Sfida ancora fuori (grafica da ripensare): il 21/12 alle 18:30 calcio con la Supercoppa Inter-Lazio del giorno dopo (barre).
+- 21/12: TV a pranzo (Una poltrona per due, ascolti della Vigilia 2020-2025, asse), pressa P33 con sequenza nuova (panettone, uovo, pallina dell'albero, lattina), calcio alle 18:30, **spiegone viaggi/montagna** la sera (skipass 2026/27, Altroconsumo). Spiegoni nella settimana 21-27/12: 1 finora, servono altri 2.
+- Idee tenute da parte: aumenti delle sigarette 2027 (manovra non ancora approvata, aspettare), caregiver in UE (Eurostat 11/12: Italia 28,2%, penultima), cenone di Capodanno (stime Coldiretti di solito dopo Natale).

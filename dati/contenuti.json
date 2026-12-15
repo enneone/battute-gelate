@@ -9010,6 +9010,245 @@
    "argomento": "Netflix",
    "copertina_numero": "",
    "copertina_titolo": "Netflix ti costa *di più*"
+  },
+  {
+   "id": "D69-poltrona-per-due",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 117,
+   "kicker": "UNA POLTRONA PER DUE · SPETTATORI LA SERA DEL 24 DICEMBRE · MILIONI",
+   "hook": [
+    "Una poltrona per due:",
+    "*2 milioni* ogni Vigilia"
+   ],
+   "min": 0,
+   "max": 3,
+   "passo": 1,
+   "unita": "mln",
+   "voci": [
+    {
+     "n": "2020",
+     "f": "🎄",
+     "v": 2.933
+    },
+    {
+     "n": "2021",
+     "f": "🎄",
+     "v": 2.459
+    },
+    {
+     "n": "2022",
+     "f": "🎄",
+     "v": 1.948
+    },
+    {
+     "n": "2023",
+     "f": "🎄",
+     "v": 2.092
+    },
+    {
+     "n": "2024",
+     "f": "🎄",
+     "v": 2.408
+    },
+    {
+     "n": "2025",
+     "f": "🎄",
+     "v": 2.086,
+     "focus": true
+    }
+   ],
+   "messaggio": "Meno spettatori, *più share*.",
+   "frasi": [
+    "Spettatori alla Vigilia, 2020-2025",
+    "Il massimo nel 2020: *2,9 milioni*",
+    "Nel 2025: *2,1 milioni*",
+    "Ma lo share sale: *15,4%*"
+   ],
+   "domanda": [
+    "Anche tu lo guardi",
+    "*ogni Vigilia?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "DATI AUDITEL VIA TV SORRISI E CANZONI (2020-2024) E CENTRO METEO ITALIANO (2025) · SPETTATORI MEDI DI UNA POLTRONA PER DUE IL 24 DICEMBRE · SHARE: 12,7% NEL 2020, 15,4% NEL 2025",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Ogni anno alla Vigilia di Natale Una poltrona per due fa più di 1,9 milioni di spettatori 🎄 Nel 2025 l'hanno visto in 2,09 milioni, con il 15,4% di share. Negli ultimi sei anni il massimo è del 2020, 2,93 milioni: meno spettatori di allora, ma lo share è salito (nel 2020 era il 12,7%). Anche tu lo guardi ogni Vigilia?",
+   "hashtag": "#unapoltronaperdue #natale",
+   "copertina": [
+    "Una poltrona per due:",
+    "*2 milioni*"
+   ],
+   "copertina_numero": "2,1 MLN",
+   "argomento": "TV",
+   "icona": "🎄",
+   "copertina_titolo": "Il film *della Vigilia*",
+   "distacco_da": "2020"
+  },
+  {
+   "id": "P33-pressa-pronostico",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 118,
+   "hook": [
+    "Fai il tuo",
+    "*pronostico*"
+   ],
+   "oggetti": [
+    "panettone",
+    "uovo",
+    "pallina_natale",
+    "lattina",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Panettone, uovo, pallina dell'albero, lattina… e il vecchio cellulare 💥 Il tuo pronostico era giusto? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Fai il tuo",
+    "pronostico"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Fai il tuo *pronostico*"
+  },
+  {
+   "id": "D70-supercoppa-albo",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 119,
+   "kicker": "SUPERCOPPA ITALIANA · TITOLI VINTI PER SQUADRA · 38 EDIZIONI (1988-2025)",
+   "hook": [
+    "Inter-Lazio:",
+    "chi ha *più Supercoppe?*"
+   ],
+   "voci": [
+    {
+     "n": "Juventus",
+     "v": 9
+    },
+    {
+     "n": "Inter",
+     "v": 8
+    },
+    {
+     "n": "Milan",
+     "v": 8
+    },
+    {
+     "n": "Lazio",
+     "v": 5
+    },
+    {
+     "n": "Napoli",
+     "v": 3
+    },
+    {
+     "n": "Roma",
+     "v": 2
+    },
+    {
+     "n": "Sampdoria",
+     "v": 1
+    },
+    {
+     "n": "Parma",
+     "v": 1
+    },
+    {
+     "n": "Fiorentina",
+     "v": 1
+    }
+   ],
+   "suffisso": "",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "no_low": true,
+   "messaggio": "Domani Inter-Lazio a *San Siro*.",
+   "frasi": [
+    "Le Supercoppe vinte da ogni squadra",
+    "Juventus prima: *9 titoli*",
+    "Inter a 8, Lazio *a 5*",
+    "Domani sera Inter-Lazio a *San Siro*"
+   ],
+   "domanda": [
+    "Chi vince",
+    "la *Supercoppa?*"
+   ],
+   "domanda2": "Scrivi INTER o LAZIO 👇",
+   "fonte": "SUPERCOPPE ITALIANE VINTE PER SQUADRA, 1988-2025 · SKY SPORT, 22/12/2025 · INTER-LAZIO, SAN SIRO, 22/12/2026 ORE 21: LEGA SERIE A VIA CALCIO E FINANZA",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Domani sera Inter e Lazio si giocano a San Siro la Supercoppa italiana 🏆 La squadra che ne ha vinte di più resta la Juventus, con 9. L'Inter ne ha 8 come il Milan: vincendo raggiungerebbe la Juve. La Lazio è a 5, il Napoli ha vinto l'ultima nel 2025. Chi vince secondo te?",
+   "hashtag": "#supercoppa #calcio",
+   "copertina": [
+    "Inter-Lazio:",
+    "chi ha più Supercoppe?"
+   ],
+   "copertina_numero": "",
+   "argomento": "Supercoppa",
+   "icona": "🏆",
+   "copertina_titolo": "Chi ha *più Supercoppe*"
+  },
+  {
+   "id": "SP08-skipass",
+   "template": "spiegone",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 120,
+   "icona": "⛷️",
+   "badge": "3 NUMERI",
+   "hook": [
+    "Sciare in Italia:",
+    "*89€ al giorno*"
+   ],
+   "punti": [
+    {
+     "n": "89 €",
+     "t": "Il giornaliero più caro",
+     "d": "Dolomiti Superski e Madonna di Campiglio in alta stagione. Il più economico: Champorcher, 36 euro.",
+     "emoji": "⛷️"
+    },
+    {
+     "n": "70 €",
+     "t": "Il giornaliero medio",
+     "d": "nel 2021/22 costava 52 euro, circa un terzo in meno. Solo quest'anno +6%.",
+     "emoji": "📈"
+    },
+    {
+     "n": "124,51 €",
+     "t": "Il record: Cervinia",
+     "d": "lo skipass di Zermatt-Cervinia è il più caro delle 40 località dell'indagine.",
+     "emoji": "🏔️"
+    }
+   ],
+   "risultato": {
+    "frase": "Cinque giorni? *313 €*",
+    "k": "SKIPASS 5 GIORNI, IN MEDIA",
+    "v": "313 €",
+    "s": "nel 2021/22 erano 236"
+   },
+   "domanda": [
+    "Quest'inverno",
+    "vai a *sciare?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "ALTROCONSUMO, PREZZI SKIPASS STAGIONE 2026/27, 18/11/2026 · 40 LOCALITÀ (33 IN ITALIA, 7 ALL'ESTERO) · PREZZI ADULTO IN ALTA STAGIONE · MEDIE DELL'INDAGINE",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Quest'inverno lo skipass di un giorno arriva a 89 euro in alta stagione, a Dolomiti Superski e Madonna di Campiglio ⛷️ Il giornaliero medio è passato dai 52 euro del 2021/22 a 70, +6% solo quest'anno. Il più caro è Zermatt-Cervinia con 124,51 euro, e 5 giorni costano in media 313 euro. Dati Altroconsumo su 40 località. Quest'inverno vai a sciare?",
+   "hashtag": "#sci #montagna",
+   "argomento": "Skipass",
+   "copertina_numero": "",
+   "copertina_titolo": "Sciare costa *sempre di più*"
   }
  ]
 }
