@@ -9249,6 +9249,296 @@
    "argomento": "Skipass",
    "copertina_numero": "",
    "copertina_titolo": "Sciare costa *sempre di più*"
+  },
+  {
+   "id": "D71-caregiver-ue",
+   "template": "classifica3d",
+   "numero": 121,
+   "fps": 60,
+   "tema": "carta",
+   "hook": [
+    "Prendersi cura della famiglia:",
+    "Italia *penultima*"
+   ],
+   "sottotitolo": "% DI 18-74ENNI CHE SI PRENDE CURA DI FIGLI, NIPOTI O PARENTI FRAGILI · <b>2025</b>",
+   "suffisso": "%",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 20.9
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 28.2,
+     "focus": true
+    },
+    {
+     "n": "Lituania",
+     "f": "🇱🇹",
+     "v": 28.4
+    },
+    {
+     "n": "Malta",
+     "f": "🇲🇹",
+     "v": 30.4
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 32.0
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 33.5
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 38.4
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 40.2
+    },
+    {
+     "n": "Cipro",
+     "f": "🇨🇾",
+     "v": 42.9
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 43.6
+    },
+    {
+     "n": "Svezia",
+     "f": "🇸🇪",
+     "v": 50.2
+    }
+   ],
+   "nota": "Media UE: *35,6%*.",
+   "frasi": [
+    "Italia: *28,2%*, penultima in UE",
+    "Germania: *40,2%*",
+    "Svezia: *una persona su due*"
+   ],
+   "frasi_at": [
+    "Italia",
+    "Germania",
+    "Svezia"
+   ],
+   "domanda": [
+    "Tu ti occupi",
+    "di *qualcuno?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, PERSONE DI 18-74 ANNI CHE SI OCCUPANO DI FIGLI, NIPOTI, PARTNER O PARENTI MALATI, FRAGILI O DISABILI, 2025 · RILASCIO DELL'11/12/2026 VIA ORIZZONTE SCUOLA E BRUSSELS TIMES",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2025 in Italia il 28,2% delle persone tra 18 e 74 anni si occupava di figli, nipoti o parenti malati o fragili: penultimi in UE, davanti solo alla Romania (20,9%) 🤝 La media UE è 35,6%, in Germania 40,2%, in Svezia 50,2%: una persona su due. Dati Eurostat. Tu ti occupi di qualcuno?",
+   "hashtag": "#famiglia #europa",
+   "copertina": [
+    "Prendersi cura:",
+    "Italia *penultima*"
+   ],
+   "copertina_numero": "28,2 %",
+   "argomento": "Famiglia",
+   "icona": "🤝",
+   "copertina_titolo": "Chi si prende cura: *Italia penultima*"
+  },
+  {
+   "id": "P34-pressa-primo",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 122,
+   "hook": [
+    "Chi cede",
+    "*per primo?*"
+   ],
+   "oggetti": [
+    "lattina",
+    "pallina_natale",
+    "pomodoro",
+    "budino",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Lattina, pallina dell'albero, pomodoro, budino… e il vecchio cellulare 💥 Chi pensavi che cedesse per primo? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Chi cede",
+    "per primo?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi cede *per primo?*"
+  },
+  {
+   "id": "D72-stipendi-ue-2025",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 123,
+   "kicker": "STIPENDIO LORDO ANNUO MEDIO A TEMPO PIENO · 2025 · MIGLIAIA DI EURO",
+   "hook": [
+    "Stipendi: ci superano",
+    "anche *Malta e Slovenia*"
+   ],
+   "min": 10,
+   "max": 90,
+   "passo": 20,
+   "unita": "mila €",
+   "voci": [
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 16.2
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 18.8
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 23.9
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 26.2
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 34.2,
+     "focus": true
+    },
+    {
+     "n": "Malta",
+     "f": "🇲🇹",
+     "v": 35.0
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 35.1
+    },
+    {
+     "n": "Slovenia",
+     "f": "🇸🇮",
+     "v": 37.6
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 44.7
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 56.4
+    },
+    {
+     "n": "Lussemburgo",
+     "f": "🇱🇺",
+     "v": 85.6
+    }
+   ],
+   "media": {
+    "v": 41.5,
+    "label": "MEDIA UE"
+   },
+   "distacco_da": "Germania",
+   "messaggio": "Davanti a noi anche *Malta e Slovenia*.",
+   "frasi": [
+    "Stipendi lordi medi in UE, 2025",
+    "Italia: *34.213 €* l'anno",
+    "Media UE: *41.464 €*",
+    "Ci superano anche *Malta e Slovenia*"
+   ],
+   "domanda": [
+    "Il tuo stipendio",
+    "è *sopra o sotto?*"
+   ],
+   "domanda2": "Scrivi SOPRA o SOTTO 👇",
+   "fonte": "EUROSTAT, RETRIBUZIONE LORDA ANNUA MEDIA, EQUIVALENTE A TEMPO PIENO, 2025 · EURO NON CORRETTI PER IL POTERE D'ACQUISTO · VIA QUIFINANZA, 12/11/2026 · PAESI BASSI NON DISPONIBILI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2025 lo stipendio lordo medio a tempo pieno in Italia era di 34.213 euro l'anno, contro una media UE di 41.464 💶 Davanti a noi anche Slovenia (37.586), Spagna (35.125) e Malta (35.003). In Germania 56.360, in Lussemburgo 85.609. Nel 2022 il distacco dalla media era di 3.822 euro, ora è di 7.251. Dati Eurostat. Il tuo stipendio è sopra o sotto?",
+   "hashtag": "#stipendi #lavoro",
+   "copertina": [
+    "Stipendi:",
+    "ci superano *Malta e Slovenia*"
+   ],
+   "copertina_numero": "34.213 €",
+   "argomento": "Stipendi",
+   "icona": "💶",
+   "copertina_titolo": "Ci superano *Malta e Slovenia*"
+  },
+  {
+   "id": "SP09-telefoni-ai",
+   "template": "spiegone",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 124,
+   "icona": "📱",
+   "badge": "3 NUMERI",
+   "hook": [
+    "Telefoni più cari:",
+    "colpa *dell'AI*"
+   ],
+   "punti": [
+    {
+     "n": "50 %",
+     "t": "Memorie prese dall'AI",
+     "d": "gli accordi dei data center AI hanno bloccato circa metà delle memorie DRAM e NAND.",
+     "emoji": "🧠"
+    },
+    {
+     "n": "+16,5 %",
+     "t": "Telefoni più cari",
+     "d": "è l'aumento medio previsto nel 2027. Alcuni marchi alzeranno i listini fino al 30%.",
+     "emoji": "📱"
+    },
+    {
+     "n": "-14 %",
+     "t": "Meno telefoni venduti",
+     "d": "nel 2026 circa 1 miliardo di smartphone spediti, contro 1,27 miliardi nel 2025.",
+     "emoji": "📉"
+    }
+   ],
+   "risultato": {
+    "frase": "E i PC? *+15,7%*",
+    "k": "PREZZO DEI PC NEL 2027",
+    "v": "+15,7 %",
+    "s": "prezzi giù non prima del 2028"
+   },
+   "domanda": [
+    "Il telefono",
+    "lo *cambi ora?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "IDC, PREVISIONI DI DICEMBRE 2026, VIA SMARTWORLD (4/12/2026) E NOTEBOOKCHECK (3/12/2026) · STIME · PREZZI MEDI E SPEDIZIONI NEL MONDO",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Secondo IDC nel 2027 il prezzo medio degli smartphone salirà ancora del 16,5%, e alcuni marchi alzeranno i listini fino al 30% 📱 Il motivo: gli accordi per i data center dell'intelligenza artificiale hanno bloccato circa metà delle memorie disponibili. Nel 2026 si spediranno il 14% di telefoni in meno e nel 2027 i PC costeranno il 15,7% in più. Prezzi giù non prima della seconda metà del 2028. Stime IDC. Il telefono lo cambi ora o aspetti?",
+   "hashtag": "#smartphone #tecnologia",
+   "argomento": "Telefoni",
+   "copertina_numero": "",
+   "copertina_titolo": "Perché i telefoni *costeranno di più*"
   }
  ]
 }

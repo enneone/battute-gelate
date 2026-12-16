@@ -663,3 +663,29 @@ Aggiornati: freddo in casa (5/12) salito a 150; acquisti online 121; turisti 120
 - Sfida ancora fuori (grafica da ripensare): il 21/12 alle 18:30 calcio con la Supercoppa Inter-Lazio del giorno dopo (barre).
 - 21/12: TV a pranzo (Una poltrona per due, ascolti della Vigilia 2020-2025, asse), pressa P33 con sequenza nuova (panettone, uovo, pallina dell'albero, lattina), calcio alle 18:30, **spiegone viaggi/montagna** la sera (skipass 2026/27, Altroconsumo). Spiegoni nella settimana 21-27/12: 1 finora, servono altri 2.
 - Idee tenute da parte: aumenti delle sigarette 2027 (manovra non ancora approvata, aspettare), caregiver in UE (Eurostat 11/12: Italia 28,2%, penultima), cenone di Capodanno (stime Coldiretti di solito dopo Natale).
+
+## 16 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (2/12-15/12): mediana **121** visualizzazioni (contando i Reel a 0). Post del 15/12 letti dopo circa 12-22 ore.
+
+| Reel (15/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D53 giochi Switch 2 (12:30) | classifica3d | gaming | **64** | 57 | 15,8% | 2,9 s | 0 |
+| P27 pressa (15:00, nero) | pressa | pressa | 121 | 112 | 53,6% | 6,9 s | 0 |
+| D54 premi Champions (18:30) | barre | calcio | 115 | 104 | 26,7% | 3,9 s | 0 |
+| SP06 spese di Natale (21:15, arancio) | spiegone | consumi | **8** | 8 | 37,5% | 1,9 s | 0 |
+
+Aggiornati: D49 inflazione **107** (era 32: recuperato come voli e tredicesime), D50 film più visti 108, D48 vacanze 122, P26 pressa 124 (70,6% oltre 3 s, record del mese).
+
+- **Pressa** (14 uscite nel periodo): media 127; tenuta sempre tra 51% e 71% oltre 3 s.
+- **D53 Switch 2 a 64 dopo 22 ore** con il 15,8% oltre 3 s: apertura della classifica 3D che non trattiene, come D01. Gaming non basta da solo se il gancio è una classifica di vendite.
+- **SP06 a 8 dopo 12 ore**: troppo presto per il giudizio finale (le 21:15 partono piano), ma siamo sulla strada di SP01 (25), SP03 (31) e SP04 (20).
+- **Per template**: pressa 107-125; asse 101-129; barre 107-119; classifica3d 64-139; countdown 0-108; spiegone 8-31 (escluso SP02 del 22/11).
+- **Per tema**: viaggi 120-150, cinema 108-139, casa e giovani 112-129, soldi e lavoro 107-138, calcio 115-119, gaming 64-150, consumi di Natale 8-127.
+- Migliori: Steam / freddo in casa / spagnoli che non arrivano a fine mese (150), PS5 (139). Peggiori (esclusi i Reel a 0): SP06 (8, giovane), ristoranti (20), D53 Switch 2 (64).
+- Interazioni: ancora 0 condivisioni, salvataggi e commenti; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (16/12)
+- Nessun template al doppio della mediana (242), nessun Reel sopra 3 volte (363): nessun seguito obbligato.
+- **Spiegone sotto osservazione stretta**: se domani SP06 è ancora sotto 60 (metà mediana), sono 4 uscite di fila sotto soglia e lo spiegone esce dal piano per una settimana: il rifornimento del 17/12 sostituisce SP07 (20/12), SP08 (21/12) e SP09 (22/12) con Reel di dati (stessi temi, template `asse`/`barre`/`hype`) aggiornando i post Metricool. Per ora SP09 resta in programma su un tema non natalizio (tecnologia, prezzi dei telefoni).
+- 22/12: famiglia a pranzo (caregiver Eurostat, classifica3d, carta: ultima prova del template con un paese in evidenza dopo D53), pressa P34 con sequenza nuova (lattina, pallina dell'albero, pomodoro, budino), soldi e lavoro alle 18:30 (stipendi Eurostat 2025, asse con media UE: il template più stabile), spiegone tecnologia la sera.
+- Sfida ancora fuori. Idee tenute da parte: Lotteria Italia (vendite dell'edizione 2026/27 non ancora trovate), aumenti delle sigarette 2027 (date ancora incerte), imprese che usano l'AI (Eurostat, Eunews 15/12).
