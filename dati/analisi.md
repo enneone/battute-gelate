@@ -689,3 +689,29 @@ Aggiornati: D49 inflazione **107** (era 32: recuperato come voli e tredicesime),
 - **Spiegone sotto osservazione stretta**: se domani SP06 è ancora sotto 60 (metà mediana), sono 4 uscite di fila sotto soglia e lo spiegone esce dal piano per una settimana: il rifornimento del 17/12 sostituisce SP07 (20/12), SP08 (21/12) e SP09 (22/12) con Reel di dati (stessi temi, template `asse`/`barre`/`hype`) aggiornando i post Metricool. Per ora SP09 resta in programma su un tema non natalizio (tecnologia, prezzi dei telefoni).
 - 22/12: famiglia a pranzo (caregiver Eurostat, classifica3d, carta: ultima prova del template con un paese in evidenza dopo D53), pressa P34 con sequenza nuova (lattina, pallina dell'albero, pomodoro, budino), soldi e lavoro alle 18:30 (stipendi Eurostat 2025, asse con media UE: il template più stabile), spiegone tecnologia la sera.
 - Sfida ancora fuori. Idee tenute da parte: Lotteria Italia (vendite dell'edizione 2026/27 non ancora trovate), aumenti delle sigarette 2027 (date ancora incerte), imprese che usano l'AI (Eurostat, Eunews 15/12).
+
+## 17 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (3/12-16/12): mediana **121** visualizzazioni (contando i Reel a 0). Post del 16/12 letti dopo circa 12-22 ore.
+
+| Reel (16/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D55 studenti stranieri (12:30) | asse | casa e giovani | 124 | 112 | 31,8% | 4,3 s | 0 |
+| P28 pressa (15:00, nero) | pressa | pressa | **154** | 132 | **68,2%** | **10,6 s** | 0 |
+| D56 salario minimo (18:30) | barre | soldi e lavoro | **76** | 72 | 24,7% | 3,3 s | 0 |
+| D57 tennis guadagni (21:15, arancio) | countdown | sport | 96 | 88 | 28,1% | 4,3 s | 0 |
+
+Aggiornati: SP06 spese di Natale **39** (era 8), D53 Switch 2 68, D54 Champions 116, P27 126.
+
+- **Per template** (media / mediana): pressa 14 uscite 129 / 125 (tenuta 51-71% oltre 3 s); asse 11 uscite 126 / 121; hype 4 uscite 131; classifica3d 9 uscite 101 / 119; barre 7 uscite 115 / 116; punti 116 (1); countdown 3 uscite 68 / 96; spiegone 39 (1 nel periodo); sfida 6 uscite 24 (fuori dal piano).
+- **Per tema**: viaggi 122-150, cinema 108-139, gaming 68-150, casa e giovani 112-129, soldi e lavoro 76-129, calcio 116-120, sport (tennis) 96, consumi di Natale 39-114.
+- Migliori: P28 pressa (154, 68,2% oltre 3 s), vacanze / freddo in casa / Steam (150), P23 pressa (144). Peggiori (esclusi i Reel a 0): SP06 spese di Natale (39), D53 Switch 2 (68), D56 salario minimo (76, partito lento alle 18:30 come altri: da ricontrollare).
+- Interazioni: ancora 0 condivisioni, salvataggi e commenti; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (17/12)
+- **Spiegone fuori dal piano per una settimana** (regola "4 uscite di fila sotto la metà della mediana": SP01 25, SP03 31, SP04 20, SP06 39, soglia 60). Sostituiti nei post già programmati, stessi temi con template stabili:
+  - 20/12 21:15 SP07 Netflix → **D73** (asse con decimali, arancio);
+  - 21/12 21:15 SP08 skipass → **D74 Avengers: Doomsday primo giorno** (classifica3d, arancio; il cinema è il tema più forte, Marvel 230);
+  - 22/12 21:15 SP09 telefoni → **D75 skipass per località** (barre, arancio).
+  Il tema telefoni passa al 23/12 con i dati Omdia (D78). Lo spiegone può tornare dal 24/12 al massimo una volta, con un tema di cinema o gaming.
+- Template `asse`: aggiunto il campo `dec` (decimali dei valori, predefinito 1).
+- Nessun template al doppio della mediana (242), nessun Reel sopra 3 volte (363). Sfida ancora fuori. Countdown sotto osservazione (68 di media su 3 uscite, ma una a 0 per errore di pubblicazione).
