@@ -337,3 +337,19 @@
   - 22/12 21:15 **SP09 telefoni più cari per l'AI** (spiegone, arancio, pubblico tecnologia): IDC via SmartWorld 4/12/2026 e Notebookcheck 3/12/2026: circa metà di DRAM e NAND bloccata dagli accordi AI, prezzo medio smartphone +16,5% nel 2027 (fino a +30% per alcuni marchi), spedizioni 2026 -14% (circa 1 miliardo contro 1,27), PC +15,7% nel 2027, sollievo non prima della seconda metà del 2028.
 - Fonti lette in sessione: Orizzonte Scuola e Brussels Times (caregiver), QuiFinanza (stipendi), SmartWorld e Notebookcheck (IDC), Money.it (sigarette: date degli aumenti 2027 incerte, non usato), Il Giorno (Lotteria Italia: solo dati dell'edizione scorsa, non usato), PureXbox (migliori giochi 2026 su Metacritic: lista di novembre con remaster, non usato).
 - Calendario pieno fino al 22/12 (4 Reel al giorno). Prossimo rifornimento: dal 23/12.
+
+## 17/12/2026 (controllo automatico del mattino)
+- Post del 16/12 (studenti stranieri, pressa, salario minimo, tennis) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 121. Migliore del 16/12: P28 pressa 154 (68,2% oltre 3 s). SP06 spese di Natale fermo a 39; D56 salario minimo 76.
+- **Cambiato in base ai dati: spiegone fuori per una settimana** (4 uscite di fila sotto la metà della mediana). Sostituiti in Metricool (stessi slot, `updateScheduledPost`, video dal commit 2ea3ad9):
+  - 20/12 21:15 SP07 → **D73 prezzi Netflix** (asse con decimali, arancio, pubblico TV): Selectra 30/11/2026, pubblicità 6,99→7,99, Standard 13,99→14,99, Premium 19,99→21,99; Spagna Premium 21,99 (Money.it 23/9/2026).
+  - 21/12 21:15 SP08 → **D74 Avengers: Doomsday primo giorno** (classifica3d, arancio, pubblico cinema): Cinetel via BoxOfficeBiz e Quarta Parete 17/12/2026, 4.184.279 € e 473.631 spettatori il 16/12; Spider-Man: Brand New Day 4.151.954; Dune Parte Tre 411.439; Cinefacts 2/1/2020: Endgame 5.377.882, Tolo Tolo 8.668.926, Il Re Leone 3.137.388.
+  - 22/12 21:15 SP09 → **D75 skipass per località** (barre, arancio, pubblico montagna): Altroconsumo 18/11/2026, giornaliero alta stagione: Dolomiti Superski e Madonna di Campiglio 89, Cortina 84, Alta Badia e Val Gardena 83, Courmayeur 75, Bormio 65, Via Lattea e Pila 60, Bardonecchia 52, Limone 48, Champorcher 36; media 68,86.
+- Programmati il 23/12 (video dal commit 2ea3ad9):
+  - 12:30 **D76 viaggi di Natale** (punti, carta, pubblico viaggi): Facile.it/EMG 3/12/2026, 10,8 milioni in viaggio, 57% in auto (487 km), 2,2 milioni in aereo, 84% in Italia, 674 € a testa; Istat 1/1/2026 via Tuttitalia: Lombardia 10.065.694.
+  - 15:00 **P35 pressa** "Chi arriva a Natale?" (nero): pallina dell'albero, pomodoro, panettone, anguria, cellulare.
+  - 18:30 **D77 spettatori Serie A** (barre, carta, pubblico calcio): Calcio e Finanza via Sky Sport 8/12/2026, dopo 14 giornate: Inter 75.308, Milan 74.506, Roma 65.796 … Lazio 14ª 16.524, Venezia 10.836.
+  - 21:15 **D78 prezzo record degli smartphone** (asse, arancio, pubblico tecnologia): Omdia via SmartWorld 11/12/2026, prezzo medio 596 $ nel 2026 (+27,5%), 636 $ nel 2027; Android 374→397, iPhone 1.238→1.260; 982,5 milioni di spedizioni nel 2027.
+- Template `asse`: nuovo campo `dec` per i decimali.
+- Fonti lette senza esito: Altroconsumo panettoni (solo fasce di prezzo), Infodata povertà percepita (tabella incompleta), soldionline Caro Natale (troppo vicino a SP06), Istat indicatori demografici (senza regioni). Il Sole 24 Ore e Eurostat non raggiungibili.
+- Calendario pieno fino al 23/12 (4 Reel al giorno). Prossimo rifornimento: dal 24/12 (Vigilia: niente spiegone fino al 23/12, poi al massimo uno nella settimana).
