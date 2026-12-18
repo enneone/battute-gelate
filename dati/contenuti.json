@@ -10108,6 +10108,284 @@
    "argomento": "Telefoni",
    "icona": "📱",
    "copertina_titolo": "Telefoni a *prezzo record*"
+  },
+  {
+   "id": "D79-panettone-prezzi",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 132,
+   "kicker": "PREZZO DEL PANETTONE · EURO AL CHILO · NATALE 2026",
+   "hook": [
+    "Panettone: in pasticceria",
+    "costa *5 volte* tanto"
+   ],
+   "min": 0,
+   "max": 60,
+   "passo": 10,
+   "unita": "€/kg",
+   "dec": 2,
+   "voci": [
+    {
+     "n": "Super: minimo",
+     "f": "🛒",
+     "v": 4.27
+    },
+    {
+     "n": "Super: media",
+     "f": "🛒",
+     "v": 8.88
+    },
+    {
+     "n": "Super: massimo",
+     "f": "🛒",
+     "v": 16.99
+    },
+    {
+     "n": "Pasticceria: minimo",
+     "f": "🧁",
+     "v": 42
+    },
+    {
+     "n": "Pasticceria: media",
+     "f": "🧁",
+     "v": 46.62,
+     "focus": true
+    },
+    {
+     "n": "Pasticceria: massimo",
+     "f": "🧁",
+     "v": 52
+    }
+   ],
+   "distacco_da": "Super: media",
+   "messaggio": "Più di *5 volte* tanto.",
+   "frasi": [
+    "Quanto costa un panettone al chilo",
+    "Al supermercato: *8,88 €*",
+    "In pasticceria: *46,62 €*",
+    "Più di *5 volte* tanto"
+   ],
+   "domanda": [
+    "Tu lo compri",
+    "al super o *in pasticceria?*"
+   ],
+   "domanda2": "Scrivi SUPER o PASTICCERIA 👇",
+   "fonte": "LINKIESTA, 5/12/2026 · PASTICCERIA: MEDIA DI 13 PASTICCERIE DI MILANO, NATALE 2026 (+4,1% SUL 2025) · SUPERMERCATO: PREZZO MEDIO DEI MARCHI DELLA GRANDE DISTRIBUZIONE, DA 4,27 A 16,99 €/KG · PREZZI DI LISTINO, SENZA PROMOZIONI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "A Natale 2026 un panettone di pasticceria a Milano costa in media 46,62 euro al chilo, il 4,1% più dell'anno scorso 🎄 Al supermercato la media è 8,88 euro al chilo: più di 5 volte meno, e si va da 4,27 a 16,99. In pasticceria nessuno scende sotto i 42 euro e i più cari arrivano a 52. Dati Linkiesta. Tu lo compri al super o in pasticceria?",
+   "hashtag": "#panettone #natale",
+   "copertina": [
+    "Panettone:",
+    "*5 volte* tanto"
+   ],
+   "copertina_numero": "46,62 €/KG",
+   "argomento": "Panettone",
+   "icona": "🎄",
+   "copertina_titolo": "Panettone: *5 volte* tanto"
+  },
+  {
+   "id": "P36-pressa-vigilia",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 133,
+   "hook": [
+    "Vigilia sotto",
+    "la *pressa*"
+   ],
+   "oggetti": [
+    "budino",
+    "panettone",
+    "telefono",
+    "pallina_natale",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Budino, panettone, smartphone, pallina dell'albero… e il vecchio cellulare 💥 Chi pensavi che arrivasse alla Vigilia? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Vigilia sotto",
+    "la pressa"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Vigilia sotto *la pressa*"
+  },
+  {
+   "id": "D80-spese-impreviste-ue",
+   "template": "classifica3d",
+   "numero": 134,
+   "fps": 60,
+   "tema": "carta",
+   "hook": [
+    "Una spesa imprevista?",
+    "*1 italiano su 4* non ce la fa"
+   ],
+   "sottotitolo": "% DI PERSONE CHE NON RIESCE AD AFFRONTARE UNA SPESA IMPREVISTA · <b>2025</b>",
+   "suffisso": "%",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 15.3
+    },
+    {
+     "n": "Rep. Ceca",
+     "f": "🇨🇿",
+     "v": 18.7
+    },
+    {
+     "n": "Malta",
+     "f": "🇲🇹",
+     "v": 18.7
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 25.6,
+     "focus": true
+    },
+    {
+     "n": "Media UE",
+     "f": "🇪🇺",
+     "v": 29.2
+    },
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 42.4
+    },
+    {
+     "n": "Lettonia",
+     "f": "🇱🇻",
+     "v": 43.7
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 50.5
+    }
+   ],
+   "nota": "Paesi Bassi: solo *15,3%*.",
+   "frasi": [
+    "Italia: *25,6%*, sotto la media",
+    "Media UE: *29,2%*",
+    "Grecia: *una persona su due*"
+   ],
+   "frasi_at": [
+    "Italia",
+    "Media UE",
+    "Grecia"
+   ],
+   "domanda": [
+    "Una spesa imprevista",
+    "*la reggeresti?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, PERSONE CHE NON POSSONO AFFRONTARE SPESE FINANZIARIE IMPREVISTE, 2025 · VIA EUNEWS, 11/11/2026 · ALCUNI PAESI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2025 il 25,6% degli italiani non riusciva ad affrontare una spesa imprevista: circa uno su quattro 💸 Meglio della media UE (29,2%), ma lontani dai Paesi Bassi (15,3%). In Grecia è il 50,5%, una persona su due, poi Lettonia (43,7%) e Bulgaria (42,4%). Dati Eurostat. Una spesa imprevista tu la reggeresti?",
+   "hashtag": "#soldi #europa",
+   "copertina": [
+    "Spese impreviste:",
+    "*1 su 4* non ce la fa"
+   ],
+   "copertina_numero": "25,6 %",
+   "argomento": "Soldi",
+   "icona": "💸",
+   "copertina_titolo": "Spese impreviste: *1 su 4* non ce la fa"
+  },
+  {
+   "id": "D81-film-piu-visti-italia",
+   "template": "barre",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 135,
+   "kicker": "FILM PIÙ VISTI AL CINEMA IN ITALIA DAL 1996 · MILIONI DI SPETTATORI",
+   "hook": [
+    "Il film più visto",
+    "in Italia *dal 1996?*"
+   ],
+   "voci": [
+    {
+     "n": "Titanic",
+     "v": 13.88
+    },
+    {
+     "n": "Quo vado?",
+     "v": 9.96
+    },
+    {
+     "n": "La vita è bella",
+     "v": 9.7
+    },
+    {
+     "n": "Buen Camino",
+     "v": 9.14
+    },
+    {
+     "n": "Sole a catinelle",
+     "v": 8.65
+    },
+    {
+     "n": "Il ciclone",
+     "v": 7.96
+    },
+    {
+     "n": "Avatar",
+     "v": 7.94
+    },
+    {
+     "n": "Fuochi d'artificio",
+     "v": 7.51
+    },
+    {
+     "n": "Tolo Tolo",
+     "v": 7.06
+    },
+    {
+     "n": "Chiedimi se sono felice",
+     "v": 6.86
+    }
+   ],
+   "suffisso": " mln",
+   "dec": 2,
+   "evidenzia_top": 1,
+   "messaggio": "Zalone: *4 film* nei primi 10.",
+   "frasi": [
+    "Spettatori al cinema in Italia",
+    "Primo *Titanic*: 13,88 milioni",
+    "*4 film* di Zalone nei primi 10",
+    "Avatar solo *settimo*"
+   ],
+   "domanda": [
+    "Quale hai visto",
+    "*al cinema?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "SIAE (TUTTE LE SALE ATTIVE) VIA BOX OFFICE BENFUL E AGI, 26/1/2026 · SPETTATORI DAL 1996 · BUEN CAMINO AL 25/1/2026, ANCORA IN SALA",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Dal 1996 il film più visto al cinema in Italia è Titanic: 13,88 milioni di spettatori 🎬 Poi Quo vado? (9,96) e La vita è bella (9,70). Buen Camino, uscito a Natale dell'anno scorso, è quarto con 9,14 milioni a fine gennaio. Checco Zalone ha 4 film nei primi 10, Avatar è solo settimo. Dati SIAE. Quale hai visto al cinema?",
+   "hashtag": "#cinema #film",
+   "copertina": [
+    "I film",
+    "*più visti*"
+   ],
+   "copertina_numero": "13,88 MLN",
+   "argomento": "Cinema",
+   "icona": "🎬",
+   "copertina_titolo": "I film *più visti* dal 1996",
+   "no_low": true
   }
  ]
 }

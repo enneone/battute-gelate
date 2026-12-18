@@ -715,3 +715,27 @@ Aggiornati: SP06 spese di Natale **39** (era 8), D53 Switch 2 68, D54 Champions 
   Il tema telefoni passa al 23/12 con i dati Omdia (D78). Lo spiegone può tornare dal 24/12 al massimo una volta, con un tema di cinema o gaming.
 - Template `asse`: aggiunto il campo `dec` (decimali dei valori, predefinito 1).
 - Nessun template al doppio della mediana (242), nessun Reel sopra 3 volte (363). Sfida ancora fuori. Countdown sotto osservazione (68 di media su 3 uscite, ma una a 0 per errore di pubblicazione).
+
+## 18 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (4/12-17/12): mediana **120,5** visualizzazioni (contando i Reel a 0). Post del 17/12 letti dopo circa 12-22 ore.
+
+| Reel (17/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D58 auto di novembre (12:30) | barre | auto/consumi | 125 | 113 | 30,4% | 4,0 s | 0 |
+| P29 pressa (15:00, nero) | pressa | pressa | **137** | 124 | **61,6%** | **9,1 s** | 0 |
+| D59 disoccupazione giovani (18:30) | asse | soldi e lavoro | 118 | 112 | 36,0% | 4,2 s | 0 |
+| D60 serie Netflix 2026 (21:15, arancio) | countdown | TV | 0 | 0 | – | – | 0 |
+
+D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 ore: probabile ritardo delle statistiche, come per altri Reel delle 21:15 letti presto. Da ricontrollare domani; se resta a 0 il countdown ha 2 uscite a 0 su 4 (D52 e D60) e va controllato il file video.
+
+- **Per template** (uscite, media / mediana, >3 s medio): pressa 14, 130 / 125, 60,0%; asse 11, 123 / 119, 35,9%; barre 8, 123 / 122,5, 36,1%; hype 3, 125 / 123; classifica3d 9, 101 / 119; punti 1, 116; countdown 4, 55 / 54 (due a 0); spiegone 1, 39; sfida 5, 2 (fuori dal piano).
+- **Per tema**: viaggi 122-150, cinema 112-139, gaming 68-139, casa e giovani 118-129, soldi e lavoro 107-129, calcio 116-120, consumi 39-125.
+- Migliori: P28 pressa (155, 67,7%), vacanze / freddo in casa (150), P23 pressa (144). Peggiori (esclusi i Reel a 0): SP06 spese di Natale (39), D53 Switch 2 (68), D49 inflazione (107).
+- D56 salario minimo risalito a 129 (era 76): il ritardo delle 18:30 era solo di lettura.
+- Interazioni: ancora 0 condivisioni, salvataggi e commenti; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (18/12)
+- Nessun template al doppio della mediana (241), nessun Reel sopra 3 volte (362), nessun nuovo template sotto la metà per 4 uscite di fila. Il piano resta com'è.
+- Spiegone ancora fuori (finestra di una settimana dal 17/12): il 24/12 alle 21:15 un Reel di dati sul cinema (tema più stabile) invece dello spiegone.
+- Countdown non usato finché non si chiarisce D60; barre, asse e classifica3d restano i template di base.
+- 24/12 (Vigilia): temi natalizi ma pubblici diversi: cibo (panettone), soldi (spese impreviste UE, Italia sotto la media: una sfida "vinta"), cinema (film più visti).
