@@ -353,3 +353,16 @@
 - Template `asse`: nuovo campo `dec` per i decimali.
 - Fonti lette senza esito: Altroconsumo panettoni (solo fasce di prezzo), Infodata povertà percepita (tabella incompleta), soldionline Caro Natale (troppo vicino a SP06), Istat indicatori demografici (senza regioni). Il Sole 24 Ore e Eurostat non raggiungibili.
 - Calendario pieno fino al 23/12 (4 Reel al giorno). Prossimo rifornimento: dal 24/12 (Vigilia: niente spiegone fino al 23/12, poi al massimo uno nella settimana).
+
+## 18/12/2026 (controllo automatico del mattino)
+- Post del 17/12 (auto di novembre, pressa, disoccupazione giovani, serie Netflix) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- D60 serie Netflix (17/12 21:15, countdown) pubblicato con link attivo ma a 0 visualizzazioni dopo 13 ore: da ricontrollare domani (secondo countdown a 0 dopo D52).
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 120,5. Migliore del 17/12: P29 pressa 137 (61,6% oltre 3 s). D56 salario minimo risalito a 129.
+- Cambiato in base ai dati: nessuna soglia superata; spiegone ancora fuori (finestra fino al 24/12 compreso), al suo posto cinema alle 21:15; countdown sospeso finché non si chiarisce D60.
+- Programmati il 24/12 (video dal commit 2acaaad):
+  - 12:30 **D79 prezzo del panettone** (asse, carta, pubblico cibo): Linkiesta 5/12/2026, media di 13 pasticcerie di Milano 46,62 €/kg (+4,1%), da 42 a 52; supermercato media 8,88 €/kg, da 4,27 a 16,99.
+  - 15:00 **P36 pressa** "Vigilia sotto la pressa" (nero): budino, panettone, smartphone, pallina dell'albero, cellulare.
+  - 18:30 **D80 spese impreviste in UE** (classifica3d, carta, pubblico soldi): Eurostat 2025 via Eunews 11/11/2026: Paesi Bassi 15,3%, Rep. Ceca e Malta 18,7, Italia 25,6, media UE 29,2, Bulgaria 42,4, Lettonia 43,7, Grecia 50,5.
+  - 21:15 **D81 film più visti dal 1996** (barre, arancio, pubblico cinema): SIAE via Box Office Benful e AGI 26/1/2026: Titanic 13,88 mln, Quo vado? 9,96, La vita è bella 9,70, Buen Camino 9,14 (al 25/1), Sole a catinelle 8,65, Il ciclone 7,96, Avatar 7,94, Fuochi d'artificio 7,51, Tolo Tolo 7,06, Chiedimi se sono felice 6,86.
+- Fonti lette senza esito: SmartWorld e Le Grand Continent (Spotify Natale: niente numeri di stream), Sky Sport e 90min (campione d'inverno: statistiche di gennaio, numeri che non tornano), Stat Sniper (classifica Serie A parziale, fonte debole), QuiFinanza (regali: solo variazioni di ricerche). Kworb e Wikipedia non raggiungibili.
+- Calendario pieno fino al 24/12 (4 Reel al giorno). Prossimo rifornimento: dal 25/12 (Natale; spiegone di nuovo possibile, al massimo uno nella settimana, su cinema o gaming).
