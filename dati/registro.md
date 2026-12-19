@@ -366,3 +366,16 @@
   - 21:15 **D81 film più visti dal 1996** (barre, arancio, pubblico cinema): SIAE via Box Office Benful e AGI 26/1/2026: Titanic 13,88 mln, Quo vado? 9,96, La vita è bella 9,70, Buen Camino 9,14 (al 25/1), Sole a catinelle 8,65, Il ciclone 7,96, Avatar 7,94, Fuochi d'artificio 7,51, Tolo Tolo 7,06, Chiedimi se sono felice 6,86.
 - Fonti lette senza esito: SmartWorld e Le Grand Continent (Spotify Natale: niente numeri di stream), Sky Sport e 90min (campione d'inverno: statistiche di gennaio, numeri che non tornano), Stat Sniper (classifica Serie A parziale, fonte debole), QuiFinanza (regali: solo variazioni di ricerche). Kworb e Wikipedia non raggiungibili.
 - Calendario pieno fino al 24/12 (4 Reel al giorno). Prossimo rifornimento: dal 25/12 (Natale; spiegone di nuovo possibile, al massimo uno nella settimana, su cinema o gaming).
+
+## 19/12/2026 (controllo automatico del mattino)
+- Post del 18/12 (GTA VI in Italia, pressa, vita lavorativa UE, film Marvel) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- D60 serie Netflix (countdown, 17/12) ancora a 0 dopo 36 ore: countdown sospeso (2 uscite a 0 su 4).
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 120,5. Migliore del 18/12: P30 pressa 137 (52,1% oltre 3 s, primo commento). D63 film Marvel 105 (18,6% oltre 3 s).
+- Cambiato in base ai dati: nessuna soglia superata. Spiegone ancora fuori anche a Natale (al suo posto `hype`, la tenuta migliore fra i Reel di dati); classifica3d sotto osservazione (se D80 e D83 restano sotto il 25% oltre 3 s, si accorcia o si passa ad `asse`).
+- Programmati il 25/12 (video dal commit c860bd4):
+  - 12:30 **D82 prezzi a novembre** (barre, carta, pubblico soldi/bollette): Istat, prezzi al consumo novembre 2026 definitivi, 16/12/2026: energia regolata +62,8%, mercato libero +30,6, beni +7,7, indice generale NIC +5,4, servizi di trasporto +2,8, servizi +2,5, tempo libero e cura +2,4, carrello +2,2, inflazione di fondo +1,7, comunicazioni +0,6.
+  - 15:00 **P37 pressa** "Natale: chi resiste?" (nero): smartphone, pallina antistress, panettone, lattina, cellulare.
+  - 18:30 **D83 AI generativa in UE** (classifica3d, carta, pubblico tecnologia): Eurostat 17/12/2026 via Brussels Times, To Vima, Corriere Università: Italia 31,2% (ultima; 19,9% nel 2025), Polonia 39,8, Romania 40,1, Germania 41,9, media UE 47,9, Grecia 54, Cipro 65, Finlandia 65,1, Danimarca 67,7.
+  - 21:15 **D84 All I Want for Christmas** (hype, nero, pubblico musica): Viberate (dati Spotify) via Stacker 15/12/2026: 213,8 mln di stream a dicembre 2025, circa 56 mln nella settimana 18-24/12/2025, 118,9 mln dal 1/11 al 6/12/2026, circa 342 mln in 12 mesi (87% tra novembre e dicembre), totale oltre 2,66 mld.
+- Fonti lette senza esito: Brussels Times giocattoli (Eurostat 2024, nessun dato italiano), Euronews cioccolato (Italia senza valore), Fortune Italia e ANSA Coldiretti (pranzo 2019 / viaggi, già coperti da D76), Codacons via NewSicilia (solo totali), Teleborsa regali e ReportAziende (pochi dati confrontabili). Capitalist ed eventi.news non raggiungibili.
+- Calendario pieno fino al 25/12 (4 Reel al giorno). Prossimo rifornimento: dal 26/12.
