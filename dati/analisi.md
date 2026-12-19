@@ -739,3 +739,25 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - Spiegone ancora fuori (finestra di una settimana dal 17/12): il 24/12 alle 21:15 un Reel di dati sul cinema (tema più stabile) invece dello spiegone.
 - Countdown non usato finché non si chiarisce D60; barre, asse e classifica3d restano i template di base.
 - 24/12 (Vigilia): temi natalizi ma pubblici diversi: cibo (panettone), soldi (spese impreviste UE, Italia sotto la media: una sfida "vinta"), cinema (film più visti).
+
+## 19 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (5/12-18/12): mediana **120,5** visualizzazioni (contando i Reel a 0). Post del 18/12 letti dopo circa 12-22 ore.
+
+| Reel (18/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D61 GTA VI incasso Italia (12:30) | barre | gaming | 115 | 103 | 33,3% | 3,5 s | 0 |
+| P30 pressa (15:00, nero) | pressa | pressa | **137** | 120 | 52,1% | 7,4 s | **1 commento** |
+| D62 vita lavorativa UE (18:30) | asse | soldi e lavoro | 121 | 107 | 37,0% | 5,4 s | 0 |
+| D63 film Marvel (21:15, arancio) | classifica3d | cinema | 105 | 102 | 18,6% | 3,3 s | 0 |
+
+- D60 serie Netflix (countdown, 17/12) **ancora a 0** dopo 36 ore: il countdown ha 2 uscite a 0 su 4 (D52 e D60). Resta sospeso; da controllare il file video prima di riusarlo.
+- **Per template** (ultimi 14 giorni, esclusi i Reel a 0): pressa 14 uscite, media 130, >3 s 60%; asse ~120; barre ~118; classifica3d ~120; hype 1 (139); countdown 2 a 0; spiegone 1 (39); sfida fuori dal piano (0-3).
+- **Per tema**: viaggi e casa 120-150, gaming 68-139, cinema 105-123, soldi e lavoro 107-129, calcio 116-120, consumi 39-125.
+- Migliori: P28 pressa (155, 67,7%), freddo in casa del 5/12 (150), P25 pressa (144). Peggiori (esclusi i 0): SP06 spese di Natale (39), D53 Switch 2 (68), D63 film Marvel (105, 18,6% oltre 3 s: classifica 3D che parte lenta).
+- Interazioni: primo commento sotto una pressa (P30). Nessuna proposta di oggetti leggibile.
+
+### Decisioni (19/12)
+- Nessun template al doppio della mediana (241), nessun Reel sopra 3 volte (362), nessuno sotto la metà per 4 uscite di fila: il piano resta com'è.
+- Spiegone tenuto fuori anche il 25/12 (ultima prova a 39): al suo posto il template `hype` (musica, nero), che ha la tenuta migliore fra i Reel di dati (45-52% oltre 3 s).
+- 25/12: pubblici diversi e un solo tema natalizio: prezzi (Istat, barre), pressa, tecnologia (AI, Italia ultima in UE: seguito con dati nuovi del Reel del 11/12), musica (Mariah Carey).
+- classifica3d: D63 al 18,6% oltre 3 s, la tenuta più bassa del giorno. Se anche D80 (24/12) e D83 (25/12) restano sotto il 25%, la classifica 3D va accorciata (6-8 voci) o sostituita con `asse`.

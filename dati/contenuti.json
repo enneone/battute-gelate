@@ -10386,6 +10386,264 @@
    "icona": "🎬",
    "copertina_titolo": "I film *più visti* dal 1996",
    "no_low": true
+  },
+  {
+   "id": "D82-prezzi-novembre-istat",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 136,
+   "kicker": "PREZZI AL CONSUMO · VARIAZIONE IN UN ANNO · NOVEMBRE 2026",
+   "hook": [
+    "Prezzi in un anno:",
+    "energia *+62,8%*"
+   ],
+   "voci": [
+    {
+     "n": "Energia a tariffa regolata",
+     "v": 62.8
+    },
+    {
+     "n": "Energia mercato libero",
+     "v": 30.6
+    },
+    {
+     "n": "Beni",
+     "v": 7.7
+    },
+    {
+     "n": "Indice generale",
+     "v": 5.4
+    },
+    {
+     "n": "Servizi di trasporto",
+     "v": 2.8
+    },
+    {
+     "n": "Servizi",
+     "v": 2.5
+    },
+    {
+     "n": "Tempo libero e cura",
+     "v": 2.4
+    },
+    {
+     "n": "Carrello della spesa",
+     "v": 2.2
+    },
+    {
+     "n": "Inflazione di fondo",
+     "v": 1.7
+    },
+    {
+     "n": "Comunicazioni",
+     "v": 0.6
+    }
+   ],
+   "suffisso": "%",
+   "dec": 1,
+   "evidenzia_top": 1,
+   "messaggio": "In media *+5,4%* in un anno.",
+   "frasi": [
+    "Quanto sono saliti i prezzi",
+    "Energia regolata: *+62,8%*",
+    "In media: *+5,4%*",
+    "Il carrello solo *+2,2%*"
+   ],
+   "domanda": [
+    "Cosa ti pesa",
+    "*di più?*"
+   ],
+   "domanda2": "Scrivi BOLLETTE o SPESA 👇",
+   "fonte": "ISTAT, PREZZI AL CONSUMO NOVEMBRE 2026, DATI DEFINITIVI, 16/12/2026 · INDICE NIC, VARIAZIONI SU NOVEMBRE 2025 · INFLAZIONE DI FONDO: SENZA ENERGETICI E ALIMENTARI FRESCHI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "A novembre i prezzi in Italia erano più alti del 5,4% rispetto a un anno fa ⚡ L'energia a tariffa regolata è salita del 62,8%, quella sul mercato libero del 30,6%. Il carrello della spesa invece solo del 2,2%, le comunicazioni dello 0,6%. Senza energia e alimentari freschi l'inflazione è all'1,7%. Dati Istat definitivi. A te cosa pesa di più, le bollette o la spesa?",
+   "hashtag": "#inflazione #bollette",
+   "copertina": [
+    "Prezzi:",
+    "energia *+62,8%*"
+   ],
+   "copertina_numero": "+62,8 %",
+   "argomento": "Prezzi",
+   "icona": "⚡",
+   "copertina_titolo": "L'energia *in un anno*"
+  },
+  {
+   "id": "P37-pressa-natale-resiste",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 137,
+   "hook": [
+    "Natale:",
+    "chi *resiste?*"
+   ],
+   "oggetti": [
+    "telefono",
+    "pallina",
+    "panettone",
+    "lattina",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Smartphone, pallina antistress, panettone, lattina… e il vecchio cellulare 💥 Chi pensavi che resistesse fino a Santo Stefano? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Natale:",
+    "chi resiste?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Natale: chi *resiste?*"
+  },
+  {
+   "id": "D83-ai-generativa-ue-2026",
+   "template": "classifica3d",
+   "numero": 138,
+   "fps": 60,
+   "tema": "carta",
+   "hook": [
+    "AI generativa:",
+    "Italia *ultima* in UE"
+   ],
+   "sottotitolo": "% DI PERSONE (16-74 ANNI) CHE USA L'AI GENERATIVA · <b>2026</b>",
+   "suffisso": "%",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 31.2,
+     "focus": true
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 39.8
+    },
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 40.1
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 41.9
+    },
+    {
+     "n": "Media UE",
+     "f": "🇪🇺",
+     "v": 47.9
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 54.0
+    },
+    {
+     "n": "Cipro",
+     "f": "🇨🇾",
+     "v": 65.0
+    },
+    {
+     "n": "Finlandia",
+     "f": "🇫🇮",
+     "v": 65.1
+    },
+    {
+     "n": "Danimarca",
+     "f": "🇩🇰",
+     "v": 67.7
+    }
+   ],
+   "nota": "Nel 2025 l'Italia era al *19,9%*.",
+   "frasi": [
+    "Italia: *31,2%*, ultima",
+    "Media UE: *47,9%*",
+    "Danimarca: *più di 2 su 3*"
+   ],
+   "frasi_at": [
+    "Italia",
+    "Media UE",
+    "Danimarca"
+   ],
+   "domanda": [
+    "Tu l'AI",
+    "la *usi già?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, 17/12/2026 · PERSONE DI 16-74 ANNI CHE HANNO USATO STRUMENTI DI AI GENERATIVA NEGLI ULTIMI 3 MESI, 2026 · VIA BRUSSELS TIMES, TO VIMA E CORRIERE UNIVERSITÀ · ALCUNI PAESI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2026 il 31,2% degli italiani tra 16 e 74 anni ha usato l'intelligenza artificiale generativa: siamo ultimi in UE 🤖 La media europea è 47,9%, in Germania 41,9%, in Grecia 54%. In testa la Danimarca con 67,7%, più di due persone su tre. Un anno fa l'Italia era al 19,9%. Dati Eurostat. Tu l'AI la usi già?",
+   "hashtag": "#intelligenzaartificiale #tecnologia",
+   "copertina": [
+    "AI:",
+    "Italia *ultima*"
+   ],
+   "copertina_numero": "31,2 %",
+   "argomento": "AI",
+   "icona": "🤖",
+   "copertina_titolo": "AI: Italia *ultima* in UE"
+  },
+  {
+   "id": "D84-all-i-want-for-christmas",
+   "template": "hype",
+   "numero": 139,
+   "fps": 60,
+   "tema": "nero",
+   "persone": true,
+   "kicker": "ALL I WANT FOR CHRISTMAS · DIC. 2025",
+   "titolo": "Mariah Carey",
+   "valore": 213800000,
+   "etichetta": "stream *in un mese*",
+   "confronti": [
+    {
+     "n": "Vigilia 2025",
+     "sub": "18-24/12 · circa",
+     "v": 56000000
+    },
+    {
+     "n": "Quest'anno",
+     "sub": "1/11-6/12/2026",
+     "v": 118900000
+    },
+    {
+     "n": "In 12 mesi",
+     "sub": "fino al 6/12/2026 · circa",
+     "v": 342000000
+    }
+   ],
+   "frasi": [
+    "In una settimana: *56 milioni*",
+    "Quest'anno già *118,9 milioni*",
+    "In 12 mesi: *342 milioni*"
+   ],
+   "domanda": [
+    "A Natale la ascolti",
+    "o la *salti?*"
+   ],
+   "domanda2": "Scrivi PLAY o SKIP 👇",
+   "fonte": "VIBERATE, DATI SPOTIFY, VIA STACKER 15/12/2026 · STREAM DI ALL I WANT FOR CHRISTMAS IS YOU · DICEMBRE 2025: 213,8 MLN · 12 MESI E SETTIMANA 18-24/12/2025: CIFRE ARROTONDATE · TOTALE OLTRE 2,66 MLD AL 6/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Solo a dicembre 2025 All I Want for Christmas Is You di Mariah Carey ha fatto 213,8 milioni di stream su Spotify 🎄 In tutto ha superato i 2,66 miliardi. Negli ultimi 12 mesi circa 342 milioni, e l'87% è arrivato tra novembre e dicembre: d'estate fa circa 144 mila stream al giorno, a dicembre 6,9 milioni. Dati Viberate. A Natale la ascolti o la salti?",
+   "hashtag": "#natale #mariahcarey",
+   "copertina": [
+    "La canzone",
+    "di *Natale*"
+   ],
+   "copertina_numero": "2,66 MLD",
+   "argomento": "Musica",
+   "icona": "🎄",
+   "copertina_titolo": "La canzone di *Natale*"
   }
  ]
 }
