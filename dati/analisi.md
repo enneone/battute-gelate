@@ -761,3 +761,24 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - Spiegone tenuto fuori anche il 25/12 (ultima prova a 39): al suo posto il template `hype` (musica, nero), che ha la tenuta migliore fra i Reel di dati (45-52% oltre 3 s).
 - 25/12: pubblici diversi e un solo tema natalizio: prezzi (Istat, barre), pressa, tecnologia (AI, Italia ultima in UE: seguito con dati nuovi del Reel del 11/12), musica (Mariah Carey).
 - classifica3d: D63 al 18,6% oltre 3 s, la tenuta più bassa del giorno. Se anche D80 (24/12) e D83 (25/12) restano sotto il 25%, la classifica 3D va accorciata (6-8 voci) o sostituita con `asse`.
+
+## 20 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (6/12-19/12): mediana **120,5** visualizzazioni (contando i Reel a 0). Post del 19/12 letti dopo circa 12-21 ore.
+
+| Reel (19/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D64 laurea e stipendio (12:30) | asse | soldi e lavoro | 108 | 101 | 20,0% | 2,4 s | 0 |
+| P31 pressa (15:00, nero) | pressa | pressa | 121 | 114 | **61,9%** | **8,6 s** | 0 |
+| D65 priorità dei giovani (18:30) | barre | casa e giovani | **134** | 121 | 43,0% | 5,0 s | 0 |
+| D66 bomber Serie A (21:15, arancio) | countdown | calcio | 114 | 104 | 35,6% | 5,3 s | 0 |
+
+- D66 è il primo countdown uscito regolarmente dopo D52 e D60 (a 0): 114 visualizzazioni, nella media. Il problema delle due uscite a 0 non è nel template.
+- **Per template** (14 giorni, esclusi i Reel a 0): pressa 14 uscite, 110-155, >3 s 51-71%; asse e barre 100-134 (35-43%); classifica3d 99-124 (18-46%); countdown 1 valida (114); sfida e spiegone fuori dal piano.
+- **Per tema**: casa e giovani 108-134, cinema 99-123, gaming 61-129, soldi e lavoro 100-129, calcio 103-114, consumi 36-129.
+- Migliori: P28 pressa (155, 67,7%), freddo in casa del 5/12 (150, fuori dalla finestra da domani), P25 pressa (144). Peggiori (esclusi i 0): SP06 spese di Natale (39), D53 Switch 2 (68), D64 laurea (108 ma solo 20% oltre 3 s: gancio con percentuali, poco immediato).
+- Interazioni: ancora 0 condivisioni e salvataggi; nessun commento nuovo, nessuna proposta di oggetti per la pressa.
+
+### Decisioni (20/12)
+- Nessun template al doppio della mediana (241), nessun Reel sopra 3 volte (362), nessuno sotto la metà per 4 uscite di fila: il piano resta com'è.
+- Countdown di nuovo utilizzabile (D66 regolare). Spiegone ancora fuori: ultima uscita a 39, si riprova solo con un tema di cinema o gaming molto caldo.
+- 26/12 (Santo Stefano): un tema natalizio "leggero" che chiede commenti (regali sbagliati, barre), pressa, nascite Istat del 17/12 (punti, seguito con dati nuovi del Reel sulla fecondità del 9/12), spesa per la scuola in UE (asse, Italia terzultima).

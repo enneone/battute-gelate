@@ -10644,6 +10644,275 @@
    "argomento": "Musica",
    "icona": "🎄",
    "copertina_titolo": "La canzone di *Natale*"
+  },
+  {
+   "id": "D85-regali-sbagliati",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 140,
+   "kicker": "CHI HA FATTO IL REGALO NON GRADITO · % DI CHI NE HA RICEVUTO UNO",
+   "hook": [
+    "Il regalo sbagliato?",
+    "*Colpa degli amici*"
+   ],
+   "voci": [
+    {
+     "n": "Amici",
+     "v": 24
+    },
+    {
+     "n": "Partner",
+     "v": 21
+    },
+    {
+     "n": "Mamme e fratelli",
+     "v": 17
+    },
+    {
+     "n": "Zii",
+     "v": 12
+    },
+    {
+     "n": "Colleghi",
+     "v": 9
+    },
+    {
+     "n": "Cugini",
+     "v": 7
+    }
+   ],
+   "suffisso": "%",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "messaggio": "Il *44%* ne ha ricevuto almeno uno.",
+   "frasi": [
+    "Chi sbaglia di più il regalo",
+    "Primi gli amici: *24%*",
+    "Poi il partner: *21%*",
+    "Il *44%* ne ha ricevuto uno"
+   ],
+   "domanda": [
+    "Chi ti ha fatto",
+    "il regalo *peggiore?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "IPSOS DOXA PER EBAY, INDAGINE SUL REGIFTING, DICEMBRE 2025 · REGALI DEL NATALE PRECEDENTE · VIA TELEBORSA E TECHPRINCESS, 18/12/2025 · \"MAMME E FRATELLI\" COME NELL'INDAGINE",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Il 44% degli italiani ha ricevuto almeno un regalo di Natale non gradito 🎁 E a sbagliare sono soprattutto gli amici (24%) e il partner (21%), poi mamme e fratelli (17%). Zii al 12%, colleghi al 9%, cugini al 7%. Il 39% il regalo lo tiene, il 22% lo regala a qualcun altro, il 17% lo dimentica in un cassetto. Dati dell'ultima indagine Ipsos Doxa per eBay. Chi ti ha fatto il regalo peggiore?",
+   "hashtag": "#natale #regali",
+   "copertina": [
+    "Regalo sbagliato:",
+    "*colpa degli amici*"
+   ],
+   "copertina_numero": "44 %",
+   "argomento": "Regali",
+   "icona": "🎁",
+   "copertina_titolo": "Chi sbaglia *il regalo*",
+   "no_low": true
+  },
+  {
+   "id": "P38-pressa-santo-stefano",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 141,
+   "hook": [
+    "Santo Stefano:",
+    "chi *si salva?*"
+   ],
+   "oggetti": [
+    "uovo",
+    "pallina_natale",
+    "anguria",
+    "pallina",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Uovo, pallina dell'albero, anguria, pallina antistress… e il vecchio cellulare 💥 Su chi avevi scommesso? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Santo Stefano:",
+    "chi si salva?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi *si salva?*"
+  },
+  {
+   "id": "D86-nati-2025",
+   "template": "punti",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 142,
+   "kicker": "NATI IN ITALIA NEL 2025 · BILANCIO DEMOGRAFICO ISTAT",
+   "hook": [
+    "Nel 2025 sono nati",
+    "*355.772* bambini"
+   ],
+   "eroe": {
+    "v": 355772,
+    "unita_testo": "bambini nati",
+    "testo": "*355.772* nati, il 3,8% in meno del 2024."
+   },
+   "unita": 4000,
+   "leggenda": "BAMBINI",
+   "gruppi": [
+    {
+     "n": "Genitori stranieri",
+     "f": "🌍",
+     "v": 49002,
+     "col": "#F4F4F6",
+     "testo": "*49.002* da genitori stranieri."
+    },
+    {
+     "n": "Coppie miste",
+     "f": "💞",
+     "v": 31440,
+     "col": "#FF5B4A",
+     "testo": "*31.440* da coppie miste."
+    }
+   ],
+   "verdetto": "*1,14 figli* per donna: minimo storico.",
+   "classifica_titolo": "I decessi sono *quasi il doppio*",
+   "classifica": [
+    {
+     "n": "Decessi",
+     "f": "🕯️",
+     "v": 653950
+    },
+    {
+     "n": "Arrivi dall'estero",
+     "f": "✈️",
+     "v": 463178
+    },
+    {
+     "n": "Nati",
+     "f": "👶",
+     "v": 355772,
+     "me": true
+    },
+    {
+     "n": "Partenze per l'estero",
+     "f": "🧳",
+     "v": 159955
+    }
+   ],
+   "frasi": [
+    "*49 mila* da genitori stranieri",
+    "*31 mila* da coppie miste",
+    "*1,14 figli* per donna: record",
+    "I decessi: *quasi il doppio*"
+   ],
+   "domanda": [
+    "Quanti figli",
+    "vorresti *avere?*"
+   ],
+   "domanda2": "Scrivi il numero 👇",
+   "fonte": "ISTAT, BILANCIO DEMOGRAFICO 2025, 17/12/2026 · DATI AL 31/12/2025 · VIA L'ADIGE E SBIRCIALANOTIZIA, 17/12/2026 · ARRIVI E PARTENZE: ISCRIZIONI E CANCELLAZIONI ANAGRAFICHE CON L'ESTERO",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2025 in Italia sono nati 355.772 bambini, il 3,8% in meno del 2024 👶 I figli per donna scendono a 1,14, il minimo di sempre. I decessi sono stati 653.950, quasi il doppio, mentre dall'estero sono arrivate 463.178 persone e ne sono partite 159.955. Siamo 58.907.354, 36.110 in meno in un anno. Dati Istat. Quanti figli vorresti avere?",
+   "hashtag": "#istat #natalita",
+   "copertina": [
+    "Nati nel 2025:",
+    "*minimo storico*"
+   ],
+   "copertina_numero": "355.772",
+   "argomento": "Nascite",
+   "icona": "👶",
+   "copertina_titolo": "Nascite al *minimo storico*"
+  },
+  {
+   "id": "D87-spesa-istruzione-ue",
+   "template": "asse",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 143,
+   "kicker": "SPESA PUBBLICA PER L'ISTRUZIONE · % DEL PIL · 2024",
+   "hook": [
+    "Scuola: l'Italia spende",
+    "solo il *4% del Pil*"
+   ],
+   "min": 0,
+   "max": 8,
+   "passo": 2,
+   "unita": "% Pil",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Irlanda",
+     "f": "🇮🇪",
+     "v": 2.7
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 3.9
+    },
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 4.0
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 4.0,
+     "focus": true
+    },
+    {
+     "n": "Estonia",
+     "f": "🇪🇪",
+     "v": 6.3
+    },
+    {
+     "n": "Belgio",
+     "f": "🇧🇪",
+     "v": 6.3
+    },
+    {
+     "n": "Svezia",
+     "f": "🇸🇪",
+     "v": 7.2
+    }
+   ],
+   "media": {
+    "v": 4.9,
+    "label": "MEDIA UE"
+   },
+   "distacco_da": "Svezia",
+   "messaggio": "La Svezia spende *quasi il doppio*.",
+   "frasi": [
+    "Quanto si spende per la scuola",
+    "Italia: *4% del Pil*",
+    "Media UE: *4,9%*",
+    "La Svezia: *7,2%*"
+   ],
+   "domanda": [
+    "La scuola italiana",
+    "merita *più soldi?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, SPESA PER ISTRUZIONE IN % DEL PIL, 2024 · ELABORAZIONE OPENPOLIS E CON I BAMBINI · VIA NEWS ISTRUZIONE, 15/12/2026 · ALTRI PAESI UE TRA 4,0 E 6,3%",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2024 l'Italia ha speso per l'istruzione il 4% del Pil, contro una media UE del 4,9% 📚 Peggio di noi solo Grecia (3,9%) e Irlanda (2,7%), alla pari la Romania. In testa la Svezia con il 7,2%, poi Belgio ed Estonia con il 6,3%. E tra i 25-34enni i laureati sono il 31,1%, contro il 44,8% della media UE. Dati Eurostat elaborati da Openpolis. Secondo te la scuola merita più soldi?",
+   "hashtag": "#scuola #istruzione",
+   "copertina": [
+    "Scuola:",
+    "*4% del Pil*"
+   ],
+   "copertina_numero": "4,0 %",
+   "argomento": "Scuola",
+   "icona": "📚",
+   "copertina_titolo": "Quanto spendiamo *per la scuola*"
   }
  ]
 }
