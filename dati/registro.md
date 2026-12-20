@@ -379,3 +379,15 @@
   - 21:15 **D84 All I Want for Christmas** (hype, nero, pubblico musica): Viberate (dati Spotify) via Stacker 15/12/2026: 213,8 mln di stream a dicembre 2025, circa 56 mln nella settimana 18-24/12/2025, 118,9 mln dal 1/11 al 6/12/2026, circa 342 mln in 12 mesi (87% tra novembre e dicembre), totale oltre 2,66 mld.
 - Fonti lette senza esito: Brussels Times giocattoli (Eurostat 2024, nessun dato italiano), Euronews cioccolato (Italia senza valore), Fortune Italia e ANSA Coldiretti (pranzo 2019 / viaggi, già coperti da D76), Codacons via NewSicilia (solo totali), Teleborsa regali e ReportAziende (pochi dati confrontabili). Capitalist ed eventi.news non raggiungibili.
 - Calendario pieno fino al 25/12 (4 Reel al giorno). Prossimo rifornimento: dal 26/12.
+
+## 20/12/2026 (controllo automatico del mattino)
+- Post del 19/12 (laurea e stipendio, pressa, priorità dei giovani, bomber Serie A) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 120,5. Migliore del 19/12: D65 priorità dei giovani 134 (43% oltre 3 s); P31 pressa 121 con la tenuta più alta (61,9%). D64 laurea 108, solo 20% oltre 3 s.
+- Cambiato in base ai dati: nessuna soglia superata, piano invariato. Countdown di nuovo utilizzabile (D66 regolare a 114 dopo le due uscite a 0); spiegone ancora fuori.
+- Programmati il 26/12 (video dal commit 0d57189):
+  - 12:30 **D85 chi sbaglia il regalo** (barre, carta, pubblico consumi): Ipsos Doxa per eBay, dicembre 2025, via Teleborsa e TechPrincess 18/12/2025: amici 24%, partner 21%, mamme e fratelli 17%, zii 12%, colleghi 9%, cugini 7%; 44% ha ricevuto almeno un regalo non gradito.
+  - 15:00 **P38 pressa** "Santo Stefano: chi si salva?" (nero): uovo, pallina dell'albero, anguria, pallina antistress, cellulare.
+  - 18:30 **D86 nati nel 2025** (punti, carta, pubblico famiglia e società): Istat, bilancio demografico 2025, 17/12/2026, via L'Adige e Sbircialanotizia: 355.772 nati (-3,8%), 49.002 da genitori stranieri, 31.440 da coppie miste, 1,14 figli per donna; decessi 653.950, iscrizioni dall'estero 463.178, cancellazioni 159.955.
+  - 21:15 **D87 spesa per l'istruzione in UE** (asse, arancio, pubblico scuola e lavoro): Eurostat 2024 elaborato da Openpolis e Con i Bambini, via News Istruzione 15/12/2026: Irlanda 2,7% del Pil, Grecia 3,9, Romania e Italia 4,0, media UE 4,9, Estonia e Belgio 6,3, Svezia 7,2.
+- Fonti lette senza esito: Forbes Spotify Wrapped Italia (solo posizioni, nessun numero), Circana via QuiFinanza (classifica USA senza importi), Alinea via Multiplayer e Instant Gaming (stime Steam incoerenti tra loro), Istat e Idealista nomi dei neonati (solo top 5 senza numeri), Sanremo ascolti (cifre diverse tra le fonti), Confcommercio saldi 2027 (pagina con date incoerenti). Money.it non raggiungibile.
+- Calendario pieno fino al 26/12 (4 Reel al giorno). Prossimo rifornimento: dal 27/12.
