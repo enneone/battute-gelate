@@ -782,3 +782,28 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - Nessun template al doppio della mediana (241), nessun Reel sopra 3 volte (362), nessuno sotto la metà per 4 uscite di fila: il piano resta com'è.
 - Countdown di nuovo utilizzabile (D66 regolare). Spiegone ancora fuori: ultima uscita a 39, si riprova solo con un tema di cinema o gaming molto caldo.
 - 26/12 (Santo Stefano): un tema natalizio "leggero" che chiede commenti (regali sbagliati, barre), pressa, nascite Istat del 17/12 (punti, seguito con dati nuovi del Reel sulla fecondità del 9/12), spesa per la scuola in UE (asse, Italia terzultima).
+
+## 21 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (7/12-20/12): mediana **119,5** visualizzazioni (contando i Reel a 0). Post del 20/12 letti dopo circa 13-22 ore.
+
+| Reel (20/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D67 ortaggi e pranzo di Natale (12:30) | barre | cibo e prezzi | 98 | 91 | 28,9% | 2,9 s | 0 |
+| P32 pressa (15:00, nero) | pressa | pressa | **128** | 114 | **55,5%** | **8,6 s** | 0 |
+| D68 record Game Awards (18:30) | barre | gaming | 109 | 99 | 24,8% | 2,6 s | 0 |
+| D73 prezzi Netflix (21:15, arancio) | asse | TV | 0 | 0 | – | – | 0 |
+
+- D73 a 0 dopo 13 ore: come altri Reel delle 21:15 letti presto, da ricontrollare domani.
+- Aggiornati: D65 priorità dei giovani 139 (era 134), D66 bomber 115, P31 121.
+- **Pressa** (14 uscite): media 130 visualizzazioni, 60,1% oltre 3 s, 8,9 s di tempo medio. **Reel di dati** (37 uscite valide): media 112, 33,8% oltre 3 s, 4,5 s.
+- **Per template** (esclusi i Reel a 0): pressa 110-155; asse e barre 98-139 (25-43%); hype 124-139 (46-52%, la tenuta migliore fra i dati); classifica3d 99-124; countdown 1 valida (115); sfida e spiegone fuori dal piano.
+- **Per tema**: casa e giovani 108-139, gaming 61-139, cinema 99-123, soldi e lavoro 100-129, calcio 103-120, cibo e consumi 36-129.
+- Migliori: P28 pressa (155, 67,7%), D65 priorità dei giovani (139, 43,1%), PS5 100 milioni (hype, 139, 46%). Peggiori (esclusi i 0): SP06 spese di Natale (39), D53 Mario Kart (68), D67 ortaggi (98, 2,9 s: gancio con una percentuale, primo fotogramma senza grafico).
+- Le due barre del 20/12 hanno tempi medi sotto i 3 s: le classifiche lunghe di sole percentuali trattengono poco. Interazioni: ancora 0 condivisioni e salvataggi; nessun commento nuovo.
+
+### Decisioni (21/12)
+- Nessun template al doppio della mediana (239), nessun Reel sopra 3 volte (359), nessuno sotto la metà (60) per 4 uscite di fila: il piano resta com'è.
+- Spiegone e sfida ancora fuori. L'`hype` resta il formato dati con la tenuta migliore: alle 21:15 del 27/12 il debutto mondiale di Avengers: Doomsday (seguito con dati veri di D42, che era una previsione).
+- Barre solo corte (4-6 voci) e con un gancio numerico grande; per il tennis un `countdown` (ultima uscita regolare).
+- 27/12: cibo e bevande (spumante, barre corte), pressa P39 con sequenza nuova (lattina, uovo, budino, pallina dell'albero), sport/tennis (countdown ATP: Zverev n.1, Sinner 2°), cinema (hype).
+- Corretto il template `countdown`: i punteggi a 4 cifre ora hanno il punto delle migliaia (prima "3300" accanto a "10.350").

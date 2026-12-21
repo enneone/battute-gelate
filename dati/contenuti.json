@@ -10913,6 +10913,250 @@
    "argomento": "Scuola",
    "icona": "📚",
    "copertina_titolo": "Quanto spendiamo *per la scuola*"
+  },
+  {
+   "id": "D88-spumante-feste",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 142,
+   "kicker": "SPUMANTI ITALIANI · MILIONI DI BOTTIGLIE PRODOTTE NEL 2025",
+   "hook": [
+    "Per le feste:",
+    "*373 milioni* di bottiglie"
+   ],
+   "voci": [
+    {
+     "n": "Prosecco",
+     "v": 705
+    },
+    {
+     "n": "Asti",
+     "v": 53.8
+    },
+    {
+     "n": "Franciacorta",
+     "v": 20.3
+    },
+    {
+     "n": "Trento",
+     "v": 13.3
+    }
+   ],
+   "suffisso": " mln",
+   "dec": 1,
+   "evidenzia_top": 1,
+   "no_low": true,
+   "messaggio": "Per le feste *500 tappi* al secondo.",
+   "frasi": [
+    "Gli spumanti italiani più prodotti",
+    "Il Prosecco: *705 milioni*",
+    "Due bottiglie *su tre*",
+    "Per le feste *500 al secondo*"
+   ],
+   "domanda": [
+    "A Capodanno",
+    "*cosa stappi?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "UNIONE ITALIANA VINI, OSSERVATORIO DEL VINO, STIME DEL 18/12/2026 · PRODUZIONE 2025 (PROSECCO OLTRE 705 MLN) · 373 MLN DI BOTTIGLIE STAPPATE NEL MONDO TRA VIGILIA E CAPODANNO (STIMA) · VIA WINE MERIDIAN E TASTING LIFE",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Tra la Vigilia e Capodanno nel mondo si stapperanno circa 373 milioni di bottiglie di spumante italiano, il 4,2% in più dell'anno scorso 🥂 Quasi 500 tappi al secondo. Il re è il Prosecco: oltre 705 milioni di bottiglie prodotte nel 2025, due su tre. Poi Asti (53,8 milioni), Franciacorta (20,3) e Trento (13,3). Stime dell'Osservatorio di Unione Italiana Vini. A Capodanno cosa stappi?",
+   "hashtag": "#capodanno #prosecco",
+   "copertina": [
+    "Le bollicine",
+    "delle *feste*"
+   ],
+   "copertina_numero": "373 MLN",
+   "argomento": "Spumante",
+   "icona": "🥂",
+   "copertina_titolo": "Le bollicine *delle feste*"
+  },
+  {
+   "id": "P39-pressa-ultima-domenica",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 143,
+   "hook": [
+    "Ultima domenica:",
+    "chi *resiste?*"
+   ],
+   "oggetti": [
+    "lattina",
+    "uovo",
+    "budino",
+    "pallina_natale",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Lattina, uovo, budino, pallina dell'albero… e il vecchio cellulare 💥 Chi pensavi che resistesse? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Ultima domenica:",
+    "chi resiste?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi *resiste?*"
+  },
+  {
+   "id": "D89-ranking-atp-2026",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 144,
+   "kicker": "TENNIS · CLASSIFICA ATP DI FINE 2026 · PUNTI",
+   "hook": [
+    "Il numero 1 del 2026?",
+    "*Non è Sinner*"
+   ],
+   "voci": [
+    {
+     "n": "Zverev",
+     "s": "Germania",
+     "v": 10350
+    },
+    {
+     "n": "Sinner",
+     "s": "Italia",
+     "v": 7950
+    },
+    {
+     "n": "Alcaraz",
+     "s": "Spagna",
+     "v": 7600
+    },
+    {
+     "n": "Shelton",
+     "s": "USA",
+     "v": 5570
+    },
+    {
+     "n": "Medvedev",
+     "s": "Russia",
+     "v": 4220
+    },
+    {
+     "n": "Fils",
+     "s": "Francia",
+     "v": 3825
+    },
+    {
+     "n": "Cobolli",
+     "s": "Italia",
+     "v": 3680
+    },
+    {
+     "n": "Tiafoe",
+     "s": "USA",
+     "v": 3590
+    },
+    {
+     "n": "Fritz",
+     "s": "USA",
+     "v": 3300
+    },
+    {
+     "n": "Jodar",
+     "s": "Spagna",
+     "v": 3234
+    }
+   ],
+   "suffisso": " pt",
+   "dec": 0,
+   "nota": "Darderi *21°*, Musetti 27°.",
+   "frasi": [
+    "La classifica di fine anno",
+    "Cobolli settimo: *3.680 punti*",
+    "Sinner secondo, *fermo da luglio*",
+    "Primo *Zverev*: 10.350 punti"
+   ],
+   "frasi_at": [
+    9,
+    7,
+    2,
+    "fine"
+   ],
+   "domanda": [
+    "Nel 2027 Sinner",
+    "torna *numero 1?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "ATP, CLASSIFICA DEL 14/12/2026 (FINE STAGIONE) · VIA OA SPORT, 14/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Il 2026 del tennis si chiude con Alexander Zverev numero 1 al mondo: 10.350 punti 🎾 Jannik Sinner è secondo con 7.950, nonostante l'infortunio al ginocchio che lo tiene fermo da luglio. Terzo Alcaraz con 7.600. In top 10 anche Flavio Cobolli, settimo con 3.680 punti; Darderi è 21°, Musetti 27°. Classifica ATP di fine stagione. Nel 2027 Sinner torna numero 1?",
+   "hashtag": "#tennis #sinner",
+   "copertina": [
+    "Tennis:",
+    "*il n.1* del 2026"
+   ],
+   "copertina_numero": "10.350 PT",
+   "argomento": "Tennis",
+   "icona": "🎾",
+   "copertina_titolo": "Il numero 1 *del 2026*"
+  },
+  {
+   "id": "D90-doomsday-debutto-mondiale",
+   "template": "hype",
+   "numero": 145,
+   "fps": 60,
+   "tema": "nero",
+   "persone": false,
+   "kicker": "PRIMO WEEKEND NEL MONDO · STIME",
+   "titolo": "DOOMSDAY",
+   "valore": 975000000,
+   "etichetta": "incassati *al debutto*",
+   "confronti": [
+    {
+     "n": "Star Wars",
+     "sub": "Episodio VII · 2015",
+     "v": 529000000
+    },
+    {
+     "n": "Brand New Day",
+     "sub": "Spider-Man · 2026",
+     "v": 932000000
+    },
+    {
+     "n": "Endgame",
+     "sub": "Record · 2019",
+     "v": 1220000000
+    }
+   ],
+   "frasi": [
+    "Star Wars nel 2015: *529 milioni*",
+    "Spider-Man quest'anno: *932*",
+    "Il record resta *Endgame*"
+   ],
+   "domanda": [
+    "L'hai già visto",
+    "*al cinema?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "DEADLINE E THEWRAP, STIME DEL 20/12/2026: 975 MLN $ NEL MONDO NEL PRIMO WEEKEND (ESTERO DAL 16/12) · RECORD DI APERTURA MONDIALE (DEADLINE): ENDGAME 1,22 MLD $, SPIDER-MAN: BRAND NEW DAY 932 MLN $, IL RISVEGLIO DELLA FORZA 529 MLN $",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Avengers: Doomsday ha incassato circa 975 milioni di dollari nel mondo al primo weekend: il secondo debutto di sempre 🎬 Ha superato Spider-Man: Brand New Day (932 milioni) e Star Wars: Il risveglio della Forza (529), ma il record resta di Avengers: Endgame con 1,22 miliardi. In Nord America circa 365 milioni, un altro record. Stime Deadline e TheWrap. L'hai già visto al cinema?",
+   "hashtag": "#avengers #marvel",
+   "copertina": [
+    "Doomsday:",
+    "il *secondo*",
+    "debutto",
+    "di sempre"
+   ],
+   "copertina_numero": "975 MLN $",
+   "copertina_tema": "vice",
+   "argomento": "Avengers",
+   "icona": "🎬",
+   "copertina_titolo": "Il secondo debutto *di sempre*"
   }
  ]
 }
