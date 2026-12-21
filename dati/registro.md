@@ -391,3 +391,15 @@
   - 21:15 **D87 spesa per l'istruzione in UE** (asse, arancio, pubblico scuola e lavoro): Eurostat 2024 elaborato da Openpolis e Con i Bambini, via News Istruzione 15/12/2026: Irlanda 2,7% del Pil, Grecia 3,9, Romania e Italia 4,0, media UE 4,9, Estonia e Belgio 6,3, Svezia 7,2.
 - Fonti lette senza esito: Forbes Spotify Wrapped Italia (solo posizioni, nessun numero), Circana via QuiFinanza (classifica USA senza importi), Alinea via Multiplayer e Instant Gaming (stime Steam incoerenti tra loro), Istat e Idealista nomi dei neonati (solo top 5 senza numeri), Sanremo ascolti (cifre diverse tra le fonti), Confcommercio saldi 2027 (pagina con date incoerenti). Money.it non raggiungibile.
 - Calendario pieno fino al 26/12 (4 Reel al giorno). Prossimo rifornimento: dal 27/12.
+
+## 21/12/2026 (controllo automatico del mattino)
+- Post del 20/12 (ortaggi e pranzo di Natale, pressa, record Game Awards, prezzi Netflix) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 119,5. Migliore del 20/12: P32 pressa 128 (55,5% oltre 3 s, 8,6 s). D67 ortaggi 98 e D68 Game Awards 109, entrambe sotto i 3 s di tempo medio. D73 Netflix a 0 dopo 13 ore (lettura presto, da ricontrollare).
+- Cambiato in base ai dati: nessuna soglia superata, piano invariato. Barre solo corte; alle 21:15 un `hype` (la tenuta migliore fra i Reel di dati). Corretto il `countdown`: punto delle migliaia anche sui numeri a 4 cifre.
+- Programmati il 27/12 (video dal commit 8d93712):
+  - 12:30 **D88 spumante delle feste** (barre, carta, pubblico cibo e bevande): UIV, Osservatorio del vino, 18/12/2026, via Wine Meridian e Tasting Life: 373 mln di bottiglie stappate nel mondo tra Vigilia e Capodanno (+4,2%, quasi 500 al secondo); produzione 2025 Prosecco oltre 705 mln, Asti 53,8, Franciacorta 20,3, Trento 13,3.
+  - 15:00 **P39 pressa** "Ultima domenica: chi resiste?" (nero): lattina, uovo, budino, pallina dell'albero, cellulare.
+  - 18:30 **D89 ranking ATP di fine 2026** (countdown, carta, pubblico sport/tennis): ATP al 14/12/2026 via OA Sport: Zverev 10.350, Sinner 7.950, Alcaraz 7.600, Shelton 5.570, Medvedev 4.220, Fils 3.825, Cobolli 3.680, Tiafoe 3.590, Fritz 3.300, Jodar 3.234; Darderi 21°, Musetti 27°.
+  - 21:15 **D90 Doomsday debutto mondiale** (hype, nero, pubblico cinema): Deadline (19/12) e TheWrap (20/12), stime: 975 mln $ nel mondo al primo weekend, secondo di sempre; record Endgame 1,22 mld $, Spider-Man: Brand New Day 932 mln $, Il risveglio della Forza 529 mln $; Nord America circa 365 mln $.
+- Fonti lette senza esito: Agimeg e Il Giorno (Lotteria Italia: solo 4 regioni con numeri, edizione precedente), Dellevittorie (Housing in Europe: troppi dati mancanti), Il Mondo del Lavoro (ferie in UE: fonti deboli e incomplete), SpazioGames e Tuttotek (Steam: già coperto da D34), Okviaggi (Capodanno: prezzi non confrontabili), Istat Statreport ICT (solo imprese). Variety non raggiungibile.
+- Calendario pieno fino al 27/12 (4 Reel al giorno). Prossimo rifornimento: dal 28/12.
