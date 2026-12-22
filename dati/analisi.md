@@ -807,3 +807,26 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - Barre solo corte (4-6 voci) e con un gancio numerico grande; per il tennis un `countdown` (ultima uscita regolare).
 - 27/12: cibo e bevande (spumante, barre corte), pressa P39 con sequenza nuova (lattina, uovo, budino, pallina dell'albero), sport/tennis (countdown ATP: Zverev n.1, Sinner 2°), cinema (hype).
 - Corretto il template `countdown`: i punteggi a 4 cifre ora hanno il punto delle migliaia (prima "3300" accanto a "10.350").
+
+## 22 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (8/12-21/12): mediana **119,5** visualizzazioni (contando i Reel a 0). Post del 21/12 letti dopo circa 13-22 ore.
+
+| Reel (21/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D69 Una poltrona per due (12:30) | asse | TV | 112 | 101 | 48,5% | 4,3 s | 0 |
+| P33 pressa (15:00, nero) | pressa | pressa | **135** | 120 | **67,8%** | **10,4 s** | 0 |
+| D70 Supercoppa (18:30) | barre | calcio | 114 | 108 | 30,2% | 3,8 s | 0 |
+| D74 Doomsday primo giorno in Italia (21:15, arancio) | classifica3d | cinema | 116 | 105 | 24,0% | 4,8 s | 0 |
+
+- D73 Netflix (20/12) ancora a 0 dopo 37 ore, ma in Metricool risulta pubblicato: lettura mancante come per D52, D60 e la sfida dell'8/12, non un errore di pubblicazione.
+- **Pressa** (ultima settimana, 15-21/12): 121-155 visualizzazioni, 52-68% oltre 3 s, 6,9-10,5 s di tempo medio. **Reel di dati** nella stessa settimana (esclusi i 0): 39-139, 16-49% oltre 3 s, 2,4-5,4 s.
+- **Per template** (ultime uscite): asse D69 112 con 48,5% (la tenuta migliore di un asse), D64 108 con 20%; barre D65 139, D70 114, D67 110, D68 109 (25-43%); classifica3d D74 116 al 24%; hype Marvel del 18/12 105 al 18,6%; countdown D66 115.
+- **Per tema**: casa e giovani 119-139, TV 112, calcio 114-116, cinema 105-116, gaming 68-115, cibo e consumi 39-125.
+- Migliori: P28 pressa (155, 67,7%), D65 priorità dei giovani (139, 43,1%), P33 pressa (135, 67,8%), D69 Una poltrona per due (112 ma 48,5% oltre 3 s: gancio con un rito conosciuto da tutti). Peggiori (esclusi i 0): SP06 spese di Natale (39), Mario Kart (68), D74 Doomsday Italia (116 ma 24%: classifica 3D con apertura lenta, terzo Reel su Doomsday in una settimana; anche l'`hype` Marvel del 18/12 si è fermato al 18,6%).
+- Interazioni: 0 condivisioni e salvataggi, 1 commento sulla pressa del 18/12; nessuna proposta di oggetti.
+
+### Decisioni (22/12)
+- Nessun template al doppio della mediana (239), nessun Reel sopra 3 volte (358,5), nessuno sotto la metà (60) per 4 uscite di fila: il piano resta com'è.
+- classifica3d: D74 al 24% è la terza uscita sotto il 25% (D63, D74). Fino a nuova prova la uso solo per classifiche corte; nel 28/12 nessuna classifica 3D.
+- Basta Doomsday per qualche giorno (già 21/12 e 27/12). Spiegone e sfida ancora fuori.
+- 28/12: consumi (durata dei saldi per regione, barre corte), pressa P40 con apertura che si rompe (pomodoro), lavoro (posti vacanti Eurostat, asse con Italia sotto la media), calcio alle 21:15 (countdown dei punti nell'anno solare 2026: Como secondo, gancio a sorpresa).

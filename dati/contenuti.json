@@ -11157,6 +11157,287 @@
    "argomento": "Avengers",
    "icona": "🎬",
    "copertina_titolo": "Il secondo debutto *di sempre*"
+  },
+  {
+   "id": "D91-durata-saldi-2027",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 146,
+   "kicker": "SALDI INVERNALI 2027 · DURATA IN GIORNI · CALENDARI REGIONALI",
+   "hook": [
+    "Saldi: in Friuli",
+    "durano *86 giorni*"
+   ],
+   "voci": [
+    {
+     "n": "Friuli V. G.",
+     "v": 86
+    },
+    {
+     "n": "Sicilia",
+     "v": 70
+    },
+    {
+     "n": "Lazio",
+     "v": 56
+    },
+    {
+     "n": "Veneto",
+     "v": 55
+    },
+    {
+     "n": "Liguria",
+     "v": 45
+    },
+    {
+     "n": "Alto Adige",
+     "v": 29
+    }
+   ],
+   "suffisso": " giorni",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "messaggio": "In Friuli *quasi il triplo* dell'Alto Adige.",
+   "frasi": [
+    "Quanto durano i saldi invernali",
+    "Friuli Venezia Giulia: *86 giorni*",
+    "Alto Adige: *solo 29*",
+    "Si parte quasi ovunque *il 5 gennaio*"
+   ],
+   "domanda": [
+    "Ai saldi",
+    "*compri o resisti?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "CALENDARI REGIONALI SALDI INVERNALI 2027 VIA MONEY.IT (30/11/2026) E DILEI (17/12/2026) · GIORNI DAL 5 GENNAIO ALLA FINE (FVG 31/3, SICILIA 15/3, LAZIO 1/3, VENETO 28/2, LIGURIA 18/2, ALTO ADIGE 2/2 NELLA MAGGIOR PARTE DEI COMUNI)",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "I saldi invernali partono il 5 gennaio quasi in tutta Italia, ma non durano ovunque uguale 🛍️ In Friuli Venezia Giulia vanno avanti fino al 31 marzo: 86 giorni. In Sicilia 70, nel Lazio 56, in Veneto e Puglia 55, in Liguria 45. In Alto Adige, nella maggior parte dei comuni, finiscono il 2 febbraio: solo 29 giorni. In Valle d'Aosta si parte già il 2 gennaio. Calendari regionali. Ai saldi compri o resisti?",
+   "hashtag": "#saldi #shopping",
+   "copertina": [
+    "Saldi:",
+    "quanto durano"
+   ],
+   "copertina_numero": "86 GIORNI",
+   "argomento": "Saldi",
+   "icona": "🛍️",
+   "copertina_titolo": "Quanto durano *i saldi*"
+  },
+  {
+   "id": "P40-pressa-chi-si-rompe",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 147,
+   "hook": [
+    "Lunedì:",
+    "chi *cede prima?*"
+   ],
+   "oggetti": [
+    "pomodoro",
+    "lattina",
+    "pallina",
+    "telefono",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Pomodoro, lattina, pallina antistress, smartphone… e il vecchio cellulare 💥 Chi pensavi che cedesse per primo? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Chi cede",
+    "per primo?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi *cede per primo?*"
+  },
+  {
+   "id": "D92-posti-vacanti-ue",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 148,
+   "kicker": "POSTI DI LAVORO VACANTI · % SUL TOTALE · 3° TRIMESTRE 2026",
+   "hook": [
+    "Lavoro: in Olanda",
+    "*4 posti su 100* sono vuoti"
+   ],
+   "min": 0,
+   "max": 4.5,
+   "passo": 1,
+   "unita": "%",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 0.5
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 0.9
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 1.4,
+     "focus": true
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 2.2
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 2.3
+    },
+    {
+     "n": "Austria",
+     "f": "🇦🇹",
+     "v": 2.8
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 4.0
+    }
+   ],
+   "media": {
+    "v": 1.9,
+    "label": "MEDIA UE"
+   },
+   "distacco_da": "Paesi Bassi",
+   "messaggio": "In Olanda *quasi il triplo*.",
+   "frasi": [
+    "I posti di lavoro scoperti",
+    "Italia: *1,4%*",
+    "Media UE: *1,9%*",
+    "Paesi Bassi: *4%*"
+   ],
+   "domanda": [
+    "Nel tuo settore",
+    "*mancano persone?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, TASSO DI POSTI VACANTI, 3° TRIMESTRE 2026 (COMUNICATO DEL 16/12/2026) · ITALIA DATO PROVVISORIO · VIA ORIZZONTE SCUOLA (19/12/2026) E CYPRUS MAIL (16/12/2026)",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel terzo trimestre 2026 in Italia l'1,4% dei posti di lavoro era vacante, cioè cercava qualcuno e non l'aveva ancora trovato 💼 La media UE è 1,9%, la Germania è al 2,3%, l'Austria al 2,8%. In testa i Paesi Bassi con il 4%, quasi il triplo di noi. Più in basso la Spagna (0,9%) e la Romania (0,5%). Dati Eurostat, Italia provvisorio. Nel tuo settore mancano persone?",
+   "hashtag": "#lavoro #europa",
+   "copertina": [
+    "Posti",
+    "vacanti"
+   ],
+   "copertina_numero": "1,4 %",
+   "argomento": "Lavoro",
+   "icona": "💼",
+   "copertina_titolo": "I posti di lavoro *scoperti*"
+  },
+  {
+   "id": "D93-serie-a-punti-2026",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 149,
+   "kicker": "SERIE A · PUNTI NELL'ANNO SOLARE 2026 · AL 20/12",
+   "hook": [
+    "Punti in tutto il 2026:",
+    "*il Como è secondo*"
+   ],
+   "voci": [
+    {
+     "n": "Inter",
+     "s": "38 partite",
+     "v": 88
+    },
+    {
+     "n": "Como",
+     "s": "38 partite",
+     "v": 77
+    },
+    {
+     "n": "Roma",
+     "s": "37 partite",
+     "v": 73
+    },
+    {
+     "n": "Lazio",
+     "s": "37 partite",
+     "v": 72
+    },
+    {
+     "n": "Milan",
+     "s": "38 partite",
+     "v": 70
+    },
+    {
+     "n": "Juventus",
+     "s": "37 partite",
+     "v": 64
+    },
+    {
+     "n": "Napoli",
+     "s": "38 partite",
+     "v": 63
+    },
+    {
+     "n": "Atalanta",
+     "s": "37 partite",
+     "v": 60
+    },
+    {
+     "n": "Bologna",
+     "s": "38 partite",
+     "v": 55
+    },
+    {
+     "n": "Fiorentina",
+     "s": "37 partite",
+     "v": 45
+    }
+   ],
+   "suffisso": " pt",
+   "dec": 0,
+   "nota": "Poi Torino e Genoa *a 44*.",
+   "frasi": [
+    "I punti fatti in tutto il 2026",
+    "Juventus solo sesta: *64 punti*",
+    "Como secondo: *77 punti*",
+    "Prima l'Inter: *88 punti*"
+   ],
+   "frasi_at": [
+    9,
+    6,
+    2,
+    "fine"
+   ],
+   "domanda": [
+    "La tua squadra",
+    "*com'è andata?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "PUNTI IN SERIE A NELL'ANNO SOLARE 2026 (FINE 2025/26 E INIZIO 2026/27), PARTITE FINO AL 20/12/2026 · VIA TUTTOMERCATOWEB, 20/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Se contiamo solo le partite giocate nel 2026, tra fine della scorsa stagione e inizio di questa, la Serie A ha un secondo posto a sorpresa: il Como, con 77 punti ⚽ Davanti c'è solo l'Inter con 88. Poi Roma (73), Lazio (72) e Milan (70). La Juventus è sesta con 64, il Napoli settimo con 63. Partite fino al 20 dicembre, dati Tuttomercatoweb. La tua squadra com'è andata nel 2026?",
+   "hashtag": "#seriea #calcio",
+   "copertina": [
+    "Serie A",
+    "nel 2026"
+   ],
+   "copertina_numero": "88 PT",
+   "argomento": "Serie A",
+   "icona": "⚽",
+   "copertina_titolo": "La Serie A *del 2026*"
   }
  ]
 }
