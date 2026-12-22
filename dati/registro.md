@@ -403,3 +403,15 @@
   - 21:15 **D90 Doomsday debutto mondiale** (hype, nero, pubblico cinema): Deadline (19/12) e TheWrap (20/12), stime: 975 mln $ nel mondo al primo weekend, secondo di sempre; record Endgame 1,22 mld $, Spider-Man: Brand New Day 932 mln $, Il risveglio della Forza 529 mln $; Nord America circa 365 mln $.
 - Fonti lette senza esito: Agimeg e Il Giorno (Lotteria Italia: solo 4 regioni con numeri, edizione precedente), Dellevittorie (Housing in Europe: troppi dati mancanti), Il Mondo del Lavoro (ferie in UE: fonti deboli e incomplete), SpazioGames e Tuttotek (Steam: già coperto da D34), Okviaggi (Capodanno: prezzi non confrontabili), Istat Statreport ICT (solo imprese). Variety non raggiungibile.
 - Calendario pieno fino al 27/12 (4 Reel al giorno). Prossimo rifornimento: dal 28/12.
+
+## 22/12/2026 (controllo automatico del mattino)
+- Post del 21/12 (Una poltrona per due, pressa, Supercoppa, Doomsday primo giorno in Italia) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione. D73 Netflix (20/12) risulta pubblicato ma ancora a 0 nelle statistiche: lettura mancante, non un errore.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 119,5. Migliore del 21/12: P33 pressa 135 (67,8% oltre 3 s, 10,4 s). D69 Una poltrona per due 112 con 48,5%; D74 Doomsday Italia 116 ma solo 24% (classifica 3D).
+- Cambiato in base ai dati: nessuna soglia superata, piano invariato. Niente classifica 3D e niente Doomsday il 28/12; pressa con apertura che si rompe; gancio a sorpresa (Como secondo) nel Reel delle 21:15.
+- Programmati il 28/12 (video dal commit cc0bcc5):
+  - 12:30 **D91 durata dei saldi** (barre, carta, pubblico consumi): calendari regionali saldi invernali 2027 via Money.it (30/11/2026) e DiLei (17/12/2026), giorni dal 5 gennaio: Friuli V. G. 86 (fino al 31/3), Sicilia 70, Lazio 56, Veneto 55, Liguria 45, Alto Adige 29 (fino al 2/2 nella maggior parte dei comuni).
+  - 15:00 **P40 pressa** "Lunedì: chi cede prima?" (nero): pomodoro, lattina, pallina antistress, smartphone, cellulare.
+  - 18:30 **D92 posti di lavoro vacanti** (asse, carta, pubblico lavoro): Eurostat, 3° trimestre 2026, comunicato del 16/12/2026, via Orizzonte Scuola (19/12) e Cyprus Mail (16/12): Paesi Bassi 4,0%, Austria 2,8, Germania 2,3, Francia 2,2, media UE 1,9, Italia 1,4 (provvisorio), Spagna 0,9, Romania 0,5.
+  - 21:15 **D93 Serie A nell'anno solare 2026** (countdown, arancio, pubblico calcio): Tuttomercatoweb 20/12/2026, punti nelle partite giocate nel 2026: Inter 88, Como 77, Roma 73, Lazio 72, Milan 70, Juventus 64, Napoli 63, Atalanta 60, Bologna 55, Fiorentina 45.
+- Fonti lette senza esito: Brussels Times costi della casa (Italia assente), Tom's Hardware Steam (articolo del 2021), Teleborsa/Facile.it e ItaliaOggi viaggi di Natale (già coperti dal 23/12). Lotteria Italia scartata (tema di gioco d'azzardo).
+- Calendario pieno fino al 28/12 (4 Reel al giorno). Prossimo rifornimento: dal 29/12.
