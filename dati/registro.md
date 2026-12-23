@@ -415,3 +415,15 @@
   - 21:15 **D93 Serie A nell'anno solare 2026** (countdown, arancio, pubblico calcio): Tuttomercatoweb 20/12/2026, punti nelle partite giocate nel 2026: Inter 88, Como 77, Roma 73, Lazio 72, Milan 70, Juventus 64, Napoli 63, Atalanta 60, Bologna 55, Fiorentina 45.
 - Fonti lette senza esito: Brussels Times costi della casa (Italia assente), Tom's Hardware Steam (articolo del 2021), Teleborsa/Facile.it e ItaliaOggi viaggi di Natale (già coperti dal 23/12). Lotteria Italia scartata (tema di gioco d'azzardo).
 - Calendario pieno fino al 28/12 (4 Reel al giorno). Prossimo rifornimento: dal 29/12.
+
+## 23/12/2026 (controllo automatico del mattino)
+- Post del 22/12 (caregiver in UE, pressa, stipendi in UE, skipass) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione. D73 Netflix (20/12) ancora a 0 nelle statistiche ma pubblicato: lettura mancante.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 119. Migliore del 22/12: D72 stipendi UE 131 (asse); P34 pressa 118 con la tenuta più alta (68,2% oltre 3 s, 8,1 s).
+- Cambiato in base ai dati: nessuna soglia superata, piano invariato (spiegone e sfida ancora fuori). Casa e giovani resta il tema dati più stabile: torna alle 12:30. Corretto il template `asse`: tacche della scala con la virgola decimale.
+- Programmati il 29/12 (video dal commit cc5f64e):
+  - 12:30 **D94 quanta casa con 200 mila euro** (barre, carta, pubblico casa): elaborazione su Idealista, prezzi case usate 3° trimestre 2026 (2/10/2026): Milano 5.659 €/m² → 35 m², Firenze 4.800 → 42, Roma 3.810 → 52, media Italia 2.031 → 98, Reggio Calabria 778 → 257, Caltanissetta 639 → 313.
+  - 15:00 **P41 pressa** "Martedì: chi arriva in fondo?" (nero): smartphone, budino, anguria, pallina antistress, cellulare.
+  - 18:30 **D95 film più visti della stagione** (punti, carta, pubblico cinema): Cinetel 1/11/2025-31/10/2026 via QN 1/12/2026 (Biglietto d'oro Anec): Buen Camino 9.567.442, Odissea 7.021.819, Spider-Man: Brand New Day 4.804.979, Oi vita mia 1.202.513, La grazia 1.056.399.
+  - 21:15 **D96 novembre sopra 2 gradi** (asse, arancio, pubblico ambiente): Copernicus 9/12/2026: novembre 2026 +2,05 °C sul 1850-1900, 12 giorni di fila sopra 2 °C (19-30/11); Copernicus 14/1/2026: 2024 +1,60, 2025 +1,47, 2023 circa +1,48.
+- Fonti lette senza esito: Sky TG24/Altroconsumo e Fanpage/Coldiretti sul cenone di Capodanno (dati del 2025 o senza confronti), Missionline aeroporti (nessuna classifica completa), Euronews Spotify Wrapped (solo Bad Bunny con un numero). Hype scartato per il clima: il template accetta solo soldi e persone.
+- Calendario pieno fino al 29/12 (4 Reel al giorno). Prossimo rifornimento: dal 30/12.
