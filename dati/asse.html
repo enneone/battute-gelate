@@ -41,7 +41,7 @@ function setTime(t) {
   cx.font = '24px Geist'; cx.textAlign = 'center'; cx.fillStyle = '#8B8B99';
   for (let v = R.min; v <= R.max; v += R.passo) {
     const x = sx(v), a = cl((t - 0.1) * 3);
-    cx.globalAlpha = a; cx.fillText(v + (R.unita_breve || ''), x, y0 - 22);
+    cx.globalAlpha = a; cx.fillText(fmt(v, Math.abs(v - Math.round(v)) > 1e-6 ? 1 : 0) + (R.unita_breve || ''), x, y0 - 22);
     cx.strokeStyle = 'rgba(255,255,255,.07)'; cx.lineWidth = 2; cx.beginPath(); cx.moveTo(x, y0 - 6); cx.lineTo(x, y0 + H); cx.stroke();
   }
   cx.globalAlpha = 1;

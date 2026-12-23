@@ -11438,6 +11438,264 @@
    "argomento": "Serie A",
    "icona": "⚽",
    "copertina_titolo": "La Serie A *del 2026*"
+  },
+  {
+   "id": "D94-casa-200mila-euro",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 150,
+   "kicker": "METRI QUADRI CON 200.000 € · CASE USATE · 3° TRIMESTRE 2026",
+   "hook": [
+    "200 mila euro a Milano:",
+    "*35 m²*"
+   ],
+   "voci": [
+    {
+     "n": "Caltanissetta",
+     "v": 313
+    },
+    {
+     "n": "Reggio Calabria",
+     "v": 257
+    },
+    {
+     "n": "Media Italia",
+     "v": 98
+    },
+    {
+     "n": "Roma",
+     "v": 52
+    },
+    {
+     "n": "Firenze",
+     "v": 42
+    },
+    {
+     "n": "Milano",
+     "v": 35
+    }
+   ],
+   "suffisso": " m²",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "messaggio": "A Caltanissetta *quasi 9 volte* Milano.",
+   "frasi": [
+    "Quanta casa compri con 200 mila euro",
+    "Caltanissetta: *313 m²*",
+    "Media Italia: *98 m²*",
+    "Milano: *solo 35 m²*"
+   ],
+   "domanda": [
+    "Con 200 mila euro",
+    "*dove compreresti?*"
+   ],
+   "domanda2": "Scrivi la città 👇",
+   "fonte": "ELABORAZIONE SU DATI IDEALISTA, PREZZI DELLE CASE USATE, 3° TRIMESTRE 2026 (2/10/2026) · €/M²: MILANO 5.659, FIRENZE 4.800, ROMA 3.810, MEDIA ITALIA 2.031, REGGIO CALABRIA 778, CALTANISSETTA 639 · 200.000 € DIVISO PREZZO AL M², ARROTONDATO",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Con 200 mila euro a Milano compri in media una casa usata di 35 metri quadri 🏠 A Firenze 42, a Roma 52. Con la stessa cifra la media italiana è di 98 metri quadri, a Reggio Calabria 257 e a Caltanissetta 313: quasi 9 volte Milano. Calcolo su prezzi Idealista del terzo trimestre 2026 (Milano 5.659 euro al metro quadro, Caltanissetta 639). Con 200 mila euro dove compreresti?",
+   "hashtag": "#casa #immobiliare",
+   "copertina": [
+    "200 mila euro:",
+    "quanta casa?"
+   ],
+   "copertina_numero": "35 M²",
+   "argomento": "Casa",
+   "icona": "🏠",
+   "copertina_titolo": "Quanta casa compri con *200 mila euro*"
+  },
+  {
+   "id": "P41-pressa-chi-arriva-in-fondo",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 151,
+   "hook": [
+    "Martedì:",
+    "chi *arriva in fondo?*"
+   ],
+   "oggetti": [
+    "telefono",
+    "budino",
+    "anguria",
+    "pallina",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Smartphone, budino, anguria, pallina antistress… e il vecchio cellulare 💥 Chi pensavi che arrivasse in fondo? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Chi arriva",
+    "in fondo?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi *arriva in fondo?*"
+  },
+  {
+   "id": "D95-film-piu-visti-stagione",
+   "template": "punti",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 152,
+   "kicker": "FILM PIÙ VISTI IN ITALIA · STAGIONE 1/11/2025-31/10/2026 · CINETEL",
+   "hook": [
+    "Al cinema in un anno:",
+    "*9,6 milioni* per Zalone"
+   ],
+   "eroe": {
+    "v": 9567442,
+    "unita_testo": "spettatori",
+    "testo": "*9.567.442* spettatori per Buen Camino."
+   },
+   "unita": 100000,
+   "leggenda": "SPETTATORI",
+   "gruppi": [
+    {
+     "n": "Odissea",
+     "f": "🌊",
+     "v": 7021819,
+     "col": "#F4F4F6",
+     "testo": "*7 milioni* per Odissea."
+    },
+    {
+     "n": "Spider-Man",
+     "f": "🕷️",
+     "v": 4804979,
+     "col": "#FF5B4A",
+     "testo": "*4,8 milioni* per Spider-Man."
+    }
+   ],
+   "verdetto": "Buen Camino: *2,5 milioni* più di Odissea.",
+   "classifica_titolo": "La classifica *della stagione*",
+   "classifica": [
+    {
+     "n": "Buen Camino",
+     "f": "🚶",
+     "v": 9567442,
+     "me": true
+    },
+    {
+     "n": "Odissea",
+     "f": "🌊",
+     "v": 7021819
+    },
+    {
+     "n": "Spider-Man",
+     "f": "🕷️",
+     "v": 4804979
+    },
+    {
+     "n": "Oi vita mia",
+     "f": "😂",
+     "v": 1202513
+    },
+    {
+     "n": "La grazia",
+     "f": "🎭",
+     "v": 1056399
+    }
+   ],
+   "frasi": [
+    "Odissea: *7 milioni*",
+    "Spider-Man: *4,8 milioni*",
+    "Zalone davanti di *2,5 milioni*",
+    "Poi Pio e Amedeo: *1,2 milioni*"
+   ],
+   "domanda": [
+    "Quale di questi",
+    "*hai visto?*"
+   ],
+   "domanda2": "Scrivi il titolo 👇",
+   "fonte": "CINETEL, SPETTATORI DAL 1/11/2025 AL 31/10/2026, PREMI BIGLIETTO D'ORO ANEC · VIA QUOTIDIANO NAZIONALE, 1/12/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nell'ultima stagione al cinema il film più visto in Italia è Buen Camino di Checco Zalone: 9.567.442 spettatori 🎬 Secondo Odissea con 7 milioni, terzo Spider-Man: Brand New Day con 4,8. Tra gli altri film italiani Oi vita mia di Pio e Amedeo con 1,2 milioni e La grazia di Sorrentino con 1,06. Dati Cinetel, dal 1° novembre 2025 al 31 ottobre 2026. Quale di questi hai visto?",
+   "hashtag": "#cinema #film",
+   "copertina": [
+    "I film",
+    "più visti"
+   ],
+   "copertina_numero": "9,6 MLN",
+   "argomento": "Cinema",
+   "icona": "🎬",
+   "copertina_titolo": "I film *più visti* della stagione"
+  },
+  {
+   "id": "D96-novembre-2-gradi",
+   "template": "asse",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 153,
+   "kicker": "TEMPERATURA GLOBALE · °C SOPRA IL 1850-1900 · COPERNICUS",
+   "hook": [
+    "Novembre 2026:",
+    "*+2,05 °C*, mai così"
+   ],
+   "min": 0,
+   "max": 2.5,
+   "passo": 0.5,
+   "unita": "°C",
+   "dec": 2,
+   "voci": [
+    {
+     "n": "Anno 2025",
+     "f": "🌍",
+     "v": 1.47
+    },
+    {
+     "n": "Anno 2023",
+     "f": "🌍",
+     "v": 1.48
+    },
+    {
+     "n": "Anno 2024",
+     "f": "🌍",
+     "v": 1.6
+    },
+    {
+     "n": "Nov. 2026",
+     "f": "🔥",
+     "v": 2.05,
+     "focus": true
+    }
+   ],
+   "media": {
+    "v": 1.5,
+    "label": "SOGLIA"
+   },
+   "distacco_da": "Anno 2024",
+   "messaggio": "Quasi *mezzo grado* sopra il 2024.",
+   "frasi": [
+    "Quanto si è scaldata la Terra",
+    "2024, anno record: *+1,60 °C*",
+    "Novembre 2026: *+2,05 °C*",
+    "Primo mese *sopra i 2 gradi*"
+   ],
+   "domanda": [
+    "Da te fa più caldo",
+    "*di una volta?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "COPERNICUS C3S, ERA5 · ANOMALIA SULLA MEDIA 1850-1900 · ANNI 2023-2025: MEDIE ANNUALI (14/1/2026; 2023 = 2025 + 0,01) · NOVEMBRE 2026: MEDIA DEL MESE (9/12/2026)",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Novembre 2026 è stato il primo mese mai registrato con la temperatura globale oltre 2 gradi sopra l'epoca preindustriale: +2,05 °C 🌍 Il 2024, l'anno più caldo finora, era a +1,60, il 2023 a +1,48, il 2025 a +1,47. Per 12 giorni di fila, dal 19 al 30 novembre, si è rimasti sopra i 2 gradi. Dati Copernicus. Da te fa più caldo di una volta?",
+   "hashtag": "#clima #copernicus",
+   "copertina": [
+    "Novembre",
+    "sopra 2 gradi"
+   ],
+   "copertina_numero": "+2,05 °C",
+   "argomento": "Clima",
+   "icona": "🌍",
+   "copertina_titolo": "Il primo mese *sopra 2 gradi*"
   }
  ]
 }

@@ -830,3 +830,26 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - classifica3d: D74 al 24% è la terza uscita sotto il 25% (D63, D74). Fino a nuova prova la uso solo per classifiche corte; nel 28/12 nessuna classifica 3D.
 - Basta Doomsday per qualche giorno (già 21/12 e 27/12). Spiegone e sfida ancora fuori.
 - 28/12: consumi (durata dei saldi per regione, barre corte), pressa P40 con apertura che si rompe (pomodoro), lavoro (posti vacanti Eurostat, asse con Italia sotto la media), calcio alle 21:15 (countdown dei punti nell'anno solare 2026: Como secondo, gancio a sorpresa).
+
+## 23 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (9/12-22/12): mediana **119** visualizzazioni (contando i Reel a 0). Post del 22/12 letti dopo circa 12-22 ore.
+
+| Reel (22/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D71 caregiver in UE (12:30) | classifica3d | famiglia | 114 | 102 | 39,2% | 4,4 s | 0 |
+| P34 pressa (15:00, nero) | pressa | pressa | 118 | 110 | **68,2%** | **8,1 s** | 0 |
+| D72 stipendi in UE 2025 (18:30) | asse | soldi e lavoro | **131** | 118 | 36,8% | 4,1 s | 0 |
+| D75 skipass (21:15, arancio) | barre | montagna | 129 | 121 | 26,7% | 4,2 s | 0 |
+
+- D73 Netflix (20/12) ancora a 0: lettura mancante, il post risulta pubblicato.
+- Aggiornati: P33 pressa 140 (67,5%), D74 Doomsday Italia 117, D69 Una poltrona per due 112.
+- **Pressa** (ultima settimana): 118-140, 55-68% oltre 3 s, 8,1-10,3 s. **Reel di dati** (stessa settimana, esclusi i 0): 108-139, 20-49% oltre 3 s, 2,4-5,0 s.
+- **Per template**: asse D72 131 (la migliore del 22/12), D69 112; barre D75 129, D70 114, D67 110, D68 109; classifica3d D71 114 con 39,2% (meglio di D74 al 24%: classifica di paesi, non di film).
+- **Per tema**: soldi e lavoro 131, casa e giovani 119-139, montagna 129, famiglia 114, calcio 114, cinema 117, TV 112, cibo 110, gaming 109.
+- Migliori: P33 pressa (140, 67,5%), D65 priorità dei giovani (139), D72 stipendi UE (131). Peggiori (esclusi i 0): D64 laurea (108, 20%), D68 Game Awards (109, 24,8%), D67 ortaggi (110, 28,7%).
+- Interazioni: ancora 0 condivisioni, salvataggi e commenti.
+
+### Decisioni (23/12)
+- Nessun template al doppio della mediana (238), nessun Reel sopra 3 volte (357), nessuno sotto la metà (59,5) per 4 uscite di fila: il piano resta com'è. Spiegone e sfida ancora fuori.
+- 29/12: casa (barre corte, metri quadri con 200 mila euro: gancio con un numero piccolo e concreto), pressa P41 con apertura che si rompe (smartphone), cinema (punti: i film più visti della stagione Cinetel), clima alle 21:15 (asse: novembre 2026 primo mese sopra i 2 gradi).
+- Corretto il template `asse`: le tacche della scala con decimali ora hanno la virgola ("0,5" invece di "0.5").
