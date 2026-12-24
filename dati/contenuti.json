@@ -11696,6 +11696,259 @@
    "argomento": "Clima",
    "icona": "🌍",
    "copertina_titolo": "Il primo mese *sopra 2 gradi*"
+  },
+  {
+   "id": "D97-matrimoni-ue",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 154,
+   "kicker": "MATRIMONI OGNI 1.000 ABITANTI · ULTIMI DATI UE, 2024",
+   "hook": [
+    "Matrimoni: l'Italia",
+    "è *ultima* in UE"
+   ],
+   "min": 0,
+   "max": 4.5,
+   "passo": 1,
+   "unita": "",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 2.9,
+     "focus": true
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 3.4
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 3.5
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 3.6
+    }
+   ],
+   "media": {
+    "v": 3.9,
+    "label": "MEDIA UE"
+   },
+   "distacco_da": "Spagna",
+   "messaggio": "E nel 2025 *2,8*: ancora meno.",
+   "frasi": [
+    "Matrimoni ogni mille abitanti",
+    "Media UE: *3,9*",
+    "Italia: *2,9*, la più bassa",
+    "Nel 2025 solo *165.542* nozze"
+   ],
+   "domanda": [
+    "Sposarsi oggi:",
+    "*ne vale la pena?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "ISTAT, MATRIMONI, UNIONI CIVILI, SEPARAZIONI E DIVORZI, ANNO 2025 (17/12/2026) · TASSO DI NUZIALITÀ PER 1.000 ABITANTI, CONFRONTO UE SUGLI ULTIMI DATI EUROPEI (2024) · ITALIA 2025: 2,8",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "In Italia ci si sposa meno che in qualsiasi altro paese dell'Unione Europea: 2,9 matrimoni ogni mille abitanti 💍 La media UE è 3,9, la Spagna 3,6, la Grecia 3,5, il Portogallo 3,4 (dati europei 2024). E nel 2025 siamo scesi ancora: 165.542 matrimoni, il 4,5% in meno in un anno e il 18,6% in meno rispetto al 2016. Ormai il 64% si celebra in comune. Dati Istat. Sposarsi oggi: ne vale la pena?",
+   "hashtag": "#matrimonio #istat",
+   "copertina": [
+    "Matrimoni:",
+    "Italia ultima"
+   ],
+   "copertina_numero": "2,9 ogni 1.000",
+   "argomento": "Matrimoni",
+   "icona": "💍",
+   "copertina_titolo": "Ci sposiamo *meno di tutti*"
+  },
+  {
+   "id": "P42-pressa-fine-anno",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 155,
+   "hook": [
+    "Fine anno:",
+    "chi *regge?*"
+   ],
+   "oggetti": [
+    "panettone",
+    "uovo",
+    "pomodoro",
+    "budino",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Panettone, uovo, pomodoro, budino… e il vecchio cellulare 💥 Chi pensavi che reggesse fino alla fine dell'anno? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Fine anno:",
+    "chi regge?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Fine anno: *chi regge?*"
+  },
+  {
+   "id": "D98-f1-classifica-2026",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 156,
+   "kicker": "FORMULA 1 · CLASSIFICA FINALE PILOTI 2026 · PUNTI",
+   "hook": [
+    "Formula 1 2026:",
+    "*vince un italiano*"
+   ],
+   "voci": [
+    {
+     "n": "Antonelli",
+     "s": "Mercedes",
+     "v": 442
+    },
+    {
+     "n": "Verstappen",
+     "s": "Red Bull",
+     "v": 341
+    },
+    {
+     "n": "Russell",
+     "s": "Mercedes",
+     "v": 294
+    },
+    {
+     "n": "Norris",
+     "s": "McLaren",
+     "v": 284
+    },
+    {
+     "n": "Hamilton",
+     "s": "Ferrari",
+     "v": 283
+    },
+    {
+     "n": "Leclerc",
+     "s": "Ferrari",
+     "v": 262
+    },
+    {
+     "n": "Piastri",
+     "s": "McLaren",
+     "v": 200
+    },
+    {
+     "n": "Hadjar",
+     "s": "Red Bull",
+     "v": 130
+    },
+    {
+     "n": "Lawson",
+     "s": "Racing Bulls",
+     "v": 91
+    },
+    {
+     "n": "Gasly",
+     "s": "Alpine",
+     "v": 54
+    }
+   ],
+   "suffisso": " pt",
+   "dec": 0,
+   "nota": "Mercedes prima tra i costruttori: *734 punti*.",
+   "frasi": [
+    "La classifica finale dei piloti",
+    "Ferrari: Hamilton *quinto*",
+    "Verstappen secondo: *341 punti*",
+    "Antonelli campione: *442 punti*"
+   ],
+   "frasi_at": [
+    9,
+    5,
+    2,
+    "fine"
+   ],
+   "domanda": [
+    "Nel 2027 la Ferrari",
+    "*torna a vincere?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "CLASSIFICA PILOTI F1 2026 DOPO L'ULTIMO GP (ABU DHABI, 6/12/2026) · VIA SKY SPORT E OA SPORT (6/12/2026), MOTORSPORT.COM · RICORSO MCLAREN RESPINTO IL 12/12, CLASSIFICA INVARIATA",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Il Mondiale di Formula 1 2026 l'ha vinto un italiano: Kimi Antonelli, con la Mercedes, 442 punti 🏎️ Verstappen secondo con 341, Russell terzo con 294, Norris quarto con 284. La Ferrari chiude con Hamilton quinto (283) e Leclerc sesto (262). Tra i costruttori vince la Mercedes con 734 punti, Ferrari seconda con 545. Nel 2027 la Ferrari torna a vincere?",
+   "hashtag": "#f1 #antonelli",
+   "copertina": [
+    "F1 2026:",
+    "vince Antonelli"
+   ],
+   "copertina_numero": "442 PT",
+   "argomento": "Formula 1",
+   "icona": "🏎️",
+   "copertina_titolo": "Il Mondiale *è italiano*"
+  },
+  {
+   "id": "D99-switch2-console",
+   "template": "hype",
+   "numero": 157,
+   "fps": 60,
+   "tema": "nero",
+   "persone": true,
+   "kicker": "CONSOLE VENDUTE · DATI NINTENDO",
+   "titolo": "SWITCH 2",
+   "valore": 26350000,
+   "etichetta": "console *vendute*",
+   "confronti": [
+    {
+     "n": "GameCube",
+     "sub": "2001 · in tutta la vita",
+     "v": 21740000
+    },
+    {
+     "n": "Nintendo 64",
+     "sub": "1996 · in tutta la vita",
+     "v": 32930000
+    },
+    {
+     "n": "Switch",
+     "sub": "2017 · ancora in vendita",
+     "v": 157200000
+    }
+   ],
+   "frasi": [
+    "Il GameCube: *già superato*",
+    "Nintendo 64: *32,9 milioni*",
+    "La prima Switch: *157 milioni*"
+   ],
+   "domanda": [
+    "Ce l'hai",
+    "*la Switch 2?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "NINTENDO, DEDICATED VIDEO GAME SALES UNITS, VENDITE CUMULATE DI HARDWARE NEL MONDO AL 30/9/2026 · SWITCH 2 IN VENDITA DA GIUGNO 2025",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "La Switch 2 ha già venduto 26,35 milioni di console nel mondo 🎮 In poco più di un anno ha superato il GameCube, che in tutta la sua vita si era fermato a 21,74 milioni. Il Nintendo 64 è a 32,93 milioni, ma la vera montagna è la prima Switch: 157,2 milioni. Dati Nintendo al 30 settembre 2026. Ce l'hai la Switch 2?",
+   "hashtag": "#nintendo #switch2",
+   "copertina": [
+    "Switch 2:",
+    "26 milioni"
+   ],
+   "copertina_numero": "26,35 MLN",
+   "copertina_tema": "vice",
+   "argomento": "Switch 2",
+   "icona": "🎮",
+   "copertina_titolo": "Ha già battuto *il GameCube*"
   }
  ]
 }

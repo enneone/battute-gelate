@@ -853,3 +853,27 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - Nessun template al doppio della mediana (238), nessun Reel sopra 3 volte (357), nessuno sotto la metà (59,5) per 4 uscite di fila: il piano resta com'è. Spiegone e sfida ancora fuori.
 - 29/12: casa (barre corte, metri quadri con 200 mila euro: gancio con un numero piccolo e concreto), pressa P41 con apertura che si rompe (smartphone), cinema (punti: i film più visti della stagione Cinetel), clima alle 21:15 (asse: novembre 2026 primo mese sopra i 2 gradi).
 - Corretto il template `asse`: le tacche della scala con decimali ora hanno la virgola ("0,5" invece di "0.5").
+
+## 24 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (10/12-23/12): mediana **118,5** visualizzazioni (contando i Reel a 0). Post del 23/12 letti dopo circa 12-22 ore.
+
+| Reel (23/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D76 viaggi di Natale (12:30) | punti | viaggi | **37** | 29 | 39,3% | 5,7 s | 0 |
+| P35 pressa (15:00, nero) | pressa | pressa | 124 | 118 | **64,1%** | **7,6 s** | 0 |
+| D77 spettatori Serie A (18:30) | barre | calcio | 112 | 102 | 44,0% | 6,1 s | 0 |
+| D78 smartphone prezzo record (21:15, arancio) | asse | tecnologia | **29** | 29 | 32,1% | 2,8 s | 0 |
+
+- Due Reel del 23/12 fermi sotto 40 (D76 dopo 22 ore, D78 dopo 12): non succedeva dal 15/12 (SP06 spese di Natale, 39). Tutti e due parlano di soldi spesi nelle feste o di prezzi in salita; D78 ha anche il tempo medio più basso della settimana (2,8 s). Da ricontrollare domani: D78 può ancora salire.
+- D73 Netflix (20/12) e il Reel del 12/12 ancora a 0: letture mancanti, i post risultano pubblicati.
+- **Pressa** (ultima settimana): 114-140, 52-68% oltre 3 s, 7,4-10,3 s. **Reel di dati** (esclusi i 0 e i due sotto 40): 99-131, 24-49% oltre 3 s, 2,4-6,1 s.
+- **Per template**: barre D77 112 con 44% (buona tenuta per una barre), D75 129, D70 114; asse D72 131, D69 112, D78 29; punti D76 37; classifica3d D71 114.
+- **Per tema**: soldi e lavoro 131, montagna 129, casa e giovani 119-139, calcio 112-114, famiglia 114, viaggi 37, tecnologia 29.
+- Migliori: P33 pressa (140, 67,5%), D65 priorità dei giovani (139), D72 stipendi UE (131). Peggiori: D78 smartphone (29), D76 viaggi di Natale (37), SP06 spese di Natale (39).
+- Interazioni: ancora 0 condivisioni, salvataggi e commenti; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (24/12)
+- Nessun template al doppio della mediana (237), nessun Reel sopra 3 volte (355,5). Sotto la metà (59) solo D76 e D78, non 4 uscite di fila dello stesso template: il piano resta com'è. Spiegone e sfida ancora fuori.
+- Meno "quanto spendi a Natale" e prezzi che salgono: il 30/12 temi di persone e di sport, con l'Italia al centro.
+- 30/12: famiglia (asse: matrimoni, Italia ultima in UE, Istat 17/12), pressa P42 con sequenza nuova (panettone, uovo, pomodoro, budino), Formula 1 (countdown: Antonelli campione del mondo 2026), gaming alle 21:15 (hype: Switch 2 a 26,35 milioni, già sopra il GameCube; dati ufficiali Nintendo).
+- Scartati: Spotify Wrapped Italia (nessun numero di ascolti nelle fonti), pensioni 2027 (importi ancora legati alla manovra in discussione), inflazione UE di novembre (troppo vicina a D82), ricavi Steam 2026 (stima di luglio).
