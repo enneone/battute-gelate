@@ -427,3 +427,15 @@
   - 21:15 **D96 novembre sopra 2 gradi** (asse, arancio, pubblico ambiente): Copernicus 9/12/2026: novembre 2026 +2,05 °C sul 1850-1900, 12 giorni di fila sopra 2 °C (19-30/11); Copernicus 14/1/2026: 2024 +1,60, 2025 +1,47, 2023 circa +1,48.
 - Fonti lette senza esito: Sky TG24/Altroconsumo e Fanpage/Coldiretti sul cenone di Capodanno (dati del 2025 o senza confronti), Missionline aeroporti (nessuna classifica completa), Euronews Spotify Wrapped (solo Bad Bunny con un numero). Hype scartato per il clima: il template accetta solo soldi e persone.
 - Calendario pieno fino al 29/12 (4 Reel al giorno). Prossimo rifornimento: dal 30/12.
+
+## 24/12/2026 (controllo automatico del mattino)
+- Post del 23/12 (viaggi di Natale, pressa, spettatori Serie A, smartphone) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione. D73 Netflix (20/12) ancora a 0 nelle statistiche ma pubblicato: lettura mancante.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 118,5. Migliore del 23/12: P35 pressa 124 (64,1% oltre 3 s, 7,6 s). D76 viaggi di Natale (37) e D78 smartphone (29) molto sotto la mediana.
+- Cambiato in base ai dati: nessuna soglia superata, piano invariato (spiegone e sfida ancora fuori). Dopo i due Reel deboli su spese delle feste e prezzi, il 30/12 punta su persone e sport con l'Italia al centro. Kicker dell'`hype` accorciato perché su due righe toccava il titolo.
+- Programmati il 30/12 (video dal commit ee5dba1):
+  - 12:30 **D97 matrimoni in UE** (asse, carta, pubblico famiglia): Istat, Matrimoni anno 2025 (17/12/2026): nuzialità 2024 Italia 2,9 per mille (la più bassa in UE), Portogallo 3,4, Grecia 3,5, Spagna 3,6, media UE 3,9; 2025: 165.542 matrimoni (-4,5%), tasso 2,8, rito civile 64%.
+  - 15:00 **P42 pressa** "Fine anno: chi regge?" (nero): panettone, uovo, pomodoro, budino, cellulare.
+  - 18:30 **D98 Formula 1 2026** (countdown, carta, pubblico motori): classifica finale piloti dopo Abu Dhabi (6/12/2026) via Sky Sport, OA Sport e Motorsport.com, ricorso McLaren respinto il 12/12: Antonelli 442, Verstappen 341, Russell 294, Norris 284, Hamilton 283, Leclerc 262, Piastri 200, Hadjar 130, Lawson 91 (92 per Sky, 91 per le altre due), Gasly 54; Mercedes 734 nei costruttori.
+  - 21:15 **D99 Switch 2 console vendute** (hype, nero, pubblico gaming): Nintendo IR, Dedicated Video Game Sales Units al 30/9/2026: Switch 2 26,35 mln, GameCube 21,74, Nintendo 64 32,93, Switch 157,20.
+- Fonti lette senza esito: Rolling Stone e Forbes su Spotify Wrapped 2026 (classifiche senza numeri), Money.it e Informazione Fiscale sulle pensioni 2027 (importi legati alla manovra ancora in discussione), Trend-online sui prezzi 2027 (nessun aumento con numeri), Multiplayer.it ricavi Steam (stima di luglio), Eunews inflazione UE di novembre (troppo vicina a D82).
+- Calendario pieno fino al 30/12 (4 Reel al giorno). Prossimo rifornimento: dal 31/12.
