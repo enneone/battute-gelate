@@ -877,3 +877,27 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - Meno "quanto spendi a Natale" e prezzi che salgono: il 30/12 temi di persone e di sport, con l'Italia al centro.
 - 30/12: famiglia (asse: matrimoni, Italia ultima in UE, Istat 17/12), pressa P42 con sequenza nuova (panettone, uovo, pomodoro, budino), Formula 1 (countdown: Antonelli campione del mondo 2026), gaming alle 21:15 (hype: Switch 2 a 26,35 milioni, già sopra il GameCube; dati ufficiali Nintendo).
 - Scartati: Spotify Wrapped Italia (nessun numero di ascolti nelle fonti), pensioni 2027 (importi ancora legati alla manovra in discussione), inflazione UE di novembre (troppo vicina a D82), ricavi Steam 2026 (stima di luglio).
+
+## 25 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (11/12-24/12): mediana **118,5** visualizzazioni (contando i Reel a 0). Post del 24/12 letti dopo circa 12-22 ore.
+
+| Reel (24/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D79 prezzo del panettone (12:30) | asse | cibo e prezzi | 111 | 105 | 31,1% | 3,8 s | 0 |
+| P36 pressa Vigilia (15:00, nero) | pressa | pressa | 121 | 111 | **63,6%** | **9,5 s** | 0 |
+| D80 spese impreviste in UE (18:30) | classifica3d | soldi e lavoro | **133** | 122 | 41,0% | 5,2 s | 0 |
+| D81 film più visti in Italia (21:15, arancio) | barre | cinema | 0 | 0 | – | – | 0 |
+
+- D81 a 0 dopo 14 ore: il post risulta pubblicato, lettura mancante come D73 (20/12). Da ricontrollare domani.
+- Aggiornati: D78 smartphone salito da 29 a 46, D76 viaggi di Natale da 37 a 83. Restano sotto la mediana.
+- **Pressa** (ultima settimana): 118-140, 52-68% oltre 3 s, 7,5-10,3 s. **Reel di dati** (esclusi i 0): 46-133, 24-49% oltre 3 s, 2,9-6,1 s.
+- **Per template**: classifica3d D80 133 con 41% (seconda buona uscita dopo D71 al 39%: con classifiche di paesi funziona); asse D79 111, D72 131; barre D77 112, D75 129.
+- **Per tema**: soldi e lavoro 131-133, casa e giovani 119-139, montagna 129, calcio 112-114, cibo e prezzi 111, tecnologia 46, viaggi 83.
+- Migliori: P33 pressa (140), D65 priorità dei giovani (139), D80 spese impreviste (133). Peggiori (esclusi i 0): D78 smartphone (46), D76 viaggi di Natale (83), D68 Game Awards (109).
+- Interazioni: ancora 0 condivisioni, salvataggi e commenti; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (25/12)
+- Nessun template al doppio della mediana (237), nessun Reel sopra 3 volte (355,5), nessuno sotto la metà (59) per 4 uscite di fila: il piano resta com'è. Spiegone e sfida ancora fuori.
+- classifica3d torna utilizzabile per classifiche di paesi (D71, D80 sopra il 39% oltre 3 s); resta da evitare per film e titoli.
+- 31/12 tutto legato al giorno: Capodanno nel mondo (barre: chi entra prima nel 2027, alle 12:30 quando a Kiritimati è già mezzanotte passata), pressa P43 "chi arriva al 2027?" con sequenza nuova (lattina, pallina, smartphone, pallina dell'albero), calcio (countdown: bomber dell'anno solare 2026, Malen primo), TV alle 21:15 (hype: ascolti del Capodanno su Rai 1 e Canale 5, a un'ora dagli show).
+- Scartati: consumi individuali effettivi Eurostat 2025 (Italia assente nelle fonti lette), NEET 2025 (solo Italia e media UE), ascolti di Capodanno 2023 (nessuna fonte con i numeri esatti: anno lasciato fuori dal confronto).

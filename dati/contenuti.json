@@ -11949,6 +11949,262 @@
    "argomento": "Switch 2",
    "icona": "🎮",
    "copertina_titolo": "Ha già battuto *il GameCube*"
+  },
+  {
+   "id": "D100-capodanno-fusi-orari",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 158,
+   "kicker": "CAPODANNO 2027 · ORE DI ANTICIPO SULL'ITALIA",
+   "hook": [
+    "C'è chi è",
+    "*già nel 2027*"
+   ],
+   "voci": [
+    {
+     "n": "Kiritimati",
+     "v": 13
+    },
+    {
+     "n": "Auckland",
+     "v": 12
+    },
+    {
+     "n": "Sydney",
+     "v": 10
+    },
+    {
+     "n": "Tokyo",
+     "v": 8
+    },
+    {
+     "n": "Pechino",
+     "v": 7
+    },
+    {
+     "n": "Dubai",
+     "v": 3
+    },
+    {
+     "n": "Mosca",
+     "v": 2
+    },
+    {
+     "n": "Atene",
+     "v": 1
+    }
+   ],
+   "suffisso": " ore",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "messaggio": "New York arriva *6 ore dopo* di noi.",
+   "frasi": [
+    "Chi festeggia prima di noi",
+    "Kiritimati: *13 ore prima*",
+    "Sydney: alle *14 italiane*",
+    "New York: *6 ore dopo*"
+   ],
+   "domanda": [
+    "Dove vorresti",
+    "*festeggiare stanotte?*"
+   ],
+   "domanda2": "Scrivi la città 👇",
+   "fonte": "TIMEANDDATE.COM, QUANDO INIZIA IL 2027 NEL MONDO · ORE DI ANTICIPO SULL'ORA ITALIANA (UTC+1) · KIRITIMATI (KIRIBATI) UTC+14, AUCKLAND +13, SYDNEY +11 (ORA LEGALE), TOKYO +9, PECHINO +8, DUBAI +4, MOSCA +3, ATENE +2, NEW YORK -5",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Il primo posto al mondo a entrare nel 2027 è Kiritimati, nelle isole di Kiribati: 13 ore prima di noi, alle 11 del mattino italiane 🎆 Poi Auckland a mezzogiorno, Sydney alle 14, Tokyo alle 16, Pechino alle 17, Dubai alle 21 e Mosca alle 22. New York festeggia 6 ore dopo di noi, alle 6 del mattino italiane. Orari Timeanddate. Dove vorresti festeggiare stanotte?",
+   "hashtag": "#capodanno #2027",
+   "copertina": [
+    "Chi entra prima",
+    "nel 2027"
+   ],
+   "copertina_numero": "13 ORE",
+   "argomento": "Capodanno",
+   "icona": "🎆",
+   "copertina_titolo": "Chi festeggia *prima di noi*"
+  },
+  {
+   "id": "P43-pressa-ultimo-giorno",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 159,
+   "hook": [
+    "Ultimo giorno:",
+    "chi *arriva al 2027?*"
+   ],
+   "oggetti": [
+    "lattina",
+    "pallina",
+    "telefono",
+    "pallina_natale",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Lattina, pallina antistress, smartphone, pallina dell'albero… e il vecchio cellulare 💥 Chi pensavi che arrivasse al 2027? Cosa mettiamo sotto la pressa l'anno prossimo?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Ultimo giorno:",
+    "chi arriva al 2027?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi arriva *al 2027?*"
+  },
+  {
+   "id": "D101-marcatori-anno-2026",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 160,
+   "kicker": "SERIE A · GOL NELL'ANNO SOLARE 2026 · AL 23/12",
+   "hook": [
+    "Il bomber del 2026?",
+    "*Gioca nella Roma*"
+   ],
+   "voci": [
+    {
+     "n": "Malen",
+     "s": "Roma",
+     "v": 28
+    },
+    {
+     "n": "Thuram",
+     "s": "Inter",
+     "v": 19
+    },
+    {
+     "n": "Krstovic",
+     "s": "Atalanta",
+     "v": 19
+    },
+    {
+     "n": "Douvikas",
+     "s": "Como",
+     "v": 17
+    },
+    {
+     "n": "Lautaro",
+     "s": "Inter",
+     "v": 15
+    },
+    {
+     "n": "Pio Esposito",
+     "s": "Inter",
+     "v": 15
+    },
+    {
+     "n": "Varela",
+     "s": "Monza",
+     "v": 13
+    },
+    {
+     "n": "McTominay",
+     "s": "Napoli",
+     "v": 13
+    },
+    {
+     "n": "Pellegrino",
+     "s": "Parma/Fiorentina",
+     "v": 12
+    },
+    {
+     "n": "Rabiot",
+     "s": "Milan",
+     "v": 11
+    }
+   ],
+   "suffisso": " gol",
+   "dec": 0,
+   "nota": "In Europa solo Raphinha *ne ha di più*: 30.",
+   "frasi": [
+    "Chi ha segnato di più nel 2026",
+    "Lautaro *solo quinto*",
+    "Thuram e Krstovic: *19 gol*",
+    "Malen, Roma: *28 gol*"
+   ],
+   "frasi_at": [
+    9,
+    5,
+    3,
+    "fine"
+   ],
+   "domanda": [
+    "Chi segnerà di più",
+    "*nel 2027?*"
+   ],
+   "domanda2": "Scrivi il nome 👇",
+   "fonte": "SKY SPORT, 23/12/2026 · GOL IN SERIE A NELL'ANNO SOLARE 2026 (FINE 2025/26 E INIZIO 2026/27) · A PARI GOL ORDINE DI SKY · ANCHE NICO PAZ (COMO) A 11 · RAPHINHA 30 GOL NEI 5 GRANDI CAMPIONATI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2026 il giocatore che ha segnato di più in Serie A è Donyell Malen della Roma: 28 gol in 35 partite ⚽ Dietro di lui Thuram e Krstovic con 19, Douvikas del Como con 17, Lautaro e Pio Esposito con 15. Nei cinque grandi campionati europei solo Raphinha ha fatto meglio, con 30. Dati Sky Sport aggiornati al 23 dicembre. Chi segnerà di più nel 2027?",
+   "hashtag": "#seriea #malen",
+   "copertina": [
+    "Bomber",
+    "del 2026"
+   ],
+   "copertina_numero": "28 GOL",
+   "argomento": "Serie A",
+   "icona": "⚽",
+   "copertina_titolo": "Il bomber *del 2026*"
+  },
+  {
+   "id": "D102-capodanno-in-tv",
+   "template": "hype",
+   "numero": 161,
+   "fps": 60,
+   "tema": "nero",
+   "persone": true,
+   "kicker": "CAPODANNO IN TV · DATI AUDITEL",
+   "titolo": "RAI 1",
+   "valore": 5204000,
+   "etichetta": "spettatori *a Capodanno*",
+   "confronti": [
+    {
+     "n": "Canale 5",
+     "sub": "Capodanno in musica · 2025",
+     "v": 3601000
+    },
+    {
+     "n": "Rai 1",
+     "sub": "L'anno che verrà · 2021",
+     "v": 6453000
+    },
+    {
+     "n": "Rai 1",
+     "sub": "L'anno che verrà · 2020",
+     "v": 8152000
+    }
+   ],
+   "frasi": [
+    "Canale 5: *3,6 milioni*",
+    "Nel 2021: *6,5 milioni*",
+    "Il 2020: *8,2 milioni*"
+   ],
+   "domanda": [
+    "Stasera",
+    "*cosa guardi?*"
+   ],
+   "domanda2": "Scrivi RAI 1 o CANALE 5 👇",
+   "fonte": "AUDITEL, SPETTATORI MEDI DEL 31 DICEMBRE · 2025 E 2021 VIA SORRISI E LIBERO (1/1/2026, 1/1/2022) · 2020 PRIMA PARTE (21:01-0:54) VIA IL FATTO QUOTIDIANO (1/1/2021)",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "L'anno scorso a Capodanno L'anno che verrà su Rai 1 ha avuto 5.204.000 spettatori, con il 35,5% di share 📺 Capodanno in musica su Canale 5 si è fermato a 3.601.000, ma è salito al 28,2%. Nel 2021 Rai 1 ne aveva 6.453.000, nel 2020 oltre 8,1 milioni nella prima parte e 13,7 milioni a mezzanotte. Dati Auditel. Stasera cosa guardi?",
+   "hashtag": "#capodanno #ascoltitv",
+   "copertina": [
+    "Capodanno",
+    "in TV"
+   ],
+   "copertina_numero": "5,2 MLN",
+   "argomento": "TV",
+   "icona": "📺",
+   "copertina_titolo": "Quanti guardano *il Capodanno*"
   }
  ]
 }
