@@ -439,3 +439,15 @@
   - 21:15 **D99 Switch 2 console vendute** (hype, nero, pubblico gaming): Nintendo IR, Dedicated Video Game Sales Units al 30/9/2026: Switch 2 26,35 mln, GameCube 21,74, Nintendo 64 32,93, Switch 157,20.
 - Fonti lette senza esito: Rolling Stone e Forbes su Spotify Wrapped 2026 (classifiche senza numeri), Money.it e Informazione Fiscale sulle pensioni 2027 (importi legati alla manovra ancora in discussione), Trend-online sui prezzi 2027 (nessun aumento con numeri), Multiplayer.it ricavi Steam (stima di luglio), Eunews inflazione UE di novembre (troppo vicina a D82).
 - Calendario pieno fino al 30/12 (4 Reel al giorno). Prossimo rifornimento: dal 31/12.
+
+## 25/12/2026 (controllo automatico del mattino)
+- Post del 24/12 (panettone, pressa, spese impreviste, film più visti) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione. D81 film più visti (24/12) e D73 Netflix (20/12) a 0 nelle statistiche ma pubblicati: lettura mancante.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 118,5. Migliore del 24/12: D80 spese impreviste in UE 133 (classifica3d, 41% oltre 3 s); P36 pressa 121 con la tenuta più alta (63,6%, 9,5 s).
+- Cambiato in base ai dati: nessuna soglia superata, piano invariato (spiegone e sfida ancora fuori). classifica3d di nuovo utilizzabile per classifiche di paesi. Il 31/12 tutto legato al Capodanno e alla fine dell'anno. Copertina dell'hype TV con etichetta corta ("TV") perché "Capodanno in TV" toccava l'emoji.
+- Programmati il 31/12 (video dal commit 3f873f9):
+  - 12:30 **D100 chi entra prima nel 2027** (barre, carta, pubblico viaggi/curiosità): Timeanddate, ore di anticipo sull'Italia: Kiritimati 13, Auckland 12, Sydney 10, Tokyo 8, Pechino 7, Dubai 3, Mosca 2, Atene 1; New York 6 ore dopo.
+  - 15:00 **P43 pressa** "Ultimo giorno: chi arriva al 2027?" (nero): lattina, pallina antistress, smartphone, pallina dell'albero, cellulare.
+  - 18:30 **D101 bomber dell'anno solare 2026** (countdown, carta, pubblico calcio): Sky Sport 23/12/2026: Malen 28, Thuram 19, Krstovic 19, Douvikas 17, Lautaro 15, Pio Esposito 15, Varela 13, McTominay 13, Pellegrino 12, Rabiot 11 (Nico Paz anche a 11); Raphinha 30 nei 5 grandi campionati.
+  - 21:15 **D102 Capodanno in TV** (hype, nero, pubblico TV): Auditel via Sorrisi, Libero e Il Fatto Quotidiano: L'anno che verrà 2025 5.204.000 (35,5%), Capodanno in musica 2025 3.601.000 (28,2%), Rai 1 2021 6.453.000, Rai 1 2020 8.152.000 (prima parte).
+- Fonti lette senza esito: Brussels Times e Cyprus Mail sui consumi pro capite Eurostat 2025 (Italia assente), Tecnica della Scuola sui NEET (solo Italia e media UE), Il Sussidiario, Open e Affaritaliani sugli ascolti del Capodanno 2023 (nessun numero).
+- Calendario pieno fino al 31/12 (4 Reel al giorno). Prossimo rifornimento: dal 1/1/2027.
