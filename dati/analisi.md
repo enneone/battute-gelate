@@ -901,3 +901,27 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - classifica3d torna utilizzabile per classifiche di paesi (D71, D80 sopra il 39% oltre 3 s); resta da evitare per film e titoli.
 - 31/12 tutto legato al giorno: Capodanno nel mondo (barre: chi entra prima nel 2027, alle 12:30 quando a Kiritimati è già mezzanotte passata), pressa P43 "chi arriva al 2027?" con sequenza nuova (lattina, pallina, smartphone, pallina dell'albero), calcio (countdown: bomber dell'anno solare 2026, Malen primo), TV alle 21:15 (hype: ascolti del Capodanno su Rai 1 e Canale 5, a un'ora dagli show).
 - Scartati: consumi individuali effettivi Eurostat 2025 (Italia assente nelle fonti lette), NEET 2025 (solo Italia e media UE), ascolti di Capodanno 2023 (nessuna fonte con i numeri esatti: anno lasciato fuori dal confronto).
+
+## 26 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (12/12-25/12): mediana **117,5** visualizzazioni (contando i Reel a 0). Post del 25/12 letti dopo circa 12-22 ore.
+
+| Reel (25/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D82 prezzi a novembre (12:30) | barre | soldi e bollette | **46** | 44 | 29,5% | 2,9 s | 0 |
+| P37 pressa Natale (15:00, nero) | pressa | pressa | 115 | 107 | **60,7%** | **8,7 s** | 0 |
+| D83 AI generativa in UE (18:30) | classifica3d | tecnologia | 106 | 100 | 32,3% | 3,5 s | 0 |
+| D84 All I Want for Christmas (21:15, nero) | hype | musica | 121 | 116 | 35,1% | 3,4 s | 0 |
+
+- D82 fermo a 46 dopo 22 ore: è il terzo Reel su prezzi e rincari sotto la metà della mediana in dieci giorni (SP06 39, D78 46, D82 46), con template diversi. Il problema è il tema, non il formato.
+- D81 film più visti (24/12) e D73 Netflix (20/12) ancora a 0: letture mancanti, i post risultano pubblicati.
+- **Pressa** (ultima settimana): 115-140, 55-68% oltre 3 s, 7,5-10,3 s. **Reel di dati** (esclusi i 0): 46-133, 24-49% oltre 3 s, 2,9-6,1 s.
+- **Per template**: hype D84 121; classifica3d D83 106 (32%), D80 133; barre D82 46, D77 112; asse D79 111.
+- **Per tema**: soldi e lavoro 131-133, casa e giovani 119-139, musica 121, calcio 112-114, tecnologia 46-106, prezzi e rincari 39-46.
+- Migliori: P33 pressa (140), D65 priorità dei giovani (139), D80 spese impreviste (133). Peggiori (esclusi i 0): SP06 spese di Natale (39), D78 smartphone (46), D82 prezzi a novembre (46).
+- Interazioni: ancora 0 condivisioni e salvataggi; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (26/12)
+- Nessun template al doppio della mediana (235), nessun Reel sopra 3 volte (352,5), nessun template sotto la metà (58,75) per 4 uscite di fila: il piano resta com'è. Spiegone e sfida ancora fuori.
+- **Prezzi, rincari e inflazione fuori dal piano per una settimana** (fino al 2/1): tre uscite su tre sotto la metà della mediana.
+- 1/1/2027: società (asse: età mediana in UE, Italia la più vecchia, Eurostat), pressa P44 con sequenza nuova (budino, anguria, pallina, uovo), buoni propositi (barre, YouGov: solo il 7% li mantiene), Capodanno a Rio alle 21:15 (hype: Copacabana 2,6 milioni contro gli abitanti di Milano e Roma).
+- Scartati: età mediana per tutti i paesi (sito Eurostat fermo dal 23/12 al 4/1: usati solo i paesi citati da BTA, To Vima ed Eunews), sondaggi sui propositi per il 2027 (non ancora usciti: usato YouGov di inizio 2026, scritto in fonte).

@@ -451,3 +451,15 @@
   - 21:15 **D102 Capodanno in TV** (hype, nero, pubblico TV): Auditel via Sorrisi, Libero e Il Fatto Quotidiano: L'anno che verrà 2025 5.204.000 (35,5%), Capodanno in musica 2025 3.601.000 (28,2%), Rai 1 2021 6.453.000, Rai 1 2020 8.152.000 (prima parte).
 - Fonti lette senza esito: Brussels Times e Cyprus Mail sui consumi pro capite Eurostat 2025 (Italia assente), Tecnica della Scuola sui NEET (solo Italia e media UE), Il Sussidiario, Open e Affaritaliani sugli ascolti del Capodanno 2023 (nessun numero).
 - Calendario pieno fino al 31/12 (4 Reel al giorno). Prossimo rifornimento: dal 1/1/2027.
+
+## 26/12/2026 (controllo automatico del mattino)
+- Post del 25/12 (prezzi a novembre, pressa, AI generativa, Mariah Carey) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione. D81 (24/12) e D73 (20/12) ancora a 0 nelle statistiche ma pubblicati: lettura mancante.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 117,5. Migliore del 25/12: D84 All I Want for Christmas 121 (hype); P37 pressa 115 con la tenuta più alta (60,7%, 8,7 s). D82 prezzi a novembre fermo a 46.
+- Cambiato in base ai dati: prezzi e rincari fuori dal piano fino al 2/1 (SP06, D78, D82 tutti sotto la metà della mediana). Spiegone e sfida ancora fuori. Gancio di D104 riscritto (andava su tre righe) e kicker di D105 accorciato (toccava il titolo).
+- Programmati l'1/1/2027 (video dal commit 9836169):
+  - 12:30 **D103 età mediana in UE** (asse, carta, pubblico società): Eurostat al 1/1/2025 via BTA, To Vima ed Eunews: Italia 49,1 (la più alta, +3,9 dal 2015), Bulgaria e Portogallo 47,3, Grecia 47,2, media UE 44,9, Malta 40,0, Lussemburgo 39,8, Irlanda 39,6.
+  - 15:00 **P44 pressa** "Primo dell'anno: chi parte bene?" (nero): budino, anguria, pallina antistress, uovo, cellulare.
+  - 18:30 **D104 buoni propositi** (barre, carta, pubblico stile di vita): YouGov Italia 5/2/2026 (1.051 interviste, 27-28/1/2026): 87% fa propositi, leggere 40%, aria aperta 32, yoga/meditazione 22, palestra 19, corso online 18, attività creative 17, sport 16; sempre mantenuti 7%; mancanza di tempo 39%.
+  - 21:15 **D105 Capodanno a Rio** (hype, nero, pubblico viaggi ed eventi): stime del Comune di Rio via Agência Brasil e Diário do Rio (2/1/2026): Copacabana 2,6 mln (2,5 l'anno prima), tutta Rio 5,1 mln su 13 palchi; Istat al 1/1/2026: Milano 1.362.863, Roma 2.745.062.
+- Fonti lette senza esito: Eurostat Statistics Explained (sito fermo per manutenzione fino al 4/1), La Sicilia (non raggiungibile), Quotidiano Sanità e Brussels Times (solo Italia, Irlanda e UE).
+- Calendario pieno fino all'1/1/2027 (4 Reel al giorno). Prossimo rifornimento: dal 2/1/2027.
