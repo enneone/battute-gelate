@@ -12205,6 +12205,247 @@
    "argomento": "TV",
    "icona": "📺",
    "copertina_titolo": "Quanti guardano *il Capodanno*"
+  },
+  {
+   "id": "D103-eta-mediana-ue",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 162,
+   "kicker": "ETÀ MEDIANA DELLA POPOLAZIONE · UE, 1° GENNAIO 2025",
+   "hook": [
+    "Il paese più vecchio",
+    "d'Europa? *Siamo noi*"
+   ],
+   "min": 35,
+   "max": 50,
+   "passo": 5,
+   "unita": "anni",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 49.1,
+     "focus": true
+    },
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 47.3
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 47.3
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 47.2
+    },
+    {
+     "n": "Malta",
+     "f": "🇲🇹",
+     "v": 40.0
+    },
+    {
+     "n": "Lussemburgo",
+     "f": "🇱🇺",
+     "v": 39.8
+    },
+    {
+     "n": "Irlanda",
+     "f": "🇮🇪",
+     "v": 39.6
+    }
+   ],
+   "media": {
+    "v": 44.9,
+    "label": "MEDIA UE"
+   },
+   "distacco_da": "Irlanda",
+   "messaggio": "Dal 2015 l'Italia è invecchiata di *3,9 anni*.",
+   "frasi": [
+    "Metà della popolazione ha più di…",
+    "Media UE: *44,9 anni*",
+    "Italia: *49,1*, la più alta",
+    "Irlanda: *39,6*, la più giovane"
+   ],
+   "domanda": [
+    "Paese di vecchi",
+    "*o paese saggio?*"
+   ],
+   "domanda2": "Scrivi VECCHI o SAGGI 👇",
+   "fonte": "EUROSTAT, STRUTTURA DELLA POPOLAZIONE E INVECCHIAMENTO (FEBBRAIO 2026) · ETÀ MEDIANA AL 1/1/2025 · VIA BTA, TO VIMA ED EUNEWS · ITALIA +3,9 ANNI DAL 2015",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "L'Italia è il paese più vecchio dell'Unione Europea: metà degli italiani ha più di 49,1 anni 👴 La media UE è 44,9. Dietro di noi Bulgaria e Portogallo (47,3) e Grecia (47,2). I più giovani sono Irlanda (39,6), Lussemburgo (39,8) e Malta (40). In dieci anni l'Italia è invecchiata di 3,9 anni. Dati Eurostat al 1° gennaio 2025. Paese di vecchi o paese saggio?",
+   "hashtag": "#eurostat #italia",
+   "copertina": [
+    "Età mediana:",
+    "Italia prima"
+   ],
+   "copertina_numero": "49,1 ANNI",
+   "argomento": "Età",
+   "icona": "👴",
+   "copertina_titolo": "Il paese *più vecchio* d'Europa"
+  },
+  {
+   "id": "P44-pressa-primo-dell-anno",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 163,
+   "hook": [
+    "Primo dell'anno:",
+    "chi *parte bene?*"
+   ],
+   "oggetti": [
+    "budino",
+    "anguria",
+    "pallina",
+    "uovo",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Budino, anguria, pallina antistress, uovo… e il vecchio cellulare 💥 Chi pensavi che partisse bene nel 2027? Cosa mettiamo sotto la pressa quest'anno?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Primo dell'anno:",
+    "chi parte bene?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi *parte bene?*"
+  },
+  {
+   "id": "D104-buoni-propositi",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 164,
+   "kicker": "BUONI PROPOSITI PER IL NUOVO ANNO · % DEGLI ITALIANI",
+   "hook": [
+    "Buoni propositi?",
+    "Li mantiene *il 7%*"
+   ],
+   "voci": [
+    {
+     "n": "Leggere di più",
+     "v": 40
+    },
+    {
+     "n": "Più aria aperta",
+     "v": 32
+    },
+    {
+     "n": "Yoga o meditazione",
+     "v": 22
+    },
+    {
+     "n": "Iscriversi in palestra",
+     "v": 19
+    },
+    {
+     "n": "Un corso online",
+     "v": 18
+    },
+    {
+     "n": "Attività creative",
+     "v": 17
+    },
+    {
+     "n": "Uno sport",
+     "v": 16
+    }
+   ],
+   "suffisso": "%",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "messaggio": "Solo il *7%* li ha sempre mantenuti.",
+   "frasi": [
+    "L'87% fa almeno un proposito",
+    "Primo: *leggere di più*",
+    "La palestra? *Solo il 19%*",
+    "Sempre: *solo il 7%*"
+   ],
+   "domanda": [
+    "Il tuo proposito",
+    "*per il 2027?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "YOUGOV ITALIA, BUONI PROPOSITI 2026 (5/2/2026) · 1.051 INTERVISTE ONLINE, 18+ ANNI, 27-28/1/2026 · PIÙ RISPOSTE POSSIBILI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "L'87% degli italiani fa almeno un buon proposito per l'anno nuovo, ma solo il 7% dice di averli sempre mantenuti 📚 Il più comune è leggere di più (40%), poi passare più tempo all'aria aperta (32%), yoga, pilates o meditazione (22%), la palestra (19%), un corso online (18%). L'ostacolo numero uno? La mancanza di tempo, per il 39%. Ultimo sondaggio YouGov. Il tuo proposito per il 2027?",
+   "hashtag": "#buonipropositi #2027",
+   "copertina": [
+    "Buoni propositi:",
+    "solo il 7%"
+   ],
+   "copertina_numero": "7 %",
+   "argomento": "Propositi",
+   "icona": "📚",
+   "copertina_titolo": "Chi *mantiene* i propositi",
+   "no_low": true
+  },
+  {
+   "id": "D105-capodanno-rio",
+   "template": "hype",
+   "numero": 165,
+   "fps": 60,
+   "tema": "nero",
+   "persone": true,
+   "kicker": "IL CAPODANNO PIÙ GRANDE DEL MONDO",
+   "titolo": "COPACABANA",
+   "valore": 2600000,
+   "etichetta": "persone *in spiaggia*",
+   "confronti": [
+    {
+     "n": "Milano",
+     "sub": "tutti gli abitanti",
+     "v": 1362863
+    },
+    {
+     "n": "Roma",
+     "sub": "tutti gli abitanti",
+     "v": 2745062
+    },
+    {
+     "n": "Rio",
+     "sub": "13 palchi in città",
+     "v": 5100000
+    }
+   ],
+   "frasi": [
+    "Più di *tutta Milano*",
+    "Quasi come *tutta Roma*",
+    "In tutta Rio: *5,1 milioni*"
+   ],
+   "domanda": [
+    "Capodanno in piazza",
+    "*o a casa?*"
+   ],
+   "domanda2": "Scrivi PIAZZA o CASA 👇",
+   "fonte": "CAPODANNO 2025-26: STIME DEL COMUNE DI RIO VIA AGÊNCIA BRASIL E DIÁRIO DO RIO (2/1/2026) · ABITANTI DI MILANO E ROMA: ISTAT AL 1/1/2026",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "L'ultimo Capodanno a Copacabana c'erano circa 2,6 milioni di persone 🎆 Più di tutti gli abitanti di Milano (1,36 milioni) e quasi quanti quelli di Roma (2,75 milioni). Contando i 13 palchi sparsi per Rio si arriva a 5,1 milioni. Un anno prima a Copacabana erano 2,5 milioni. Stime del Comune di Rio, abitanti Istat. Capodanno in piazza o a casa?",
+   "hashtag": "#capodanno #rio",
+   "copertina": [
+    "Capodanno",
+    "a Rio"
+   ],
+   "copertina_numero": "2,6 MLN",
+   "argomento": "Capodanno",
+   "icona": "🎆",
+   "copertina_titolo": "Il Capodanno *più grande*"
   }
  ]
 }
