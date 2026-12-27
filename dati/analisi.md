@@ -925,3 +925,27 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - **Prezzi, rincari e inflazione fuori dal piano per una settimana** (fino al 2/1): tre uscite su tre sotto la metà della mediana.
 - 1/1/2027: società (asse: età mediana in UE, Italia la più vecchia, Eurostat), pressa P44 con sequenza nuova (budino, anguria, pallina, uovo), buoni propositi (barre, YouGov: solo il 7% li mantiene), Capodanno a Rio alle 21:15 (hype: Copacabana 2,6 milioni contro gli abitanti di Milano e Roma).
 - Scartati: età mediana per tutti i paesi (sito Eurostat fermo dal 23/12 al 4/1: usati solo i paesi citati da BTA, To Vima ed Eunews), sondaggi sui propositi per il 2027 (non ancora usciti: usato YouGov di inizio 2026, scritto in fonte).
+
+## 27 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (13/12-26/12): mediana **118** visualizzazioni (contando i Reel a 0). Post del 26/12 letti dopo circa 12-22 ore.
+
+| Reel (26/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D85 regali sbagliati (12:30) | barre | feste e famiglia | 118 | 108 | 38,9% | 4,0 s | 0 |
+| P38 pressa Santo Stefano (15:00, nero) | pressa | pressa | 120 | 112 | **63,7%** | **7,7 s** | 0 |
+| D86 nati nel 2025 (18:30) | punti | società | **124** | 112 | 39,1% | 5,5 s | 0 |
+| D87 spesa per l'istruzione UE (21:15, arancio) | asse | scuola e giovani | 120 | 111 | 32,4% | 3,5 s | 0 |
+
+- Giornata regolare: tutti e quattro tra 118 e 124, vicino alla mediana. D86 (punti, Istat) il migliore dei dati, con 5,5 s di tempo medio.
+- Aggiornati: D82 prezzi a novembre salito da 46 a 72 (resta fra i più bassi con D78 a 46); D76 viaggi di Natale 83.
+- D81 (24/12), D73 (20/12) e il Reel Netflix del 17/12 ancora a 0: letture mancanti, i post risultano pubblicati.
+- **Pressa** (ultima settimana): 115-140, 55-68% oltre 3 s, 7,5-10,3 s. **Reel di dati** (esclusi i 0): 46-133, 24-47% oltre 3 s, 2,6-5,6 s.
+- **Per template**: punti D86 124, D76 83; barre D85 118, D82 72; asse D87 120, D79 111; hype D84 122; classifica3d D83 111, D80 133.
+- **Per tema**: società e demografia 120-124, soldi e lavoro 131-133, calcio 112-114, musica 122, feste e famiglia 118, prezzi e rincari 46-72, tecnologia 46-111.
+- Migliori: P33 pressa (140), D65 priorità dei giovani (139), D80 spese impreviste (133). Peggiori (esclusi i 0): D78 smartphone (46), D82 prezzi a novembre (72), D76 viaggi di Natale (83).
+- Interazioni: un solo commento in 14 giorni (pressa P30 del 18/12), nessuna condivisione o salvataggio; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (27/12)
+- Nessun template al doppio della mediana (236), nessun Reel sopra 3 volte (354), nessuno sotto la metà (59) per 4 uscite di fila: il piano resta com'è. Spiegone e sfida ancora fuori. Prezzi e rincari fuori fino al 2/1 compreso.
+- 2/1/2027 (sabato): lavoro e vacanze alle 12:30 (barre: i ponti del 2027, 5 feste nel weekend, tema caldo di inizio anno), pressa P45 con sequenza nuova (pomodoro, budino, panettone, smartphone), calcio alle 18:30 (countdown: i giocatori più preziosi della Serie A, Transfermarkt via Sky), TV e musica alle 21:15 (asse arancio: ascolti della finale di Sanremo 2021-2026, apre la stagione di Sanremo 2027).
+- Ritocchi dopo i fotogrammi: ponti con 3 frasi invece di 4 (la terza restava a schermo meno di un secondo) e senza evidenziare l'ultima voce; ganci di ponti e Sanremo accorciati (andavano su tre righe).
