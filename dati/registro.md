@@ -463,3 +463,15 @@
   - 21:15 **D105 Capodanno a Rio** (hype, nero, pubblico viaggi ed eventi): stime del Comune di Rio via Agência Brasil e Diário do Rio (2/1/2026): Copacabana 2,6 mln (2,5 l'anno prima), tutta Rio 5,1 mln su 13 palchi; Istat al 1/1/2026: Milano 1.362.863, Roma 2.745.062.
 - Fonti lette senza esito: Eurostat Statistics Explained (sito fermo per manutenzione fino al 4/1), La Sicilia (non raggiungibile), Quotidiano Sanità e Brussels Times (solo Italia, Irlanda e UE).
 - Calendario pieno fino all'1/1/2027 (4 Reel al giorno). Prossimo rifornimento: dal 2/1/2027.
+
+## 27/12/2026 (controllo automatico del mattino)
+- Post del 26/12 (regali sbagliati, pressa, nati nel 2025, spesa per l'istruzione) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione. D81 (24/12), D73 (20/12) e il Netflix del 17/12 ancora a 0 nelle statistiche ma pubblicati: lettura mancante.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 118. Migliore del 26/12: D86 nati nel 2025 124 (punti, 5,5 s di tempo medio); P38 pressa 120 con la tenuta più alta (63,7%, 7,7 s). D82 prezzi a novembre risalito a 72.
+- Cambiato in base ai dati: nessuna soglia superata, piano invariato (spiegone e sfida ancora fuori, prezzi fuori fino al 2/1). Ponti con 3 frasi invece di 4 (una restava a schermo meno di un secondo); ganci di ponti, pressa e Sanremo accorciati (andavano su tre righe, quello della pressa toccava la pressa); copertina dei ponti con l'ombrellone (il calendario emoji mostrava "17 luglio").
+- Programmati il 2/1/2027 (video dal commit 4a65bee):
+  - 12:30 **D106 ponti 2027** (barre, carta, pubblico lavoro e vacanze): Open 20/12/2026 e calendario: 5 feste nel weekend (25/4, 1/5, Ferragosto, Natale, Santo Stefano); Epifania 10 giorni con 4 di ferie, 2 giugno e Immacolata 9 con 4, fine anno 9 con 5; Capodanno, Pasquetta, San Francesco, Ognissanti 3 giorni senza ferie.
+  - 15:00 **P45 pressa** "Sabato: chi si salva?" (nero): pomodoro, budino, panettone, smartphone, cellulare.
+  - 18:30 **D107 giocatori più preziosi della Serie A** (countdown, carta, pubblico calcio): Transfermarkt via Sky Sport 22/12/2026: Nico Paz 100, Lautaro 80, Yildiz 75, Pio Esposito 70, Ramón e Malen 65, Bastoni, Koné e Moreira 60, Højlund 55 (anche Baturina a 55).
+  - 21:15 **D108 finali di Sanremo** (asse, arancio, pubblico TV e musica): Auditel, spettatori medi della finale: 2026 11.022.000 (68,8%), 2025 13.427.000 (Total Audience, Il Fatto Quotidiano), 2024 14.301.000 (74,1%) e 2023 12.256.000 (Open), 2022 13.380.000 e 2021 11.477.000 (AGI).
+- Fonti lette senza esito: Centro Meteo Italiano sugli ascolti di Sanremo (solo prime serate e share).
+- Calendario pieno fino al 2/1/2027 (4 Reel al giorno). Prossimo rifornimento: dal 3/1/2027.
