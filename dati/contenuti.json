@@ -12726,6 +12726,278 @@
    "argomento": "Sanremo",
    "icona": "🎤",
    "copertina_titolo": "La finale *meno vista*"
+  },
+  {
+   "id": "D109-nomi-nati-2025",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 169,
+   "kicker": "NOMI DEI NATI NEL 2025 · BAMBINI E BAMBINE · ISTAT",
+   "hook": [
+    "Il nome più dato?",
+    "*Leonardo*"
+   ],
+   "voci": [
+    {
+     "n": "Leonardo",
+     "v": 5895
+    },
+    {
+     "n": "Edoardo",
+     "v": 5485
+    },
+    {
+     "n": "Sofia",
+     "v": 4389
+    },
+    {
+     "n": "Tommaso",
+     "v": 4237
+    },
+    {
+     "n": "Alessandro",
+     "v": 4082
+    },
+    {
+     "n": "Francesco",
+     "v": 4010
+    },
+    {
+     "n": "Aurora",
+     "v": 3956
+    },
+    {
+     "n": "Lorenzo",
+     "v": 3798
+    },
+    {
+     "n": "Mattia",
+     "v": 3719
+    },
+    {
+     "n": "Ginevra",
+     "v": 3686
+    },
+    {
+     "n": "Gabriele",
+     "v": 3671
+    },
+    {
+     "n": "Vittoria",
+     "v": 3626
+    }
+   ],
+   "suffisso": "",
+   "dec": 0,
+   "evidenzia_top": 1,
+   "no_low": true,
+   "messaggio": "Il primo nome da bambina: *Sofia, 4.389*.",
+   "frasi": [
+    "I nomi più dati nel 2025",
+    "Primo: *Leonardo*, 5.895 bambini",
+    "Prima bambina: *Sofia*, terza"
+   ],
+   "domanda": [
+    "Il tuo nome",
+    "*è in classifica?*"
+   ],
+   "domanda2": "Scrivi il tuo nome 👇",
+   "fonte": "ISTAT, NATALITÀ E FECONDITÀ DELLA POPOLAZIONE RESIDENTE, ANNO 2025 (OTTOBRE 2026) · VIA SKY TG24 (10/11/2026) E FOCUS JUNIOR (18/12/2026) · PRIMI 12 NOMI TRA MASCHILI E FEMMINILI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Il nome più dato ai bambini nati in Italia nel 2025 è Leonardo: 5.895 volte 👶 Secondo Edoardo con 5.485, poi Tommaso, Alessandro e Francesco. Tra le bambine vince Sofia con 4.389, davanti ad Aurora (3.956), Ginevra (3.686) e Vittoria (3.626). Dati Istat sui nati nel 2025. Il tuo nome è in classifica?",
+   "hashtag": "#nomi #istat",
+   "copertina": [
+    "I nomi",
+    "più scelti"
+   ],
+   "copertina_numero": "5.895",
+   "argomento": "Nomi 2025",
+   "icona": "👶",
+   "copertina_titolo": "Il nome *più scelto*"
+  },
+  {
+   "id": "P46-pressa-domenica",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 170,
+   "hook": [
+    "Domenica:",
+    "chi *tiene duro?*"
+   ],
+   "oggetti": [
+    "anguria",
+    "pallina_natale",
+    "uovo",
+    "lattina",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Anguria, pallina dell'albero, uovo, lattina… e il vecchio cellulare 💥 Chi pensavi che tenesse duro? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Domenica:",
+    "chi tiene duro?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi *tiene duro?*"
+  },
+  {
+   "id": "D110-medaglie-milano-cortina",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 171,
+   "kicker": "OLIMPIADI DI MILANO CORTINA 2026 · MEDAGLIE TOTALI",
+   "hook": [
+    "Milano Cortina:",
+    "*30 medaglie* azzurre"
+   ],
+   "voci": [
+    {
+     "n": "Norvegia",
+     "s": "18 ori",
+     "v": 41
+    },
+    {
+     "n": "Stati Uniti",
+     "s": "12 ori",
+     "v": 33
+    },
+    {
+     "n": "Italia",
+     "s": "10 ori",
+     "v": 30
+    },
+    {
+     "n": "Germania",
+     "s": "8 ori",
+     "v": 26
+    },
+    {
+     "n": "Giappone",
+     "s": "5 ori",
+     "v": 24
+    },
+    {
+     "n": "Francia",
+     "s": "8 ori",
+     "v": 23
+    },
+    {
+     "n": "Svizzera",
+     "s": "6 ori",
+     "v": 23
+    },
+    {
+     "n": "Paesi Bassi",
+     "s": "10 ori",
+     "v": 20
+    },
+    {
+     "n": "Svezia",
+     "s": "8 ori",
+     "v": 18
+    },
+    {
+     "n": "Austria",
+     "s": "5 ori",
+     "v": 18
+    }
+   ],
+   "suffisso": " medaglie",
+   "dec": 0,
+   "nota": "Il record precedente: *20 medaglie* nel 1994.",
+   "frasi": [
+    "Le medaglie di Milano Cortina",
+    "Italia terza: *30 medaglie*",
+    "Norvegia prima: *41 medaglie*",
+    "Mai così tante *nella nostra storia*"
+   ],
+   "frasi_at": [
+    9,
+    3,
+    1,
+    "fine"
+   ],
+   "domanda": [
+    "La medaglia",
+    "*più bella?*"
+   ],
+   "domanda2": "Scrivi lo sport 👇",
+   "fonte": "MEDAGLIERE FINALE DI MILANO CORTINA 2026 VIA SKY TG24 (22/2/2026) · ORDINE PER MEDAGLIE TOTALI, A PARI TOTALE CONTANO GLI ORI (PER ORI L'ITALIA È QUARTA) · RECORD PRECEDENTE: LILLEHAMMER 1994, 20 MEDAGLIE",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Alle Olimpiadi di Milano Cortina l'Italia ha vinto 30 medaglie: 10 ori, 6 argenti e 14 bronzi 🥇 Per numero di medaglie siamo terzi, dietro solo alla Norvegia (41) e agli Stati Uniti (33), davanti a Germania (26) e Giappone (24). Il record precedente era di 20 medaglie, a Lillehammer 1994. Medagliere finale via Sky TG24. Qual è stata la medaglia più bella?",
+   "hashtag": "#milanocortina2026 #olimpiadi",
+   "copertina": [
+    "Milano Cortina:",
+    "30 medaglie"
+   ],
+   "copertina_numero": "30 MEDAGLIE",
+   "argomento": "Olimpiadi",
+   "icona": "🥇",
+   "copertina_titolo": "L'Italia *da record*"
+  },
+  {
+   "id": "D111-lotteria-italia-biglietti",
+   "template": "hype",
+   "numero": 172,
+   "fps": 60,
+   "tema": "nero",
+   "persone": true,
+   "kicker": "LOTTERIA ITALIA · BIGLIETTI VENDUTI",
+   "titolo": "LOTTERIA",
+   "valore": 9600000,
+   "etichetta": "biglietti *l'anno scorso*",
+   "confronti": [
+    {
+     "n": "2021-22",
+     "sub": "quasi 6,4 milioni",
+     "v": 6400000
+    },
+    {
+     "n": "2024-25",
+     "sub": "un anno prima",
+     "v": 8600000
+    },
+    {
+     "n": "1988",
+     "sub": "il record",
+     "v": 37400000
+    }
+   ],
+   "frasi": [
+    "Nel 2021-22: *6,4 milioni*",
+    "Nel 2024-25: *8,6 milioni*",
+    "Nel 1988: *37,4 milioni*"
+   ],
+   "domanda": [
+    "Tu il biglietto",
+    "*l'hai comprato?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EDIZIONE 2025-26 E 2024-25: AGIMEG VIA MILANO FINANZA (5/1/2026) · 2021-22 E 1988: AGIPRONEWS VIA LA NAZIONE (5/1/2023) · 2026-27: STIMA AGIPRONEWS VIA FANPAGE (24/12/2026), SOTTO I 9 MILIONI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "L'anno scorso la Lotteria Italia ha venduto circa 9,6 milioni di biglietti, il massimo dal 2011 🎟️ Un anno prima erano 8,6 milioni, nel 2021-22 quasi 6,4. Ma il record resta lontanissimo: nel 1988 furono 37,4 milioni. Quest'anno le stime parlano di un calo tra il 6 e l'8%, sotto i 9 milioni. Estrazione il 6 gennaio. Tu il biglietto l'hai comprato?",
+   "hashtag": "#lotteriaitalia #6gennaio",
+   "copertina": [
+    "Lotteria",
+    "Italia"
+   ],
+   "copertina_numero": "9,6 MLN",
+   "argomento": "Lotteria",
+   "icona": "🎟️",
+   "copertina_titolo": "Quanti *biglietti*"
   }
  ]
 }

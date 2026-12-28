@@ -949,3 +949,27 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - Nessun template al doppio della mediana (236), nessun Reel sopra 3 volte (354), nessuno sotto la metà (59) per 4 uscite di fila: il piano resta com'è. Spiegone e sfida ancora fuori. Prezzi e rincari fuori fino al 2/1 compreso.
 - 2/1/2027 (sabato): lavoro e vacanze alle 12:30 (barre: i ponti del 2027, 5 feste nel weekend, tema caldo di inizio anno), pressa P45 con sequenza nuova (pomodoro, budino, panettone, smartphone), calcio alle 18:30 (countdown: i giocatori più preziosi della Serie A, Transfermarkt via Sky), TV e musica alle 21:15 (asse arancio: ascolti della finale di Sanremo 2021-2026, apre la stagione di Sanremo 2027).
 - Ritocchi dopo i fotogrammi: ponti con 3 frasi invece di 4 (la terza restava a schermo meno di un secondo) e senza evidenziare l'ultima voce; ganci di ponti e Sanremo accorciati (andavano su tre righe).
+
+## 28 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (14/12-27/12): mediana **117,5** visualizzazioni (contando i Reel a 0). Post del 27/12 letti dopo circa 12-22 ore.
+
+| Reel (27/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D88 spumante delle feste (12:30) | barre | cibo e feste | **23** | 21 | 22,7% | 2,8 s | 0 |
+| P39 pressa ultima domenica (15:00, nero) | pressa | pressa | **120** | 109 | **57,8%** | **7,7 s** | 0 |
+| D89 ranking ATP 2026 (18:30) | countdown | sport (tennis) | 82 | 76 | 23,0% | 3,6 s | 0 |
+| D90 Doomsday debutto mondiale (21:15) | hype | cinema | 119 | 106 | 43,8% | **6,4 s** | 0 |
+
+- Giornata debole al mattino: D88 spumante a 23 (il più basso tra quelli letti, apertura poco trattenuta: 22,7% oltre 3 s); D89 tennis 82. Tengono la pressa (120) e l'hype su Doomsday (119, 6,4 s di tempo medio, il migliore tra i dati di ieri).
+- D81 (24/12), D73 (20/12) e il Reel Netflix del 17/12 ancora a 0: letture mancanti, i post risultano pubblicati.
+- **Pressa** (ultima settimana): 107-122, 58-68% oltre 3 s, 7,4-10,6 s. **Reel di dati** (esclusi i 0): 23-124, 23-47% oltre 3 s.
+- **Per template** (ultime uscite): barre D88 23, D85 118, D82 72; countdown D89 82; hype D90 119, D84 117; punti D86 112; asse D87 111.
+- **Per tema**: cinema 106-119, società e demografia 103-112, sport non calcio 76-100, cibo e feste 21-105.
+- Migliori: P30 pressa (16/12, 133), D65 priorità dei giovani (123), D80 spese impreviste (122) e D90 Doomsday (119). Peggiori (esclusi i 0): D88 spumante (23), D78 smartphone (46), D82 prezzi a novembre (72).
+- Interazioni: un solo commento in 14 giorni (pressa del 18/12), nessuna condivisione o salvataggio; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (28/12)
+- Nessun template al doppio della mediana (235), nessun Reel sopra 3 volte (353). Sotto la metà (59) solo D88 (barre), una uscita: nessun template esce dal piano. Spiegone e sfida ancora fuori.
+- 3/1/2027 (domenica): società alle 12:30 (barre: nomi più dati ai nati nel 2025, Istat), pressa P46 con sequenza nuova (anguria, pallina dell'albero, uovo, lattina), sport alle 18:30 (countdown: medaglie di Milano Cortina 2026, Italia terza per totale), gioco e TV alle 21:15 (hype nero: biglietti della Lotteria Italia a tre giorni dall'estrazione del 6/1; l'hype è il template di dati che ha tenuto meglio ieri).
+- Ritocchi: copertina delle medaglie con un titolo diverso dal numero ("30 medaglie" ripetuto due volte).
+- Idee scartate per dati incompleti: abbonati della Serie A 2026/27 (trovati solo quelli 2024/25), stipendi degli allenatori 2026/27 (lista di agosto, nel frattempo diversi esoneri).
