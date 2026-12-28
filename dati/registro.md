@@ -475,3 +475,15 @@
   - 21:15 **D108 finali di Sanremo** (asse, arancio, pubblico TV e musica): Auditel, spettatori medi della finale: 2026 11.022.000 (68,8%), 2025 13.427.000 (Total Audience, Il Fatto Quotidiano), 2024 14.301.000 (74,1%) e 2023 12.256.000 (Open), 2022 13.380.000 e 2021 11.477.000 (AGI).
 - Fonti lette senza esito: Centro Meteo Italiano sugli ascolti di Sanremo (solo prime serate e share).
 - Calendario pieno fino al 2/1/2027 (4 Reel al giorno). Prossimo rifornimento: dal 3/1/2027.
+
+## 28/12/2026 (controllo automatico del mattino)
+- Post del 27/12 (spumante, pressa, ranking ATP, Doomsday) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione. D81 (24/12), D73 (20/12) e il Netflix del 17/12 ancora a 0 nelle statistiche ma pubblicati: lettura mancante.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 117,5. Migliore del 27/12: P39 pressa 120 (57,8% oltre 3 s, 7,7 s) e D90 Doomsday 119 (hype, 6,4 s). Peggiore D88 spumante 23 (barre), poi D89 tennis 82.
+- Cambiato in base ai dati: nessuna soglia superata (D88 sotto la metà della mediana ma una sola uscita), piano invariato; spiegone e sfida ancora fuori. Il 21:15 del 3/1 va all'hype, il template di dati che ha tenuto meglio ieri. Copertina delle medaglie con un titolo diverso dal numero.
+- Programmati il 3/1/2027 (video dal commit e40a932):
+  - 12:30 **D109 nomi dei nati nel 2025** (barre, carta, pubblico società e famiglia): Istat, nati nel 2025, via Sky TG24 (10/11/2026) e Focus Junior (18/12/2026): Leonardo 5.895, Edoardo 5.485, Sofia 4.389, Tommaso 4.237, Alessandro 4.082, Francesco 4.010, Aurora 3.956, Lorenzo 3.798, Mattia 3.719, Ginevra 3.686, Gabriele 3.671, Vittoria 3.626.
+  - 15:00 **P46 pressa** "Domenica: chi tiene duro?" (nero): anguria, pallina dell'albero, uovo, lattina, cellulare.
+  - 18:30 **D110 medaglie di Milano Cortina 2026** (countdown, carta, pubblico sport): medagliere finale via Sky TG24 (22/2/2026), per medaglie totali: Norvegia 41, Stati Uniti 33, Italia 30 (10-6-14), Germania 26, Giappone 24, Francia e Svizzera 23, Paesi Bassi 20, Svezia e Austria 18; record precedente dell'Italia 20 (Lillehammer 1994).
+  - 21:15 **D111 Lotteria Italia** (hype, nero, pubblico gioco e TV): biglietti venduti 2025-26 circa 9,6 mln e 2024-25 8,6 mln (Agimeg via Milano Finanza, 5/1/2026), 2021-22 quasi 6,4 mln e record 1988 37,4 mln (Agipronews via La Nazione, 5/1/2023), 2026-27 stima sotto i 9 mln, -6/-8% (Agipronews via Fanpage, 24/12/2026).
+- Fonti lette senza esito: calciomercato.com sugli abbonati della Serie A (solo 2024/25), Sky Sport sugli stipendi degli allenatori 2026/27 (lista di agosto, superata dagli esoneri), comunicato ADM sulla Lotteria 2023 (senza biglietti venduti).
+- Calendario pieno fino al 3/1/2027 (4 Reel al giorno). Prossimo rifornimento: dal 4/1/2027.

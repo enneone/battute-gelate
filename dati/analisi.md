@@ -965,7 +965,7 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - **Pressa** (ultima settimana): 107-122, 58-68% oltre 3 s, 7,4-10,6 s. **Reel di dati** (esclusi i 0): 23-124, 23-47% oltre 3 s.
 - **Per template** (ultime uscite): barre D88 23, D85 118, D82 72; countdown D89 82; hype D90 119, D84 117; punti D86 112; asse D87 111.
 - **Per tema**: cinema 106-119, società e demografia 103-112, sport non calcio 76-100, cibo e feste 21-105.
-- Migliori: P30 pressa (16/12, 133), D65 priorità dei giovani (123), D80 spese impreviste (122) e D90 Doomsday (119). Peggiori (esclusi i 0): D88 spumante (23), D78 smartphone (46), D82 prezzi a novembre (72).
+- Migliori: la pressa del 16/12 (133), D65 priorità dei giovani (123), D80 spese impreviste (122) e D90 Doomsday (119). Peggiori (esclusi i 0): D88 spumante (23), D78 smartphone (46), D82 prezzi a novembre (72).
 - Interazioni: un solo commento in 14 giorni (pressa del 18/12), nessuna condivisione o salvataggio; nessuna proposta di oggetti per la pressa.
 
 ### Decisioni (28/12)
