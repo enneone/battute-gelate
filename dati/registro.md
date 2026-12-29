@@ -487,3 +487,15 @@
   - 21:15 **D111 Lotteria Italia** (hype, nero, pubblico gioco e TV): biglietti venduti 2025-26 circa 9,6 mln e 2024-25 8,6 mln (Agimeg via Milano Finanza, 5/1/2026), 2021-22 quasi 6,4 mln e record 1988 37,4 mln (Agipronews via La Nazione, 5/1/2023), 2026-27 stima sotto i 9 mln, -6/-8% (Agipronews via Fanpage, 24/12/2026).
 - Fonti lette senza esito: calciomercato.com sugli abbonati della Serie A (solo 2024/25), Sky Sport sugli stipendi degli allenatori 2026/27 (lista di agosto, superata dagli esoneri), comunicato ADM sulla Lotteria 2023 (senza biglietti venduti).
 - Calendario pieno fino al 3/1/2027 (4 Reel al giorno). Prossimo rifornimento: dal 4/1/2027.
+
+## 29/12/2026 (controllo automatico del mattino)
+- Post del 28/12 (durata dei saldi, pressa, posti vacanti, Serie A nel 2026) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione. D81 (24/12), D73 (20/12) e il Netflix del 17/12 ancora a 0 nelle statistiche ma pubblicati: lettura mancante.
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 116,5. Migliore del 28/12: P40 pressa 127 con la tenuta più alta di sempre (73,0% oltre 3 s, 9,8 s). Peggiore D91 saldi 19 (barre), secondo 12:30 di fila crollato dopo D88 spumante (31).
+- Cambiato in base ai dati: nessuna soglia superata; niente `barre` il 4/1 (già 1/1, 2/1 e 3/1, ultime uscite deboli) e consumi e prezzi in pausa fino al 7/1. Pressa che apre con un oggetto che si rompe subito (l'uovo), come P40. Ganci del calciomercato e una frase del cinema accorciati dopo i fotogrammi (andavano su tre righe).
+- Programmati il 4/1/2027 (video dal commit 43e4d7e):
+  - 12:30 **D112 incassi del cinema** (asse, carta, pubblico cinema): Cinetel, 2026 al 27/12 643,3 mln € e 2019 635,9 (Boxofficebiz 28/12/2026), 2025 496,6 (L'Adige), 2024 493,9 (Cinemaitaliano.info), 2023 495,7 (LaPresse 10/1/2024); biglietti 2026 83,9 mln (+28%), 2019 97,6 mln.
+  - 15:00 **P47 pressa** "Lunedì: chi ne esce vivo?" (nero): uovo, smartphone, pallina antistress, pomodoro, cellulare.
+  - 18:30 **D113 colpi di gennaio più cari** (countdown, carta, pubblico calcio): Sky Sport 14/1/2026: Vlahovic 83,5, Kulusevski 39, Paquetá 38,4, Piatek 35, Giménez 30,2, Eriksen 27, Rovella 26, Robinio Vaz 25 (bonus compresi, confermato da Sky Sport 3/2/2026), Seedorf e Lobotka 24; escluso il prestito con riscatto di Malen. Mercato 28/12/2026-1/2/2027 (Fanpage 21/12/2026).
+  - 21:15 **D114 Minecraft** (hype, nero, pubblico gaming): oltre 425 mln di copie (Asha Sharma, Xbox, 26/9/2026, via 4Gamers); abitanti Italia 58.907.354 (Istat al 31/12/2025, comunicato 17/12/2026), USA 341.145.670 (Census al 1/1/2025), UE 450,4 mln (Eurostat al 1/1/2025).
+- Fonti lette senza esito: RDS e Open sulle sigarette 2027 (prezzi per marca non ancora decisi, manovra non definitiva), BusinessOnline sulle pensioni 2027 (fasce della manovra non definitive), Sky TG24 sulla Befana (dati 2026, non adatti al template), NIQ su GTA VI (già usato), Census sulla popolazione al 1/1/2027 (esce il 31/12).
+- Calendario pieno fino al 4/1/2027 (4 Reel al giorno). Prossimo rifornimento: dal 5/1/2027.
