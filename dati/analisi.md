@@ -973,3 +973,27 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - 3/1/2027 (domenica): società alle 12:30 (barre: nomi più dati ai nati nel 2025, Istat), pressa P46 con sequenza nuova (anguria, pallina dell'albero, uovo, lattina), sport alle 18:30 (countdown: medaglie di Milano Cortina 2026, Italia terza per totale), gioco e TV alle 21:15 (hype nero: biglietti della Lotteria Italia a tre giorni dall'estrazione del 6/1; l'hype è il template di dati che ha tenuto meglio ieri).
 - Ritocchi: copertina delle medaglie con un titolo diverso dal numero ("30 medaglie" ripetuto due volte).
 - Idee scartate per dati incompleti: abbonati della Serie A 2026/27 (trovati solo quelli 2024/25), stipendi degli allenatori 2026/27 (lista di agosto, nel frattempo diversi esoneri).
+
+## 29 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (15/12-28/12): mediana **116,5** visualizzazioni (contando i Reel a 0). Post del 28/12 letti dopo circa 12-22 ore.
+
+| Reel (28/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D91 durata dei saldi (12:30) | barre | consumi | **19** | 17 | 17,6% | 2,2 s | 0 |
+| P40 pressa lunedì (15:00, nero) | pressa | pressa | **127** | 116 | **73,0%** | **9,8 s** | 0 |
+| D92 posti vacanti UE (18:30) | asse | lavoro | 103 | 95 | 44,8% | 4,2 s | 0 |
+| D93 Serie A nel 2026 (21:15, arancio) | countdown | calcio | 114 | 103 | 42,7% | 5,2 s | 0 |
+
+- La pressa con il pomodoro in apertura (si rompe subito) ha la tenuta più alta di sempre (73,0% oltre 3 s).
+- Secondo giorno di fila con il 12:30 crollato su un `barre`: D88 spumante 31 (aggiornato da 23), D91 saldi 19. Ultime 4 uscite del barre: D82 72, D85 118, D88 31, D91 19 (3 su 4 sotto la metà della mediana, 58).
+- D81 (24/12), D73 (20/12) e il Reel Netflix del 17/12 ancora a 0: letture mancanti, i post risultano pubblicati.
+- **Per template** (ultime uscite): pressa 109-127 (52-73% oltre 3 s); countdown D93 114, D89 110; asse D92 103, D87 120; hype D90 119, D84 122; punti D86 124; barre vedi sopra.
+- **Per tema**: calcio 103-115, lavoro 95-131, cinema 105-119, consumi e prezzi 17-72 (il più debole).
+- Migliori: P40 pressa (127, 73%), D86 nati (124), D80 spese impreviste (133, del 24/12). Peggiori: D91 saldi (19), D88 spumante (31), D78 smartphone (46).
+- Interazioni: un solo commento in 14 giorni (pressa del 18/12), nessuna condivisione o salvataggio; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (29/12)
+- Nessun template al doppio della mediana (233), nessun Reel sopra 3 volte (349,5). Il `barre` non ha 4 uscite di fila sotto la metà (D85 a 118), quindi resta nel piano, ma il 4/1 non lo uso: già programmato il 1/1, 2/1 e 3/1. Consumi e prezzi in pausa fino al 7/1 (saldi e spumante i più bassi). Spiegone e sfida ancora fuori.
+- 4/1/2027 (lunedì): cinema alle 12:30 (asse: incassi 2026 sopra il 2019, Cinetel), pressa P47 che apre con l'uovo (apertura che si rompe, come P40), calcio alle 18:30 (countdown: i colpi di gennaio più cari, a mercato aperto), gaming alle 21:15 (hype nero: Minecraft 425 milioni di copie contro gli abitanti di Italia, USA e UE).
+- Ritocchi dopo i fotogrammi: ganci di calciomercato e una frase del cinema accorciati (andavano su tre righe).
+- Idee scartate: Spotify Wrapped (ancora senza numeri), pensioni 2027 (fasce della manovra non definitive), Befana (dati solo del 2026, template `punti` legato ai milioni), popolazione mondiale al 1/1/2027 (il Census la pubblica il 31/12), sigarette (prezzi 2027 per marca non ancora decisi).

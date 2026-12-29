@@ -12998,6 +12998,259 @@
    "argomento": "Lotteria",
    "icona": "🎟️",
    "copertina_titolo": "Quanti *biglietti*"
+  },
+  {
+   "id": "D112-cinema-incassi-2026",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 173,
+   "kicker": "INCASSI DEI CINEMA IN ITALIA · CINETEL",
+   "hook": [
+    "Cinema 2026:",
+    "*meglio del 2019*"
+   ],
+   "min": 0,
+   "max": 700,
+   "passo": 100,
+   "unita": "mln €",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "2026",
+     "f": "🎬",
+     "v": 643.3,
+     "focus": true
+    },
+    {
+     "n": "2019",
+     "f": "🎬",
+     "v": 635.9
+    },
+    {
+     "n": "2025",
+     "f": "🎬",
+     "v": 496.6
+    },
+    {
+     "n": "2023",
+     "f": "🎬",
+     "v": 495.7
+    },
+    {
+     "n": "2024",
+     "f": "🎬",
+     "v": 493.9
+    }
+   ],
+   "distacco_da": "2025",
+   "messaggio": "Biglietti venduti nel 2026: *83,9 milioni*.",
+   "frasi": [
+    "Quanto incassano i cinema in un anno",
+    "Nel 2026: *643 milioni*",
+    "*147 milioni* più del 2025",
+    "Superato anche il *2019*"
+   ],
+   "domanda": [
+    "Quante volte",
+    "*sei andato al cinema?*"
+   ],
+   "domanda2": "Scrivi il numero 👇",
+   "fonte": "CINETEL · 2026 AL 27/12 (QUATTRO GIORNI ANCORA DA CONTARE) E 2019 VIA BOXOFFICEBIZ (28/12/2026) · 2025 VIA L'ADIGE · 2024 VIA CINEMAITALIANO.INFO · 2023 VIA LAPRESSE (10/1/2024) · ANNI INTERI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Al 27 dicembre i cinema italiani hanno incassato 643,3 milioni di euro nel 2026: più di tutto il 2019 (635,9 milioni), l'ultimo anno prima del Covid 🎬 Nel 2025 erano 496,6 milioni, nel 2024 493,9, nel 2023 495,7. I biglietti venduti sono 83,9 milioni, il 28% in più del 2025 ma ancora sotto i 97,6 milioni del 2019. Dati Cinetel. Quante volte sei andato al cinema quest'anno?",
+   "hashtag": "#cinema #boxoffice",
+   "copertina": [
+    "Cinema 2026:",
+    "meglio del 2019"
+   ],
+   "copertina_numero": "643 MLN €",
+   "argomento": "Cinema",
+   "icona": "🎬",
+   "copertina_titolo": "Meglio *del 2019*"
+  },
+  {
+   "id": "P47-pressa-lunedi",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 174,
+   "hook": [
+    "Lunedì:",
+    "chi *ne esce vivo?*"
+   ],
+   "oggetti": [
+    "uovo",
+    "telefono",
+    "pallina",
+    "pomodoro",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Uovo, smartphone, pallina antistress, pomodoro… e il vecchio cellulare 💥 Chi pensavi che ne uscisse vivo? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Lunedì:",
+    "chi ne esce vivo?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi *ne esce vivo?*"
+  },
+  {
+   "id": "D113-colpi-di-gennaio",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 175,
+   "kicker": "SERIE A · GLI ACQUISTI PIÙ CARI DEL MERCATO DI GENNAIO",
+   "hook": [
+    "Gennaio:",
+    "il colpo *più caro?*"
+   ],
+   "voci": [
+    {
+     "n": "Vlahovic",
+     "s": "Juventus, 2022",
+     "v": 83.5
+    },
+    {
+     "n": "Kulusevski",
+     "s": "Juventus, 2020",
+     "v": 39
+    },
+    {
+     "n": "Paquetá",
+     "s": "Milan, 2019",
+     "v": 38.4
+    },
+    {
+     "n": "Piatek",
+     "s": "Milan, 2019",
+     "v": 35
+    },
+    {
+     "n": "Giménez",
+     "s": "Milan, 2025",
+     "v": 30.2
+    },
+    {
+     "n": "Eriksen",
+     "s": "Inter, 2020",
+     "v": 27
+    },
+    {
+     "n": "Rovella",
+     "s": "Juventus, 2021",
+     "v": 26
+    },
+    {
+     "n": "Robinio Vaz",
+     "s": "Roma, 2026",
+     "v": 25
+    },
+    {
+     "n": "Seedorf",
+     "s": "Inter, 2000",
+     "v": 24
+    },
+    {
+     "n": "Lobotka",
+     "s": "Napoli, 2020",
+     "v": 24
+    }
+   ],
+   "suffisso": " mln €",
+   "dec": 1,
+   "nota": "Il mercato chiude *il 1° febbraio*.",
+   "frasi": [
+    "I colpi di gennaio più cari",
+    "Giménez al Milan: *30,2 milioni*",
+    "Kulusevski secondo: *39 milioni*",
+    "Vlahovic: *più del doppio*"
+   ],
+   "frasi_at": [
+    9,
+    5,
+    2,
+    "fine"
+   ],
+   "domanda": [
+    "Chi compreresti",
+    "*a gennaio?*"
+   ],
+   "domanda2": "Scrivi il nome 👇",
+   "fonte": "SKY SPORT, ACQUISTI PIÙ COSTOSI DI SEMPRE A GENNAIO IN SERIE A (14/1/2026) · VAZ BONUS COMPRESI, CONFERMATO DA SKY SPORT (3/2/2026) · ESCLUSO IL PRESTITO CON RISCATTO DI MALEN (ROMA, 2026) · DATE DEL MERCATO: FANPAGE (21/12/2026)",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Il colpo di gennaio più caro della storia della Serie A resta Dusan Vlahovic: 83,5 milioni, dalla Fiorentina alla Juventus nel 2022 ⚽ Più del doppio del secondo, Kulusevski (39 milioni, 2020). Poi Paquetá (38,4) e Piatek (35), tutti e due al Milan nel 2019, e Giménez (30,2) nel 2025. Il mercato invernale è aperto dal 28 dicembre e chiude il 1° febbraio. Classifica Sky Sport. Chi compreresti a gennaio?",
+   "hashtag": "#calciomercato #seriea",
+   "copertina": [
+    "Il colpo di gennaio",
+    "più caro"
+   ],
+   "copertina_numero": "83,5 MLN €",
+   "argomento": "Calciomercato",
+   "icona": "⚽",
+   "copertina_titolo": "Il colpo *più caro*"
+  },
+  {
+   "id": "D114-minecraft-copie",
+   "template": "hype",
+   "numero": 176,
+   "fps": 60,
+   "tema": "nero",
+   "persone": true,
+   "kicker": "MINECRAFT · COPIE VENDUTE NEL MONDO",
+   "titolo": "MINECRAFT",
+   "valore": 425000000,
+   "etichetta": "copie *vendute*",
+   "confronti": [
+    {
+     "n": "Italia",
+     "sub": "tutti gli abitanti",
+     "v": 58907354
+    },
+    {
+     "n": "USA",
+     "sub": "tutti gli abitanti",
+     "v": 341145670
+    },
+    {
+     "n": "UE",
+     "sub": "tutti gli abitanti",
+     "v": 450400000
+    }
+   ],
+   "frasi": [
+    "Più di *7 volte l'Italia*",
+    "Più di *tutti gli americani*",
+    "Quasi *tutta l'UE*"
+   ],
+   "domanda": [
+    "Ci hai mai",
+    "*giocato?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "XBOX, ASHA SHARMA DOPO MINECRAFT LIVE (26/9/2026) VIA 4GAMERS (28/9/2026): OLTRE 425 MILIONI DI COPIE · ABITANTI: ISTAT AL 31/12/2025, US CENSUS BUREAU AL 1/1/2025, EUROSTAT AL 1/1/2025",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Minecraft ha venduto più di 425 milioni di copie nel mondo ⛏️ Più di 7 volte gli abitanti dell'Italia (58,9 milioni) e più di tutti gli americani (341 milioni). Per arrivare a tutta l'Unione Europea (450,4 milioni) manca poco. E ogni giorno, in media, più di 300 mila persone ci giocano per la prima volta. Dati Xbox, settembre 2026. Tu ci hai mai giocato?",
+   "hashtag": "#minecraft #videogiochi",
+   "copertina": [
+    "Minecraft:",
+    "425 milioni"
+   ],
+   "copertina_numero": "425 MLN",
+   "argomento": "Minecraft",
+   "icona": "⛏️",
+   "copertina_titolo": "Più copie *che americani*"
   }
  ]
 }
