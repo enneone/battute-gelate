@@ -13251,6 +13251,289 @@
    "argomento": "Minecraft",
    "icona": "⛏️",
    "copertina_titolo": "Più copie *che americani*"
+  },
+  {
+   "id": "D115-occupazione-ue-2025",
+   "template": "classifica3d",
+   "numero": 177,
+   "fps": 60,
+   "tema": "carta",
+   "hook": [
+    "In Italia lavora",
+    "*2 persone su 3*"
+   ],
+   "sottotitolo": "% DI OCCUPATI TRA 20 E 64 ANNI · <b>2025</b>",
+   "suffisso": "%",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 83.4
+    },
+    {
+     "n": "Svezia",
+     "f": "🇸🇪",
+     "v": 81.8
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 81.1
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 79.6
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 78.8
+    },
+    {
+     "n": "Media UE",
+     "f": "🇪🇺",
+     "v": 76.1
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 75.4
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 72.4
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 71.0
+    },
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 69.0
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 67.6,
+     "focus": true
+    }
+   ],
+   "nota": "Donne occupate in Italia: *58%*.",
+   "frasi": [
+    "Italia: *67,6%*, ultima",
+    "Media UE: *76,1%*",
+    "Paesi Bassi: *83,4%*"
+   ],
+   "frasi_at": [
+    "Italia",
+    "Media UE",
+    "Paesi Bassi"
+   ],
+   "domanda": [
+    "Tu lavori",
+    "*o cerchi lavoro?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "EUROSTAT, TASSO DI OCCUPAZIONE 20-64 ANNI, 2025 · COMUNICATO DEL 17/4/2026 VIA LAPRESSE E FORMAT RESEARCH · ALTRI PAESI DAL DATABASE EUROSTAT LFSI_EMP_A · ALCUNI PAESI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2025 in Italia lavorava il 67,6% delle persone tra 20 e 64 anni: circa 2 su 3, il dato più basso dell'Unione Europea 💼 La media UE è 76,1%. Ci superano anche Romania (69%) e Grecia (71%), la Spagna è a 72,4%, la Germania a 81,1%. In testa i Paesi Bassi con 83,4%. Tra le donne italiane lavora il 58%. Dati Eurostat. Tu lavori o stai cercando?",
+   "hashtag": "#lavoro #europa",
+   "copertina": [
+    "Lavoro:",
+    "Italia ultima in UE"
+   ],
+   "copertina_numero": "67,6 %",
+   "argomento": "Lavoro",
+   "icona": "💼",
+   "copertina_titolo": "Italia *ultima* in UE"
+  },
+  {
+   "id": "P48-pressa-befana",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 178,
+   "hook": [
+    "Befana:",
+    "chi *resta intero?*"
+   ],
+   "oggetti": [
+    "pomodoro",
+    "pallina_natale",
+    "budino",
+    "lattina",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Pomodoro, pallina dell'albero, budino, lattina… e il vecchio cellulare 💥 Chi pensavi che restasse intero? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Befana:",
+    "chi resta intero?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi *resta intero?*"
+  },
+  {
+   "id": "D116-valore-rose-serie-a",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 179,
+   "kicker": "SERIE A · VALORE DELLE ROSE, AGGIORNAMENTO DI DICEMBRE",
+   "hook": [
+    "Quanto vale",
+    "*la tua squadra?*"
+   ],
+   "voci": [
+    {
+     "n": "Inter",
+     "s": "-18 da settembre",
+     "v": 713
+    },
+    {
+     "n": "Como",
+     "s": "+88 da settembre",
+     "v": 623
+    },
+    {
+     "n": "Juventus",
+     "s": "-56 da settembre",
+     "v": 563
+    },
+    {
+     "n": "Roma",
+     "s": "+77 da settembre",
+     "v": 550
+    },
+    {
+     "n": "Milan",
+     "s": "+75 da settembre",
+     "v": 549
+    },
+    {
+     "n": "Atalanta",
+     "s": "-10 da settembre",
+     "v": 427
+    },
+    {
+     "n": "Napoli",
+     "s": "-52 da settembre",
+     "v": 381
+    },
+    {
+     "n": "Lazio",
+     "s": "+101 da settembre",
+     "v": 356
+    },
+    {
+     "n": "Fiorentina",
+     "s": "+8 da settembre",
+     "v": 330
+    },
+    {
+     "n": "Bologna",
+     "s": "+6 da settembre",
+     "v": 224
+    }
+   ],
+   "suffisso": " mln €",
+   "dec": 0,
+   "nota": "Ultimo il Lecce: *82 milioni*.",
+   "frasi": [
+    "Le rose che valgono di più",
+    "Lazio: *+101 milioni*",
+    "Il Como è *secondo*",
+    "Inter prima: *713 milioni*"
+   ],
+   "frasi_at": [
+    10,
+    8,
+    2,
+    "fine"
+   ],
+   "domanda": [
+    "La tua squadra",
+    "*vale troppo poco?*"
+   ],
+   "domanda2": "Scrivi la squadra 👇",
+   "fonte": "TRANSFERMARKT, AGGIORNAMENTO INVERNALE DEI VALORI DI MERCATO VIA SKY SPORT (23/12/2026) · VARIAZIONI RISPETTO A SETTEMBRE, IN MILIONI DI EURO",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "La rosa che vale di più in Serie A è quella dell'Inter: 713 milioni di euro ⚽ Secondo il Como con 623, poi Juventus (563), Roma (550) e Milan (549). Da settembre la Lazio è cresciuta di 101 milioni, il Como di 88, mentre Juventus (-56) e Napoli (-52) hanno perso più valore. Ultimo il Lecce con 82. Valori Transfermarkt di dicembre, via Sky Sport. La tua squadra quanto vale?",
+   "hashtag": "#seriea #calcio",
+   "copertina": [
+    "Le rose",
+    "più ricche"
+   ],
+   "copertina_numero": "713 MLN €",
+   "argomento": "Serie A",
+   "icona": "⚽",
+   "copertina_titolo": "Le rose *più ricche*"
+  },
+  {
+   "id": "D117-bad-bunny-stream",
+   "template": "hype",
+   "numero": 180,
+   "fps": 60,
+   "tema": "nero",
+   "persone": true,
+   "kicker": "SPOTIFY WRAPPED 2026 · STREAM DI BAD BUNNY",
+   "titolo": "BAD BUNNY",
+   "valore": 19500000000,
+   "etichetta": "stream su *Spotify* nel 2026",
+   "confronti": [
+    {
+     "n": "Italia",
+     "sub": "tutti gli abitanti",
+     "v": 58907354
+    },
+    {
+     "n": "Spotify",
+     "sub": "tutti gli utenti",
+     "v": 780000000
+    },
+    {
+     "n": "Mondo",
+     "sub": "tutti gli abitanti",
+     "v": 8200000000
+    }
+   ],
+   "frasi": [
+    "*331 stream* per ogni italiano",
+    "Circa *25* per ogni utente",
+    "*Più di 2* per ogni persona"
+   ],
+   "domanda": [
+    "Tu lo",
+    "*ascolti?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "SPOTIFY WRAPPED 2026 VIA ROLLING STONE ITALIA ED EURONEWS (2/12/2026): OLTRE 19,5 MILIARDI DI STREAM, OLTRE 780 MILIONI DI UTENTI · ABITANTI: ISTAT AL 31/12/2025, US CENSUS BUREAU (MONDO A LUGLIO 2026)",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2026 Bad Bunny ha superato i 19,5 miliardi di stream su Spotify: è l'artista più ascoltato al mondo per la quinta volta 🎧 Sono 331 ascolti per ogni italiano, circa 25 per ogni utente di Spotify (oltre 780 milioni) e più di 2 per ogni persona sulla Terra (8,2 miliardi). In Italia il più ascoltato è Geolier. Dati Spotify Wrapped 2026. Tu lo ascolti?",
+   "hashtag": "#spotifywrapped #musica",
+   "copertina": [
+    "Bad Bunny:",
+    "19,5 miliardi"
+   ],
+   "copertina_numero": "19,5 MLD",
+   "argomento": "Spotify",
+   "icona": "🎧",
+   "copertina_titolo": "Più stream *che persone*"
   }
  ]
 }

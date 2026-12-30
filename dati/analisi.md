@@ -997,3 +997,27 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - 4/1/2027 (lunedì): cinema alle 12:30 (asse: incassi 2026 sopra il 2019, Cinetel), pressa P47 che apre con l'uovo (apertura che si rompe, come P40), calcio alle 18:30 (countdown: i colpi di gennaio più cari, a mercato aperto), gaming alle 21:15 (hype nero: Minecraft 425 milioni di copie contro gli abitanti di Italia, USA e UE).
 - Ritocchi dopo i fotogrammi: ganci di calciomercato e una frase del cinema accorciati (andavano su tre righe).
 - Idee scartate: Spotify Wrapped (ancora senza numeri), pensioni 2027 (fasce della manovra non definitive), Befana (dati solo del 2026, template `punti` legato ai milioni), popolazione mondiale al 1/1/2027 (il Census la pubblica il 31/12), sigarette (prezzi 2027 per marca non ancora decisi).
+
+## 30 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (16/12-29/12): mediana **115,5** visualizzazioni (contando i Reel a 0). Post del 29/12 letti dopo circa 12-22 ore.
+
+| Reel (29/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D94 casa con 200 mila euro (12:30) | barre | casa | **12** | 13 | 16,7% | 1,6 s | 0 |
+| P41 pressa (15:00, nero) | pressa | pressa | **115** | 109 | **64,2%** | **8,3 s** | 0 |
+| D95 film più visti della stagione (18:30) | punti | cinema | **6** | 6 | 16,7% | 2,4 s | 0 |
+| D96 novembre a +2 gradi (21:15, arancio) | asse | clima | 50 | 47 | 29,8% | 2,7 s | 0 |
+
+- Giornata peggiore del periodo per i Reel di dati: D94 a 12, D95 a 6 (i due valori più bassi mai letti tra i pubblicati), D96 a 50 dopo 12 ore. La pressa tiene (115, 64% oltre 3 s): il calo non riguarda tutto l'account, ma i Reel di dati hanno aperture deboli (17-30% oltre 3 s contro il 35-45% di una settimana fa).
+- Aggiornati: P40 pressa 129 (73,3%), D93 Serie A nel 2026 114, D92 posti vacanti 110, D91 saldi 21, D88 spumante 31.
+- **Barre**, ultime 4 uscite: D85 118, D88 31, D91 21, D94 13 (3 di fila sotto la metà della mediana, 57,75). **Punti**: D95 6 dopo D86 124.
+- **Per template** (ultime uscite): pressa 109-129 (58-73% oltre 3 s); hype D90 119, D84 122; countdown D93 114, D89 110; classifica3d D83 111, D80 133; asse D92 110, D87 120, D96 50 (parziale).
+- **Per tema**: calcio 103-115, lavoro 110-131, società 112-124, cinema 6-119 (D95 crollato), casa e consumi 13-72.
+- Migliori: P40 pressa (129, 73,3%), D80 spese impreviste (133), D86 nati (124). Peggiori: D95 film della stagione (6), D94 casa (13), D91 saldi (21).
+- Interazioni: un solo commento in 14 giorni (pressa del 18/12), nessuna condivisione o salvataggio; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (30/12)
+- Nessun template al doppio della mediana (231), nessun Reel sopra 3 volte (346,5). Il `barre` è a 3 uscite di fila sotto la metà: se anche la prossima (D104 buoni propositi, 1/1) va sotto 58, esce dal piano per una settimana. Nessun `barre` né `punti` il 5/1. Consumi, prezzi e casa ancora in pausa fino al 7/1. Spiegone e sfida ancora fuori.
+- 5/1/2027 (martedì): lavoro alle 12:30 (classifica3d, il template di dati con le uscite migliori: tasso di occupazione 2025, Italia ultima in UE), pressa P48 che apre con il pomodoro (come P40, la tenuta più alta), calcio alle 18:30 (countdown: valore delle rose di Serie A, Transfermarkt di dicembre), musica alle 21:15 (hype nero: 19,5 miliardi di stream di Bad Bunny contro abitanti dell'Italia, utenti di Spotify e popolazione mondiale).
+- Ritocchi dopo i fotogrammi: frasi dell'occupazione riordinate (il grafico parte dall'Italia e sale), gancio della pressa accorciato (andava su tre righe e toccava la pressa), titolo della copertina del lavoro accorciato (toccava il numero). Nel template `hype` i valori oltre il miliardo si scrivono in "mld" e senza ",0".
+- Idee scartate: auto più vendute gennaio-novembre 2026 (classifica progressiva incompleta), programmi TV più visti del 2026 (lista senza fonte dei dati), utenti settimanali di ChatGPT (solo stime di stampa), canzoni di Spotify Wrapped Italia (classifiche senza numeri).
