@@ -13534,6 +13534,307 @@
    "argomento": "Spotify",
    "icona": "🎧",
    "copertina_titolo": "Più stream *che persone*"
+  },
+  {
+   "id": "D118-cani-in-europa",
+   "template": "classifica3d",
+   "numero": 181,
+   "fps": 60,
+   "tema": "carta",
+   "hook": [
+    "In Italia ci sono",
+    "*9 milioni di cani*"
+   ],
+   "sottotitolo": "CANI DOMESTICI, IN MILIONI · <b>2024</b>",
+   "suffisso": " mln",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Regno Unito",
+     "f": "🇬🇧",
+     "v": 13.4
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 10.5
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 9.7
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 9.0,
+     "focus": true
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 8.3
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 7.0
+    },
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 4.3
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 1.7
+    }
+   ],
+   "nota": "E i gatti in Italia? *11,9 milioni*.",
+   "frasi": [
+    "Italia: *9 milioni*, quarta",
+    "Germania: *10,5 milioni*",
+    "Regno Unito: *13,4 milioni*"
+   ],
+   "frasi_at": [
+    "Italia",
+    "Germania",
+    "Regno Unito"
+   ],
+   "domanda": [
+    "Cane o gatto:",
+    "*tu da che parte stai?*"
+   ],
+   "domanda2": "Scrivi CANE o GATTO 👇",
+   "fonte": "FEDIAF, FACTS & FIGURES 2026 · CANI DOMESTICI NEL 2024 (POLONIA 8,28, SPAGNA 6,96, ROMANIA 4,26, PAESI BASSI 1,67 MILIONI) · GATTI IN ITALIA 11,9 MILIONI · ALCUNI PAESI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "In Italia vivono 9 milioni di cani domestici 🐶 Più di noi solo Regno Unito (13,4 milioni), Germania (10,5) e Francia (9,7). Dietro ci sono Polonia (8,3) e Spagna (7). E i gatti sono ancora di più: 11,9 milioni. Dati FEDIAF sul 2024. Cane o gatto: tu da che parte stai?",
+   "hashtag": "#cani #animali",
+   "copertina": [
+    "Cani",
+    "in Europa"
+   ],
+   "copertina_numero": "9 MLN",
+   "argomento": "Animali",
+   "icona": "🐶",
+   "copertina_titolo": "Quanti *cani* abbiamo"
+  },
+  {
+   "id": "P49-pressa-epifania",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 182,
+   "hook": [
+    "Epifania:",
+    "chi *cede?*"
+   ],
+   "oggetti": [
+    "uovo",
+    "budino",
+    "panettone",
+    "pallina_natale",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Uovo, budino, panettone, pallina dell'albero… e il vecchio cellulare 💥 L'Epifania tutte le feste si porta via: chi pensavi che cedesse per primo? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Epifania:",
+    "chi cede?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi *cede?*"
+  },
+  {
+   "id": "D119-citta-piu-visitate",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 183,
+   "kicker": "ARRIVI DI TURISTI STRANIERI NEL 2025 · MILIONI",
+   "hook": [
+    "La città con",
+    "*più turisti al mondo?*"
+   ],
+   "voci": [
+    {
+     "n": "Bangkok",
+     "s": "Thailandia",
+     "v": 30.3
+    },
+    {
+     "n": "Hong Kong",
+     "s": "Cina",
+     "v": 23.2
+    },
+    {
+     "n": "Londra",
+     "s": "Regno Unito",
+     "v": 22.7
+    },
+    {
+     "n": "Macao",
+     "s": "Cina",
+     "v": 20.4
+    },
+    {
+     "n": "Istanbul",
+     "s": "Turchia",
+     "v": 19.7
+    },
+    {
+     "n": "Dubai",
+     "s": "Emirati Arabi",
+     "v": 19.5
+    },
+    {
+     "n": "La Mecca",
+     "s": "Arabia Saudita",
+     "v": 18.7
+    },
+    {
+     "n": "Antalya",
+     "s": "Turchia",
+     "v": 18.6
+    },
+    {
+     "n": "Parigi",
+     "s": "Francia",
+     "v": 18.3
+    },
+    {
+     "n": "Kuala Lumpur",
+     "s": "Malesia",
+     "v": 17.3
+    }
+   ],
+   "suffisso": " mln",
+   "dec": 1,
+   "nota": "Nessuna città italiana *nella top 10*.",
+   "frasi": [
+    "Le città più visitate",
+    "Parigi è solo *nona*",
+    "Londra: *22,7 milioni*",
+    "Bangkok: *30,3 milioni*"
+   ],
+   "frasi_at": [
+    10,
+    8,
+    3,
+    "fine"
+   ],
+   "domanda": [
+    "Quale città",
+    "*vorresti vedere?*"
+   ],
+   "domanda2": "Scrivila nei commenti 👇",
+   "fonte": "EUROMONITOR INTERNATIONAL, TOP 100 CITY DESTINATIONS INDEX (5/12/2025) VIA TIME OUT E QUOTIDIANO.NET · ARRIVI INTERNAZIONALI 2025, STIME DI FINE ANNO",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "La città con più turisti stranieri al mondo è Bangkok: 30,3 milioni di arrivi nel 2025 ✈️ Dietro ci sono Hong Kong (23,2 milioni), Londra (22,7), Macao (20,4) e Istanbul (19,7). Parigi è solo nona con 18,3 milioni. Nessuna città italiana entra nella top 10. Stime Euromonitor International. Quale città vorresti vedere?",
+   "hashtag": "#viaggi #turismo",
+   "copertina": [
+    "Le città",
+    "più visitate"
+   ],
+   "copertina_numero": "30,3 MLN",
+   "argomento": "Viaggi",
+   "icona": "✈️",
+   "copertina_titolo": "Le città *più visitate*"
+  },
+  {
+   "id": "D120-abbandono-scolastico-ue",
+   "template": "asse",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 184,
+   "kicker": "GIOVANI 18-24 ANNI CHE HANNO LASCIATO PRESTO LA SCUOLA · % · 2025",
+   "hook": [
+    "Abbandono scolastico:",
+    "*Italia sotto la media*"
+   ],
+   "min": 0,
+   "max": 16,
+   "passo": 4,
+   "unita": "%",
+   "dec": 1,
+   "voci": [
+    {
+     "n": "Romania",
+     "f": "🇷🇴",
+     "v": 15.5
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 13.1
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 12.8
+    },
+    {
+     "n": "Italia",
+     "f": "🇮🇹",
+     "v": 8.2,
+     "focus": true
+    },
+    {
+     "n": "Irlanda",
+     "f": "🇮🇪",
+     "v": 3.6
+    },
+    {
+     "n": "Grecia",
+     "f": "🇬🇷",
+     "v": 3.0
+    },
+    {
+     "n": "Croazia",
+     "f": "🇭🇷",
+     "v": 2.1
+    }
+   ],
+   "media": {
+    "v": 9.1,
+    "label": "MEDIA UE"
+   },
+   "distacco_da": "Germania",
+   "messaggio": "Obiettivo UE per il 2030: *sotto il 9%*.",
+   "frasi": [
+    "Chi lascia la scuola presto?",
+    "Media UE: *9,1%*",
+    "Italia: *8,2%*, sotto la media",
+    "Germania: *13,1%*"
+   ],
+   "domanda": [
+    "Scuola finita",
+    "*o la rifaresti?*"
+   ],
+   "domanda2": "Scrivi FINITA o RIFAREI 👇",
+   "fonte": "EUROSTAT, GIOVANI 18-24 ANNI USCITI PRESTO DA ISTRUZIONE E FORMAZIONE, 2025 · VIA EURONEWS (16/6/2026) E IL SOLE 24 ORE (5/6/2026) · ALCUNI PAESI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2025 in Italia l'8,2% dei giovani tra 18 e 24 anni ha lasciato presto la scuola, sotto la media europea del 9,1% 📚 Fanno peggio di noi Germania (13,1%), Spagna (12,8%) e Romania (15,5%). I migliori sono Croazia (2,1%), Grecia (3%) e Irlanda (3,6%). L'obiettivo UE per il 2030 è restare sotto il 9%. Dati Eurostat. La scuola: finita o la rifaresti?",
+   "hashtag": "#scuola #eurostat",
+   "copertina": [
+    "Abbandono",
+    "scolastico"
+   ],
+   "copertina_numero": "8,2 %",
+   "argomento": "Scuola",
+   "icona": "📚",
+   "copertina_titolo": "Italia *sotto la media*"
   }
  ]
 }

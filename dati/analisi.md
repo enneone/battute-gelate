@@ -1021,3 +1021,25 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - 5/1/2027 (martedì): lavoro alle 12:30 (classifica3d, il template di dati con le uscite migliori: tasso di occupazione 2025, Italia ultima in UE), pressa P48 che apre con il pomodoro (come P40, la tenuta più alta), calcio alle 18:30 (countdown: valore delle rose di Serie A, Transfermarkt di dicembre), musica alle 21:15 (hype nero: 19,5 miliardi di stream di Bad Bunny contro abitanti dell'Italia, utenti di Spotify e popolazione mondiale).
 - Ritocchi dopo i fotogrammi: frasi dell'occupazione riordinate (il grafico parte dall'Italia e sale), gancio della pressa accorciato (andava su tre righe e toccava la pressa), titolo della copertina del lavoro accorciato (toccava il numero). Nel template `hype` i valori oltre il miliardo si scrivono in "mld" e senza ",0".
 - Idee scartate: auto più vendute gennaio-novembre 2026 (classifica progressiva incompleta), programmi TV più visti del 2026 (lista senza fonte dei dati), utenti settimanali di ChatGPT (solo stime di stampa), canzoni di Spotify Wrapped Italia (classifiche senza numeri).
+
+## 31 dicembre 2026 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (17/12-30/12): mediana **115** visualizzazioni (contando i Reel a 0). Post del 30/12 letti dopo circa 12-22 ore.
+
+| Reel (30/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D97 matrimoni in UE (12:30) | asse | società | 105 | 101 | 38,0% | 3,4 s | 0 |
+| P42 pressa (15:00, nero) | pressa | pressa | **122** | 112 | **64,6%** | **8,0 s** | 0 |
+| D98 classifica F1 2026 (18:30) | countdown | sport | **19** | 18 | 16,7% | 3,2 s | 0 |
+| D99 Switch 2 (21:15, nero) | hype | gaming | 0 | 0 | – | – | 0 (lettura mancante dopo 12 ore) |
+
+- Aggiornati: D96 novembre a +2 gradi 91 (era 50), D94 casa 17, D95 film della stagione 6 (fermo).
+- Secondo crollo di fila alle 18:30: D95 (6) e D98 (19), tutti e due sotto il 17% oltre 3 s. Alle 12:30 invece D97 torna a 105 dopo D91 (21) e D94 (17): il calo non è legato a un orario fisso ma ad aperture deboli (ganci senza un numero o un contrasto chiaro nel primo secondo).
+- **Countdown**: D98 19 dopo D93 114 e D89 110 (una sola uscita debole, resta nel piano). **Barre**: D88 31, D91 21, D94 17 (D100 del 31/12 decide: sotto 57,5 esce per una settimana). **Asse**: D97 105, D96 91, D92 110. **Pressa** stabile 115-137 (58-73% oltre 3 s).
+- Migliori del periodo: P40 pressa (129, 73,3%), D80 spese impreviste (133), P42 pressa (122, 64,6%). Peggiori: D95 film della stagione (6), D94 casa (17), D98 Formula 1 (19).
+- Interazioni: ancora un solo commento in 14 giorni, nessuna condivisione o salvataggio; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (31/12)
+- Nessun template al doppio della mediana (230), nessun Reel sopra 3 volte (345). Nessun template con 4 uscite di fila sotto la metà (57,5). Spiegone e sfida ancora fuori. Consumi, prezzi e casa in pausa fino al 7/1.
+- 6/1/2027 (mercoledì, Epifania): tre pubblici nuovi per allargare il bacino dopo i crolli di cinema e sport. Animali alle 12:30 (classifica3d: cani domestici in Europa, Italia quarta con 9 milioni, FEDIAF), pressa P49 che apre con l'uovo (si rompe subito, come P40 e P47), viaggi alle 18:30 (countdown: le città più visitate, nessuna italiana nella top 10, Euromonitor), scuola alle 21:15 (asse arancio: abbandono scolastico, Italia sotto la media UE, Eurostat). Niente `hype` (già dal 2/1 al 5/1 di fila), niente `barre` né `punti`.
+- Ritocchi dopo i fotogrammi: gancio della pressa accorciato ("Epifania: chi cede?", prima andava a capo a metà parola).
+- Idee scartate: velocità della banda larga (Ookla senza dato italiano nella fonte letta), competenze digitali 2025 (valori diversi tra Eunews e Orizzonte Scuola), età delle rose di Serie A (dati CIES di ottobre 2025, stagione passata), spettatori negli stadi (già usato in D47), ranking UEFA per nazioni (ultimo dato letto del 21/10), età delle madri al primo figlio e rischio di povertà (troppi pochi paesi nelle fonti).
