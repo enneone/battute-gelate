@@ -1043,3 +1043,27 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - 6/1/2027 (mercoledì, Epifania): tre pubblici nuovi per allargare il bacino dopo i crolli di cinema e sport. Animali alle 12:30 (classifica3d: cani domestici in Europa, Italia quarta con 9 milioni, FEDIAF), pressa P49 che apre con l'uovo (si rompe subito, come P40 e P47), viaggi alle 18:30 (countdown: le città più visitate, nessuna italiana nella top 10, Euromonitor), scuola alle 21:15 (asse arancio: abbandono scolastico, Italia sotto la media UE, Eurostat). Niente `hype` (già dal 2/1 al 5/1 di fila), niente `barre` né `punti`.
 - Ritocchi dopo i fotogrammi: gancio della pressa accorciato ("Epifania: chi cede?", prima andava a capo a metà parola).
 - Idee scartate: velocità della banda larga (Ookla senza dato italiano nella fonte letta), competenze digitali 2025 (valori diversi tra Eunews e Orizzonte Scuola), età delle rose di Serie A (dati CIES di ottobre 2025, stagione passata), spettatori negli stadi (già usato in D47), ranking UEFA per nazioni (ultimo dato letto del 21/10), età delle madri al primo figlio e rischio di povertà (troppi pochi paesi nelle fonti).
+
+## 1 gennaio 2027 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (18/12-31/12): mediana **115** visualizzazioni (contando i Reel a 0). Post del 31/12 letti dopo circa 12-22 ore.
+
+| Reel (31/12) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D100 chi entra prima nel 2027 (12:30) | barre | curiosità | **127** | 111 | 45,9% | 5,4 s | 0 |
+| P43 pressa (15:00, nero) | pressa | pressa | 126 | 112 | **67,0%** | **9,2 s** | 0 |
+| D101 bomber del 2026 (18:30) | countdown | calcio | 108 | 103 | 28,7% | 3,8 s | 0 |
+| D102 Capodanno in TV (21:15, nero) | hype | TV | 38 | 6 | 90,6% | 7,1 s | **1 salvataggio** (lettura parziale dopo 12 ore) |
+
+- D100 (127) chiude la serie negativa del `barre` (D88 31, D91 21, D94 18): il template resta nel piano. Il tema legato al giorno (Capodanno) ha aperto bene, 45,9% oltre 3 s.
+- D102: primo salvataggio da settimane e 90,6% oltre 3 s, ma su pochissime persone raggiunte (6): da rileggere domani.
+- Aggiornati: D98 Formula 1 63 (era 19), D96 novembre a +2 gradi 91, D97 matrimoni 105. D99 Switch 2 ancora a 0 (lettura mancante, come D81, D73 e il Netflix del 17/12).
+- **Per template** (ultime uscite): pressa 107-126 (58-73% oltre 3 s); barre D100 127; countdown D101 108, D98 63; asse D97 105, D96 91; hype D102 38 (parziale), D90 117.
+- **Per tema**: feste e calendario 111-127, calcio 103-108, società 101-112, cinema e casa i più deboli (6-18).
+- Migliori del periodo: P40 pressa (117 ora, 73,3%), D80 spese impreviste, D100 Capodanno (127). Peggiori: D95 film della stagione (6), D94 casa (18), D91 saldi (19).
+- Interazioni: un commento e un salvataggio in 14 giorni, nessuna condivisione; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (1/1)
+- Nessun template al doppio della mediana (230), nessun Reel sopra 3 volte (345), nessun template con 4 uscite di fila sotto la metà (57,5). Spiegone e sfida ancora fuori. Finita la pausa di consumi e prezzi: tornano il 7/1 con un tema di attualità (carburanti), non con i saldi.
+- 7/1/2027 (giovedì): carburanti alle 12:30 (barre carta: prezzo del gasolio in UE, Italia seconda dopo la Finlandia, Weekly Oil Bulletin), pressa P50 che apre con il pomodoro (come P40 e P48), pensioni alle 18:30 (asse carta: aumento lordo al mese con la rivalutazione del 3,2% da gennaio, solo assegni fino a 4 volte il minimo dove la percentuale piena è certa), gaming alle 21:15 (hype nero: 205 milioni di livestream dei Game Awards 2026 contro 2014, 2019 e 2025).
+- Ritocchi dopo i fotogrammi: kicker dell'hype accorciato (andava su due righe e toccava il titolo), asse delle pensioni da 4 a 7 voci (il grafico restava vuoto) e distacco "+32 €" tra 1.000 e 2.000 euro al posto di "−32 €".
+- Idee scartate: pedaggi 2027 (aumento del 2,1% solo richiesto, decreto non pubblicato al 30/12), ascolti del Capodanno 2027 (dati Auditel non ancora usciti alle 10 del 1/1), speranza di vita in UE (media 81,5 o 81,7 a seconda della fonte), consumo di pasta per paese (valori diversi tra Sky TG24 e Coldiretti), pensioni sopra 2.447 euro (fasce non definitive nella manovra).

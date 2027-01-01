@@ -13835,6 +13835,274 @@
    "argomento": "Scuola",
    "icona": "📚",
    "copertina_titolo": "Italia *sotto la media*"
+  },
+  {
+   "id": "D121-gasolio-europa",
+   "template": "barre",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 185,
+   "kicker": "PREZZO DEL GASOLIO AL LITRO · TASSE INCLUSE · 7/12/2026",
+   "hook": [
+    "Gasolio a *2,17 €*:",
+    "peggio solo la Finlandia"
+   ],
+   "voci": [
+    {
+     "n": "Finlandia",
+     "v": 2.472
+    },
+    {
+     "n": "Italia",
+     "v": 2.171
+    },
+    {
+     "n": "Paesi Bassi",
+     "v": 2.15
+    },
+    {
+     "n": "Belgio",
+     "v": 2.121
+    },
+    {
+     "n": "Germania",
+     "v": 2.101
+    },
+    {
+     "n": "Lituania",
+     "v": 2.098
+    },
+    {
+     "n": "Svezia",
+     "v": 2.043
+    },
+    {
+     "n": "Francia",
+     "v": 2.01
+    },
+    {
+     "n": "Austria",
+     "v": 1.991
+    },
+    {
+     "n": "Portogallo",
+     "v": 1.98
+    },
+    {
+     "n": "Irlanda",
+     "v": 1.961
+    },
+    {
+     "n": "Grecia",
+     "v": 1.909
+    },
+    {
+     "n": "Spagna",
+     "v": 1.695
+    },
+    {
+     "n": "Polonia",
+     "v": 1.594
+    },
+    {
+     "n": "Malta",
+     "v": 1.21
+    }
+   ],
+   "suffisso": " €",
+   "dec": 3,
+   "evidenzia_top": 2,
+   "messaggio": "Media UE: *1,948 €* al litro.",
+   "frasi": [
+    "Quanto costa il gasolio in Europa",
+    "Più caro solo in *Finlandia*",
+    "Noi *22 centesimi* sopra la media",
+    "Malta: *1,21 €* al litro"
+   ],
+   "domanda": [
+    "Tu fai benzina",
+    "*o gasolio?*"
+   ],
+   "domanda2": "Scrivi BENZINA o GASOLIO 👇",
+   "fonte": "COMMISSIONE EUROPEA, WEEKLY OIL BULLETIN, SETTIMANA DEL 7/12/2026 · VIA FUEL-PRICES.EU (10/12/2026) · PREZZI MEDI AL LITRO, TASSE INCLUSE · MEDIA UE PONDERATA 1,948 € · ALCUNI PAESI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "In Italia il gasolio costa 2,171 euro al litro: in tutta l'Unione Europea è più caro solo in Finlandia (2,472) ⛽ Dietro di noi Paesi Bassi (2,150), Belgio (2,121) e Germania (2,101). La media UE è 1,948 euro, la Spagna è a 1,695 e Malta a 1,210. Da noi il gasolio costa più della benzina (1,895). Dati del Weekly Oil Bulletin della Commissione europea, settimana del 7 dicembre 2026. Tu fai benzina o gasolio?",
+   "hashtag": "#gasolio #carburanti",
+   "copertina": [
+    "Gasolio",
+    "in Europa"
+   ],
+   "copertina_numero": "2,17 €/L",
+   "argomento": "Gasolio",
+   "icona": "⛽",
+   "copertina_titolo": "Più caro *solo in Finlandia*"
+  },
+  {
+   "id": "P50-pressa-giovedi",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 186,
+   "hook": [
+    "Giovedì:",
+    "chi *regge?*"
+   ],
+   "oggetti": [
+    "pomodoro",
+    "pallina",
+    "anguria",
+    "budino",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Pomodoro, pallina antistress, anguria, budino… e il vecchio cellulare 💥 Chi pensavi che reggesse fino alla fine? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Giovedì:",
+    "chi regge?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi *regge?*"
+  },
+  {
+   "id": "D122-pensioni-aumento-2027",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 187,
+   "kicker": "PENSIONI 2027 · AUMENTO LORDO AL MESE · RIVALUTAZIONE DEL 3,2%",
+   "hook": [
+    "Pensioni: *+3,2%*",
+    "da gennaio"
+   ],
+   "min": 0,
+   "max": 80,
+   "passo": 10,
+   "unita": "€",
+   "dec": 0,
+   "voci": [
+    {
+     "n": "Da 2.250 €",
+     "f": "👵",
+     "v": 72
+    },
+    {
+     "n": "Da 2.000 €",
+     "f": "👵",
+     "v": 64,
+     "focus": true
+    },
+    {
+     "n": "Da 1.750 €",
+     "f": "👵",
+     "v": 56
+    },
+    {
+     "n": "Da 1.500 €",
+     "f": "👵",
+     "v": 48
+    },
+    {
+     "n": "Da 1.250 €",
+     "f": "👵",
+     "v": 40
+    },
+    {
+     "n": "Da 1.000 €",
+     "f": "👵",
+     "v": 32
+    },
+    {
+     "n": "Da 750 €",
+     "f": "👵",
+     "v": 24
+    }
+   ],
+   "distacco_da": "Da 1.000 €",
+   "messaggio": "Vale per assegni fino a *2.447 € lordi*.",
+   "frasi": [
+    "Quanto sale la pensione al mese",
+    "1.000 € lordi: *+32 €*",
+    "Il doppio dell'assegno: *+64 €*",
+    "Tutto *prima delle tasse*"
+   ],
+   "domanda": [
+    "A casa tua",
+    "*bastano 32 €?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "DECRETO MEF-LAVORO SULLA PEREQUAZIONE (GAZZETTA UFFICIALE 24/11/2026): +3,2% DAL 1/1/2027, PROVVISORIO · VIA INFORMAZIONE FISCALE (25/11/2026) E QUIFINANZA (9/12/2026) · AUMENTI LORDI, 100% PER ASSEGNI FINO A 4 VOLTE IL MINIMO (2.447,40 €)",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Da gennaio le pensioni salgono del 3,2%: su un assegno di 1.000 euro lordi al mese sono 32 euro in più 👵 Su 1.500 euro l'aumento è di 48, su 2.000 euro di 64, su 750 di 24. Tutti importi lordi, prima delle tasse. L'aumento pieno vale per le pensioni fino a 2.447 euro lordi, quattro volte il minimo; sopra la percentuale scende. Decreto sulla perequazione pubblicato in Gazzetta il 24 novembre 2026. A casa tua bastano?",
+   "hashtag": "#pensioni #2027",
+   "copertina": [
+    "Pensioni",
+    "2027"
+   ],
+   "copertina_numero": "+3,2 %",
+   "argomento": "Pensioni",
+   "icona": "👵",
+   "copertina_titolo": "Quanto *sale l'assegno*"
+  },
+  {
+   "id": "D123-game-awards-spettatori",
+   "template": "hype",
+   "numero": 188,
+   "fps": 60,
+   "tema": "nero",
+   "persone": true,
+   "kicker": "THE GAME AWARDS · LIVESTREAM",
+   "titolo": "GAME AWARDS",
+   "valore": 205000000,
+   "etichetta": "livestream *nel 2026*",
+   "confronti": [
+    {
+     "n": "2014",
+     "sub": "la prima edizione",
+     "v": 1900000
+    },
+    {
+     "n": "2019",
+     "sub": "cinque anni dopo",
+     "v": 45200000
+    },
+    {
+     "n": "2025",
+     "sub": "un anno fa",
+     "v": 171000000
+    }
+   ],
+   "frasi": [
+    "Nel 2014: *1,9 milioni*",
+    "Nel 2019: *45,2 milioni*",
+    "Nel 2025: *171 milioni*"
+   ],
+   "domanda": [
+    "Tu l'hai",
+    "*guardato?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "THE GAME AWARDS, DATI DI GEOFF KEIGHLEY (17/12/2026) VIA MULTIPLAYER.IT E GAMING.NET · LIVESTREAM GLOBALI DELLO SHOW COMPLETO, ESCLUSI DISNEY+, PRIME VIDEO, CLIP E VISIONI ON DEMAND",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "I The Game Awards 2026 hanno fatto 205 milioni di livestream in tutto il mondo, il 20% in più dell'anno prima 🎮 Nel 2025 erano 171 milioni, nel 2019 45,2 milioni, alla prima edizione del 2014 appena 1,9 milioni: in dodici anni oltre cento volte tanto. E non sono contati Disney+, Prime Video e le clip. Dati degli organizzatori. Tu lo hai guardato?",
+   "hashtag": "#thegameawards #videogiochi",
+   "copertina": [
+    "Game Awards:",
+    "205 milioni"
+   ],
+   "copertina_numero": "205 MLN",
+   "argomento": "Game Awards",
+   "icona": "🎮",
+   "copertina_titolo": "*Cento volte* il 2014"
   }
  ]
 }
