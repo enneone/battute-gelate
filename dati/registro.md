@@ -523,3 +523,15 @@
   - 21:15 **D120 abbandono scolastico** (asse, arancio, pubblico scuola): Eurostat 2025 via Euronews (16/6/2026) e Il Sole 24 Ore (5/6/2026): Romania 15,5%, Germania 13,1, Spagna 12,8, media UE 9,1, Italia 8,2, Irlanda 3,6, Grecia 3,0, Croazia 2,1; obiettivo UE 2030 sotto il 9%.
 - Fonti lette senza esito: ISPreview/Ookla sulla banda larga (Italia assente), Eunews e Orizzonte Scuola sulle competenze digitali (valori discordanti), Panorama/CIES sull'età delle rose (ottobre 2025), Calcio e Finanza sugli spettatori (già usato in D47), Sky Sport sul ranking UEFA (fermo al 21/10), Il Sole 24 Ore ed Euronews sull'età delle madri, Teleborsa sul rischio di povertà (pochi paesi).
 - Calendario pieno fino al 6/1/2027 (4 Reel al giorno). Prossimo rifornimento: dal 7/1/2027.
+
+## 1/1/2027 (controllo automatico del mattino)
+- Post del 31/12 (chi entra prima nel 2027, pressa, bomber del 2026, Capodanno in TV) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione. D99 Switch 2 ancora a 0 nelle statistiche (pubblicato: lettura mancante).
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 115. Migliore del 31/12: D100 Capodanno nel mondo 127 (barre, 45,9% oltre 3 s), che chiude la serie negativa del `barre`. P43 pressa 126 (67,0%, 9,2 s). D102 Capodanno in TV 38 dopo 12 ore, ma con il primo salvataggio da settimane.
+- Cambiato in base ai dati: il `barre` resta nel piano. Finita la pausa di consumi e prezzi: tornano il 7/1 con i carburanti, non con i saldi. Pensioni come pubblico nuovo. Pressa che apre con il pomodoro.
+- Programmati il 7/1/2027 (video dal commit 12e87dd):
+  - 12:30 **D121 gasolio in Europa** (barre, carta, pubblico auto e carburanti): Weekly Oil Bulletin della Commissione UE, settimana del 7/12/2026, via fuel-prices.eu (10/12/2026): Finlandia 2,472, Italia 2,171, Paesi Bassi 2,150, Belgio 2,121, Germania 2,101 ... Spagna 1,695, Polonia 1,594, Malta 1,210; media UE 1,948; benzina in Italia 1,895. Coerente con MIMIT via Teleborsa (29/12/2026: gasolio self 2,120).
+  - 15:00 **P50 pressa** "Giovedì: chi regge?" (nero): pomodoro, pallina antistress, anguria, budino, cellulare.
+  - 18:30 **D122 pensioni +3,2%** (asse, carta, pubblico pensioni): decreto sulla perequazione in Gazzetta il 24/11/2026 (Informazione Fiscale 25/11/2026, QuiFinanza 9/12/2026): +3,2% pieno fino a 4 volte il minimo (2.447,40 €); aumenti lordi da 24 € (750 €) a 72 € (2.250 €).
+  - 21:15 **D123 Game Awards** (hype, nero, pubblico gaming): 205 mln di livestream dello show completo nel 2026, 171 nel 2025, 45,2 nel 2019, 1,9 nel 2014 (Geoff Keighley 17/12/2026 via Multiplayer.it e Gaming.net).
+- Fonti lette senza esito: Motor1 sui pedaggi 2027 (aumento del 2,1% solo richiesto), Sorrisi e Ultime Notizie Flash sugli ascolti del Capodanno 2027 (dati non ancora usciti), Quotidiano Sanità e Format Research sulla speranza di vita (medie UE diverse), Sky TG24 e AGI sulla pasta (valori discordanti), YouTube sul Mondiale 2026 (dati di luglio, non attuali).
+- Calendario pieno fino al 7/1/2027 (4 Reel al giorno). Prossimo rifornimento: dal 8/1/2027.

@@ -1054,12 +1054,12 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 | D101 bomber del 2026 (18:30) | countdown | calcio | 108 | 103 | 28,7% | 3,8 s | 0 |
 | D102 Capodanno in TV (21:15, nero) | hype | TV | 38 | 6 | 90,6% | 7,1 s | **1 salvataggio** (lettura parziale dopo 12 ore) |
 
-- D100 (127) chiude la serie negativa del `barre` (D88 31, D91 21, D94 18): il template resta nel piano. Il tema legato al giorno (Capodanno) ha aperto bene, 45,9% oltre 3 s.
+- D100 (127) chiude la serie negativa del `barre` (D88 31, D91 21, D94 17): il template resta nel piano. Il tema legato al giorno (Capodanno) ha aperto bene, 45,9% oltre 3 s.
 - D102: primo salvataggio da settimane e 90,6% oltre 3 s, ma su pochissime persone raggiunte (6): da rileggere domani.
 - Aggiornati: D98 Formula 1 63 (era 19), D96 novembre a +2 gradi 91, D97 matrimoni 105. D99 Switch 2 ancora a 0 (lettura mancante, come D81, D73 e il Netflix del 17/12).
 - **Per template** (ultime uscite): pressa 107-126 (58-73% oltre 3 s); barre D100 127; countdown D101 108, D98 63; asse D97 105, D96 91; hype D102 38 (parziale), D90 117.
-- **Per tema**: feste e calendario 111-127, calcio 103-108, società 101-112, cinema e casa i più deboli (6-18).
-- Migliori del periodo: P40 pressa (117 ora, 73,3%), D80 spese impreviste, D100 Capodanno (127). Peggiori: D95 film della stagione (6), D94 casa (18), D91 saldi (19).
+- **Per tema**: feste e calendario 111-127, calcio 103-108, società 101-112, cinema e casa i più deboli (6-17).
+- Migliori del periodo: P40 pressa (129, 73,3%), D80 spese impreviste (133), D100 Capodanno (127). Peggiori: D95 film della stagione (6), D94 casa (17), D91 saldi (21).
 - Interazioni: un commento e un salvataggio in 14 giorni, nessuna condivisione; nessuna proposta di oggetti per la pressa.
 
 ### Decisioni (1/1)
