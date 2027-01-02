@@ -14103,6 +14103,324 @@
    "argomento": "Game Awards",
    "icona": "🎮",
    "copertina_titolo": "*Cento volte* il 2014"
+  },
+  {
+   "id": "D124-caffe-al-bar-citta",
+   "template": "asse",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 189,
+   "kicker": "ESPRESSO AL BAR · PREZZO MEDIO DI UNA TAZZINA · GIUGNO 2026",
+   "hook": [
+    "Caffè al bar:",
+    "*1,51 €* a Bolzano"
+   ],
+   "min": 0,
+   "max": 1.6,
+   "passo": 0.4,
+   "unita": "€",
+   "dec": 2,
+   "voci": [
+    {
+     "n": "Bolzano",
+     "f": "☕",
+     "v": 1.51
+    },
+    {
+     "n": "Pescara",
+     "f": "☕",
+     "v": 1.49
+    },
+    {
+     "n": "Trieste",
+     "f": "☕",
+     "v": 1.44
+    },
+    {
+     "n": "Torino",
+     "f": "☕",
+     "v": 1.38
+    },
+    {
+     "n": "Milano",
+     "f": "☕",
+     "v": 1.27
+    },
+    {
+     "n": "Napoli",
+     "f": "☕",
+     "v": 1.24,
+     "focus": true
+    },
+    {
+     "n": "Roma",
+     "f": "☕",
+     "v": 1.19
+    },
+    {
+     "n": "Catanzaro",
+     "f": "☕",
+     "v": 1.08
+    }
+   ],
+   "distacco_da": "Bolzano",
+   "messaggio": "Nel 2021 a Napoli costava *0,90 €*.",
+   "frasi": [
+    "Quanto costa un caffè al bar",
+    "Il più caro: *Bolzano*",
+    "Napoli: *1,24 €*",
+    "Catanzaro: *1,08 €*"
+   ],
+   "domanda": [
+    "Quanto paghi",
+    "*il tuo caffè?*"
+   ],
+   "domanda2": "Scrivi città e prezzo 👇",
+   "fonte": "OSSERVATORIO PREZZI E TARIFFE DEL MIMIT, PREZZO MEDIO DELL'ESPRESSO AL BAR, GIUGNO 2026 · VIA ALTROCONSUMO (1/10/2026) · ALCUNE DELLE 19 CITTÀ RILEVATE",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "A Bolzano un caffè al bar costa in media 1,51 euro: è la città più cara tra le 19 rilevate ☕ Dietro ci sono Pescara (1,49), Trieste (1,44) e Torino (1,38). A Milano si paga 1,27, a Napoli 1,24, a Roma 1,19. Il più economico è a Catanzaro: 1,08. Nel 2021 a Napoli la tazzina costava 0,90 euro. Prezzi medi di giugno 2026, Osservatorio prezzi del MIMIT via Altroconsumo. Tu quanto lo paghi?",
+   "hashtag": "#caffè #prezzi",
+   "copertina": [
+    "Caffè",
+    "al bar"
+   ],
+   "copertina_numero": "1,51 €",
+   "argomento": "Caffè",
+   "icona": "☕",
+   "copertina_titolo": "Il caffè *più caro*"
+  },
+  {
+   "id": "P51-pressa-venerdi",
+   "template": "pressa",
+   "fps": 60,
+   "tema": "nero",
+   "numero": 190,
+   "hook": [
+    "Venerdì:",
+    "chi *crolla?*"
+   ],
+   "oggetti": [
+    "lattina",
+    "budino",
+    "pomodoro",
+    "pallina",
+    "cellulare"
+   ],
+   "domanda": [
+    "Cosa mettiamo",
+    "sotto la *pressa?*"
+   ],
+   "domanda2": "Scrivilo nei commenti 👇",
+   "fonte": "",
+   "fine": "Seguici: ogni giorno una nuova prova.",
+   "didascalia": "Lattina, budino, pomodoro, pallina antistress… e il vecchio cellulare 💥 Chi pensavi che crollasse per primo? Cosa mettiamo sotto la pressa la prossima volta?",
+   "hashtag": "#pressaidraulica #satisfying",
+   "copertina": [
+    "Venerdì:",
+    "chi crolla?"
+   ],
+   "copertina_numero": "",
+   "copertina_kicker": "LA PRESSA",
+   "argomento": "La pressa",
+   "icona": "💥",
+   "copertina_titolo": "Chi *crolla?*"
+  },
+  {
+   "id": "D125-tennis-montepremi-2026",
+   "template": "countdown",
+   "fps": 60,
+   "tema": "carta",
+   "numero": 191,
+   "kicker": "TENNIS · MONTEPREMI ATP 2026 · MILIONI DI DOLLARI",
+   "hook": [
+    "Sinner? Solo *terzo*",
+    "nel 2026"
+   ],
+   "voci": [
+    {
+     "n": "Zverev",
+     "s": "Germania",
+     "v": 21.44
+    },
+    {
+     "n": "Alcaraz",
+     "s": "Spagna",
+     "v": 14.68
+    },
+    {
+     "n": "Sinner",
+     "s": "Italia",
+     "v": 11.6
+    },
+    {
+     "n": "Shelton",
+     "s": "Stati Uniti",
+     "v": 9.76
+    },
+    {
+     "n": "Medvedev",
+     "s": "Russia",
+     "v": 8.15
+    },
+    {
+     "n": "Musetti",
+     "s": "Italia · 6 mln a Riad",
+     "v": 8.09
+    },
+    {
+     "n": "Fils",
+     "s": "Francia",
+     "v": 6.27
+    },
+    {
+     "n": "Tiafoe",
+     "s": "Stati Uniti",
+     "v": 5.84
+    },
+    {
+     "n": "De Minaur",
+     "s": "Australia",
+     "v": 5.73
+    },
+    {
+     "n": "Djokovic",
+     "s": "Serbia",
+     "v": 5.57
+    }
+   ],
+   "suffisso": " mln $",
+   "dec": 1,
+   "nota": "Cobolli undicesimo: *5,4 milioni*.",
+   "frasi": [
+    "Chi ha guadagnato di più nel tennis",
+    "Musetti: *6 milioni* in un torneo",
+    "Sinner: *11,6 milioni*",
+    "Zverev primo: *21,4 milioni*"
+   ],
+   "frasi_at": [
+    10,
+    6,
+    3,
+    "fine"
+   ],
+   "domanda": [
+    "Chi guadagnerà",
+    "*di più nel 2027?*"
+   ],
+   "domanda2": "Scrivi il nome 👇",
+   "fonte": "SKY SPORT (31/12/2026), CLASSIFICA DEL MONTEPREMI ATP 2026 IN DOLLARI · COMPRESI I PREMI DEL SIX KINGS SLAM DI RIAD (ESIBIZIONE)",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "Nel 2026 il tennista che ha guadagnato di più in premi è Alexander Zverev: 21,44 milioni di dollari 🎾 Secondo Alcaraz con 14,68, terzo Sinner con 11,6. Poi Shelton (9,76), Medvedev (8,15) e Musetti (8,09), che di questi ne ha presi 6 in un solo torneo, l'esibizione Six Kings Slam di Riad. Cobolli è undicesimo con 5,36. Classifica del montepremi via Sky Sport. Chi guadagnerà di più nel 2027?",
+   "hashtag": "#tennis #sinner",
+   "copertina": [
+    "Tennis:",
+    "chi guadagna"
+   ],
+   "copertina_numero": "21,4 MLN $",
+   "argomento": "Tennis",
+   "icona": "🎾",
+   "copertina_titolo": "I più *ricchi*"
+  },
+  {
+   "id": "D126-salario-minimo-ue",
+   "template": "classifica3d",
+   "fps": 60,
+   "tema": "arancio",
+   "numero": 192,
+   "hook": [
+    "Salario minimo:",
+    "l'Italia *non ce l'ha*"
+   ],
+   "sottotitolo": "SALARIO MINIMO LORDO AL MESE · <b>LUGLIO 2026</b>",
+   "suffisso": " €",
+   "dec": 0,
+   "voci": [
+    {
+     "n": "Lussemburgo",
+     "f": "🇱🇺",
+     "v": 2771
+    },
+    {
+     "n": "Germania",
+     "f": "🇩🇪",
+     "v": 2343
+    },
+    {
+     "n": "Paesi Bassi",
+     "f": "🇳🇱",
+     "v": 2338
+    },
+    {
+     "n": "Belgio",
+     "f": "🇧🇪",
+     "v": 2234
+    },
+    {
+     "n": "Francia",
+     "f": "🇫🇷",
+     "v": 1867
+    },
+    {
+     "n": "Slovenia",
+     "f": "🇸🇮",
+     "v": 1482
+    },
+    {
+     "n": "Spagna",
+     "f": "🇪🇸",
+     "v": 1425,
+     "focus": true
+    },
+    {
+     "n": "Polonia",
+     "f": "🇵🇱",
+     "v": 1119
+    },
+    {
+     "n": "Portogallo",
+     "f": "🇵🇹",
+     "v": 1073
+    },
+    {
+     "n": "Croazia",
+     "f": "🇭🇷",
+     "v": 1050
+    },
+    {
+     "n": "Bulgaria",
+     "f": "🇧🇬",
+     "v": 620
+    }
+   ],
+   "nota": "Senza salario minimo per legge: *Italia e altri 4*.",
+   "frasi": [
+    "Bulgaria: *620 €* al mese",
+    "Spagna: *1.425 €*",
+    "Lussemburgo: *2.771 €*"
+   ],
+   "frasi_at": [
+    "Bulgaria",
+    "Spagna",
+    "Lussemburgo"
+   ],
+   "domanda": [
+    "Serve anche",
+    "*in Italia?*"
+   ],
+   "domanda2": "Scrivi SÌ o NO 👇",
+   "fonte": "EUROSTAT, SALARI MINIMI LORDI MENSILI A LUGLIO 2026 VIA EURONEWS (4/8/2026) · SENZA SALARIO MINIMO LEGALE: ITALIA, DANIMARCA, SVEZIA, AUSTRIA, FINLANDIA · ALCUNI PAESI",
+   "fine": "Seguici per i numeri dietro le notizie.",
+   "didascalia": "In 22 paesi dell'Unione Europea su 27 c'è un salario minimo per legge. L'Italia è tra i 5 che non ce l'hanno, con Danimarca, Svezia, Austria e Finlandia 💶 Il più alto è in Lussemburgo: 2.771 euro lordi al mese. Poi Irlanda (2.391), Germania (2.343) e Paesi Bassi (2.338). In Spagna è 1.425 euro, in Portogallo 1.073, in Bulgaria 620. Dati Eurostat di luglio 2026. Serve anche in Italia?",
+   "hashtag": "#salariominimo #lavoro",
+   "copertina": [
+    "Salario",
+    "minimo"
+   ],
+   "copertina_numero": "2.771 €",
+   "argomento": "Salari",
+   "icona": "💶",
+   "copertina_titolo": "Il salario *minimo* in UE",
+   "migliaia": true
   }
  ]
 }

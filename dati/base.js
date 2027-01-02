@@ -66,7 +66,9 @@ const ease = (x) => 1 - Math.pow(1 - cl(x), 3);
 const easeIO = (x) => { x = cl(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
 const back = (x) => { x = cl(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
 const lerp = (a, b, t) => a + (b - a) * t;
-const fmt = (n, dec) => Number(n).toLocaleString('it-IT', { minimumFractionDigits: dec || 0, maximumFractionDigits: dec || 0 });
+// reel.migliaia = true: anche i numeri a 4 cifre col punto (1.425), come nelle frasi
+let MIGLIAIA = false;
+const fmt = (n, dec) => Number(n).toLocaleString('it-IT', { minimumFractionDigits: dec || 0, maximumFractionDigits: dec || 0, useGrouping: MIGLIAIA ? 'always' : 'auto' });
 function rng(seed) { let s = (seed * 2654435761) >>> 0 || 1; return () => { s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; }
 const END_LEN = 2.2;
 const GRAIN = "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='9'/><feColorMatrix values='0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 1 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>\")";
@@ -134,6 +136,7 @@ const hl = (s) => String(s).replace(/\*([^*]+)\*/g, '<span class="ser">$1</span>
 // La prima e' il gancio (reel.hook), le altre sono reel.frasi; i tempi li decide il template con setFrasi([...]).
 let FR = [], FR_T = [];
 function hookBlock(reel) {
+  MIGLIAIA = !!reel.migliaia;
   const hook = (reel.hook || []).join(' ');
   FR = [hook].concat(reel.frasi || []);
   document.body.insertAdjacentHTML('beforeend', `<div id="cap"></div>`);

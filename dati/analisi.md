@@ -1067,3 +1067,27 @@ D60 risulta pubblicato (link Instagram attivo) ma con 0 visualizzazioni dopo 13 
 - 7/1/2027 (giovedì): carburanti alle 12:30 (barre carta: prezzo del gasolio in UE, Italia seconda dopo la Finlandia, Weekly Oil Bulletin), pressa P50 che apre con il pomodoro (come P40 e P48), pensioni alle 18:30 (asse carta: aumento lordo al mese con la rivalutazione del 3,2% da gennaio, solo assegni fino a 4 volte il minimo dove la percentuale piena è certa), gaming alle 21:15 (hype nero: 205 milioni di livestream dei Game Awards 2026 contro 2014, 2019 e 2025).
 - Ritocchi dopo i fotogrammi: kicker dell'hype accorciato (andava su due righe e toccava il titolo), asse delle pensioni da 4 a 7 voci (il grafico restava vuoto) e distacco "+32 €" tra 1.000 e 2.000 euro al posto di "−32 €".
 - Idee scartate: pedaggi 2027 (aumento del 2,1% solo richiesto, decreto non pubblicato al 30/12), ascolti del Capodanno 2027 (dati Auditel non ancora usciti alle 10 del 1/1), speranza di vita in UE (media 81,5 o 81,7 a seconda della fonte), consumo di pasta per paese (valori diversi tra Sky TG24 e Coldiretti), pensioni sopra 2.447 euro (fasce non definitive nella manovra).
+
+## 2 gennaio 2027 (analisi automatica, ultimi 14 giorni)
+56 Reel nel periodo (19/12-1/1): mediana **115** visualizzazioni (contando i Reel a 0). Post del 1/1 letti dopo circa 12-22 ore.
+
+| Reel (1/1) | Template | Tema/pubblico | Visualizz. | Copertura | >3 s | Tempo medio | Cond.+salv.+comm. |
+|---|---|---|---|---|---|---|---|
+| D103 età mediana in UE (12:30) | asse | società | 117 | 103 | 40,2% | 4,8 s | 0 |
+| P44 pressa (15:00, nero) | pressa | pressa | **125** | 118 | **63,6%** | **8,9 s** | 0 |
+| D104 buoni propositi (18:30) | barre | società | **9** | 9 | 22,2% | 1,9 s | 0 |
+| D105 Capodanno a Rio (21:15, nero) | hype | curiosità | **125** | 112 | 49,5% | 5,3 s | 0 |
+
+- Aggiornati: D102 Capodanno in TV 135 (era 38), il più visto dei Reel di dati nel periodo insieme a D80, con 1 salvataggio. D98 Formula 1 63. D99 Switch 2, D81 e il Netflix del 17/12 ancora a 0 (letture mancanti).
+- Terzo crollo alle 18:30 in quattro giorni: D95 6, D98 63, D104 9 (D101 108 l'eccezione). I crolli hanno tutti copertura sotto 20 e meno del 23% oltre 3 s: Instagram smette di distribuirli dopo i primi spettatori. I ganci di D95 e D104 non avevano un numero nel primo secondo.
+- **Barre**, ultime 4: D91 21, D94 17, D100 127, D104 9 (non 4 di fila sotto la metà, 57,5: resta, ma è il template più instabile). **Hype**: D102 135, D105 125. **Asse**: D103 117, D97 105. **Pressa** 107-125, sempre 58-73% oltre 3 s.
+- **Per tema**: feste e calendario 111-135, società 101-117, calcio 103-108; cinema, casa e buoni propositi i più deboli (6-17).
+- Migliori del periodo: D102 Capodanno in TV (135), D80 spese impreviste (133), P40 pressa (129, 73,3%). Peggiori: D95 film della stagione (6), D104 buoni propositi (9), D94 casa (18).
+- Interazioni: un commento e un salvataggio in 14 giorni, nessuna condivisione; nessuna proposta di oggetti per la pressa.
+
+### Decisioni (2/1)
+- Nessun template al doppio della mediana (230), nessun Reel sopra 3 volte (345), nessun template con 4 uscite di fila sotto la metà. Spiegone e sfida ancora fuori.
+- 18:30: solo ganci con il numero o il contrasto nel primo secondo ("Sinner? Solo terzo"), niente `barre` in quello slot per una settimana.
+- 8/1/2027 (venerdì): caffè alle 12:30 (asse carta: prezzo dell'espresso al bar, Bolzano 1,51 €, Napoli in evidenza, MIMIT giugno 2026), pressa P51 che apre con la lattina (si rompe subito), tennis alle 18:30 (countdown carta: montepremi ATP 2026, Zverev primo, Sinner terzo, Sky Sport 31/12), lavoro alle 21:15 (classifica3d arancio: salari minimi in UE, l'Italia tra i 5 paesi senza, Eurostat luglio 2026). Niente `barre` né `hype`.
+- Ritocchi dopo i fotogrammi: gancio del tennis accorciato (andava su tre righe), tolta l'Irlanda dal grafico dei salari (la bandiera sembrava quella italiana in un Reel che dice che l'Italia non c'è; al suo posto la Croazia), numeri a 4 cifre con il punto delle migliaia (campo `migliaia` nuovo in `base.js`, "1.425 €" come nelle frasi), titolo della copertina del tennis accorciato ("più" andava a capo da solo).
+- Idee scartate: Borse nel 2026 (FTSE MIB tra +13,9% e +16% a seconda della fonte e del giorno), top 10 dei film al cinema nel 2026 (cifre "circa" e valori diversi tra Sky TG24 e Movieplayer; classifica ufficiale Cinetel il 12/1), auto più vendute nel 2026 (dati annuali non ancora letti), inflazione di novembre per paese (solo 7 paesi nella fonte letta).
