@@ -535,3 +535,15 @@
   - 21:15 **D123 Game Awards** (hype, nero, pubblico gaming): 205 mln di livestream dello show completo nel 2026, 171 nel 2025, 45,2 nel 2019, 1,9 nel 2014 (Geoff Keighley 17/12/2026 via Multiplayer.it e Gaming.net).
 - Fonti lette senza esito: Motor1 sui pedaggi 2027 (aumento del 2,1% solo richiesto), Sorrisi e Ultime Notizie Flash sugli ascolti del Capodanno 2027 (dati non ancora usciti), Quotidiano Sanità e Format Research sulla speranza di vita (medie UE diverse), Sky TG24 e AGI sulla pasta (valori discordanti), YouTube sul Mondiale 2026 (dati di luglio, non attuali).
 - Calendario pieno fino al 7/1/2027 (4 Reel al giorno). Prossimo rifornimento: dal 8/1/2027.
+
+## 2/1/2027 (controllo automatico del mattino)
+- Post del 1/1 (età mediana in UE, pressa, buoni propositi, Capodanno a Rio) tutti pubblicati, nessuno in errore; quelli di oggi in attesa. Nessuna riprogrammazione. D99 Switch 2 ancora a 0 nelle statistiche (pubblicato: lettura mancante).
+- Analisi 14 giorni (dettagli in `analisi.md`): mediana 115. Migliori del 1/1: P44 pressa 125 (63,6% oltre 3 s, 8,9 s) e D105 Capodanno a Rio 125 (49,5%). D102 Capodanno in TV salito a 135, il Reel di dati più visto del periodo. Peggiore D104 buoni propositi 9 (barre, 18:30): terzo crollo alle 18:30 in quattro giorni.
+- Cambiato in base ai dati: alle 18:30 solo ganci con un numero o un contrasto nel primo secondo e niente `barre` in quello slot per una settimana; l'8/1 niente `barre` né `hype`. Pubblici nuovi: caffè, tennis, salario minimo. Pressa che apre con la lattina. In `base.js` nuovo campo `migliaia` (numeri a 4 cifre con il punto).
+- Programmati l'8/1/2027 (video dal commit aa638e0):
+  - 12:30 **D124 caffè al bar** (asse, carta, pubblico cibo e prezzi): Osservatorio prezzi del MIMIT, giugno 2026, via Altroconsumo (1/10/2026): Bolzano 1,51 €, Pescara 1,49, Trieste 1,44, Torino 1,38, Milano 1,27, Napoli 1,24 (0,90 nel 2021), Roma 1,19, Catanzaro 1,08.
+  - 15:00 **P51 pressa** "Venerdì: chi crolla?" (nero): lattina, budino, pomodoro, pallina antistress, cellulare.
+  - 18:30 **D125 montepremi del tennis 2026** (countdown, carta, pubblico sport): Sky Sport 31/12/2026: Zverev 21,44 mln $, Alcaraz 14,68, Sinner 11,6, Shelton 9,76, Medvedev 8,15, Musetti 8,09 (6 dal Six Kings Slam), Fils 6,27, Tiafoe 5,84, De Minaur 5,73, Djokovic 5,57; Cobolli 11° con 5,36.
+  - 21:15 **D126 salario minimo in UE** (classifica3d, arancio, pubblico lavoro): Eurostat, luglio 2026, via Euronews (4/8/2026): Lussemburgo 2.771 €, Germania 2.343, Paesi Bassi 2.338, Belgio 2.234, Francia 1.867, Slovenia 1.482, Spagna 1.425, Polonia 1.119, Portogallo 1.073, Croazia 1.050, Bulgaria 620; senza salario minimo Italia, Danimarca, Svezia, Austria, Finlandia.
+- Fonti lette senza esito: FirstOnline, Notizie.it, Teleborsa sulle Borse 2026 (valori discordanti), Sky TG24, Milano Finanza, Movieplayer e ComingSoon sui film del 2026 (top 10 incompleta o con cifre "circa"), Eunews sull'inflazione di novembre (solo 7 paesi), Italpress sul turismo (testo non disponibile).
+- Calendario pieno fino all'8/1/2027 (4 Reel al giorno). Prossimo rifornimento: dal 9/1/2027.
